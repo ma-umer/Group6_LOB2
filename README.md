@@ -124,7 +124,7 @@ The results were produced with Python 3.13 and scikit-learn 1.9. With other scik
 ├── 04_von_heijne/          von_heijne_method.py, model_results/
 ├── 05_svm/                 svm_model.py, run_log.txt, model_results/
 ├── 06_comparison/          compare_models.py, extra_figures.py, benchmark_curves.py, comparison_results/
-└── report/                 main.tex, supplementary.tex, figures/, Report_LB2_Group6_v4.pdf, Supplementary_LB2_Group6_v4.pdf
+└── report/                 main.tex, supplementary.tex, figures/, Supplementary_LB2_Group6_v4.pdf
 ```
 
 ## Figures
