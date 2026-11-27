@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# MMseqs2 temporary folder (step 02)
+tmp/
+
+# local backups
+_backup_*.tgz
+
+# LaTeX build files
+build/

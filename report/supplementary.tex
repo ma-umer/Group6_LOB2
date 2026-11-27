@@ -1,0 +1,91 @@
+\documentclass[10pt,a4paper]{article}
+
+% ---------------------------------------------------------------
+% Packages
+% ---------------------------------------------------------------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,top=2.2cm,bottom=2.4cm,left=1.9cm,right=1.9cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{adjustbox}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage[table]{xcolor}
+\usepackage[labelfont=bf,textfont=it,font=small,labelsep=colon]{caption}
+\usepackage{subcaption}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{tikz}
+\usetikzlibrary{decorations.pathreplacing,arrows.meta,positioning}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,citecolor=green!45!black,urlcolor=blue!65!black}
+
+\setlist{nosep,leftmargin=1.2em}
+\setlength{\bibsep}{1.5pt}
+\renewcommand{\bibfont}{\footnotesize}
+\definecolor{abstractbg}{RGB}{204,204,255}
+\newcommand{\todo}[1]{\textcolor{red}{[#1]}}
+\newcommand{\vh}{von Heijne}
+
+% ---------------------------------------------------------------
+\renewcommand{\thefigure}{S\arabic{figure}}
+\begin{document}
+\begin{center}
+{\Large\bfseries Supplementary Material\par}
+\vspace{0.4em}
+{\large Von Heijne and SVM models for the prediction of secretory signal peptides in eukaryotic proteins\par}
+\vspace{0.3em}
+{\small Mohammadamin Roshan, Mohibuddin Ahmed Umer, Ahmed Abdelhafize, Berkay Oktay Demir, Rida Niaz\\Laboratory of Bioinformatics 2 -- Group 6, University of Bologna\par}
+\end{center}
+\vspace{0.5em}
+\noindent Code, data and all figures: \url{https://github.com/ma-umer/Group6_LOB2}.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/taxonomic_classification_benchmark.png}\\[4pt]
+\includegraphics[width=0.95\textwidth]{figures/protein_length_comparison.png}
+\caption{Benchmark set and protein length. Top: kingdoms and most frequent species of the benchmark positives and negatives (training set in Figure~2c of the main text). Bottom: protein length of positives and negatives in the training (left) and benchmark (right) sets (truncated at 2,000 residues; dashed lines = medians).}
+\label{fig:s1}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/logo_training.png}\\[4pt]
+\includegraphics[width=0.95\textwidth]{figures/logo_benchmark.png}
+\caption{Sequence logos of the cleavage-site window $[-13,+2]$ of the training (top, $n = 880$) and benchmark (bottom, $n = 221$) positives.}
+\label{fig:s2}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.62\textwidth]{figures/pr_curves_all_rounds.png}
+\caption{Von Heijne cross-validation: precision--recall curves on the validation fold of each run. Dots = threshold with the best F1, used on the test fold.}
+\label{fig:s3}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.62\textwidth]{figures/mcc_vs_k_all_rounds.png}
+\caption{SVM inner cross-validation: mean validation MCC (best $C$ and $\gamma$ for each $k$) as a function of the number $k$ of Random Forest-ranked features, one curve per outer run.}
+\label{fig:s4}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/sp_length_tp_fn.png}
+\caption{SP length of the training positives and of the benchmark TPs and FNs of each model.}
+\label{fig:s5}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/rates_by_kingdom.png}
+\caption{FPR and FNR of the two models per kingdom on the benchmark.}
+\label{fig:s6}
+\end{figure}
+
+\end{document}

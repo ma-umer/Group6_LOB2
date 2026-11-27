@@ -296,6 +296,7 @@ P02790	Homo sapiens	Metazoa	462	23
 P03973	Homo sapiens	Metazoa	132	25
 P04217	Homo sapiens	Metazoa	495	21
 P04280	Homo sapiens	Metazoa	392	16
+P05000	Homo sapiens	Metazoa	195	21
 P05060	Homo sapiens	Metazoa	677	20
 P05090	Homo sapiens	Metazoa	189	20
 P05155	Homo sapiens	Metazoa	500	22
@@ -323,6 +324,7 @@ P13612	Homo sapiens	Metazoa	1032	33
 P13725	Homo sapiens	Metazoa	252	25
 P13727	Homo sapiens	Metazoa	222	16
 P14210	Homo sapiens	Metazoa	728	31
+P14314	Homo sapiens	Metazoa	528	14
 P14780	Homo sapiens	Metazoa	707	19
 P15516	Homo sapiens	Metazoa	51	19
 P16035	Homo sapiens	Metazoa	220	26
@@ -519,6 +521,7 @@ Q9NSA1	Homo sapiens	Metazoa	209	28
 Q9NZ53	Homo sapiens	Metazoa	605	32
 Q9P0V8	Homo sapiens	Metazoa	285	22
 Q9P0W0	Homo sapiens	Metazoa	207	27
+Q9P246	Homo sapiens	Metazoa	746	14
 Q9P2K2	Homo sapiens	Metazoa	825	27
 Q9UBN6	Homo sapiens	Metazoa	386	55
 Q9UNE0	Homo sapiens	Metazoa	448	26
@@ -858,6 +861,7 @@ Q9LXD6	Arabidopsis thaliana	Viridiplantae	773	23
 Q9SU40	Arabidopsis thaliana	Viridiplantae	587	20
 Q9VB68	Drosophila melanogaster	Metazoa	377	26
 O08523	Mus musculus	Metazoa	2155	24
+O08795	Mus musculus	Metazoa	521	14
 O35310	Mus musculus	Metazoa	311	20
 O77801	Bos taurus	Metazoa	132	21
 O88917	Rattus norvegicus	Metazoa	1515	24
@@ -1181,6 +1185,7 @@ P58738	Zea mays	Viridiplantae	269	24
 P60770	Naja atra	Metazoa	83	21
 P62694	Trichoderma reesei	Fungi	513	17
 P67970	Gallus gallus	Metazoa	107	24
+P81702	Ceratocystis fimbriata f. sp. platani	Fungi	134	14
 P82114	Bothrops moojeni	Metazoa	138	16
 P82290	Anopheles gambiae	Metazoa	58	23
 P83886	Allium sativum	Viridiplantae	181	30
@@ -1592,6 +1597,7 @@ Q9GQV7	Aedes aegypti	Metazoa	128	22
 Q9NII7	Olivierus martensii	Metazoa	60	22
 Q9NL89	Bombyx mori	Metazoa	495	16
 Q9TSN6	Bubalus bubalis	Metazoa	142	18
+Q9U572	Penaeus monodon	Metazoa	1670	14
 Q9UAD0	Olivierus martensii	Metazoa	59	24
 Q9UVI4	Claviceps fusiformis	Fungi	394	16
 W8E7D1	Macrovipera lebetinus	Metazoa	851	23
@@ -1675,6 +1681,7 @@ P07507	Bos taurus	Metazoa	103	19
 P08937	Rattus norvegicus	Metazoa	172	15
 P09656	Rattus norvegicus	Metazoa	79	23
 P13909	Bos taurus	Metazoa	402	23
+P18915	Bos taurus	Metazoa	319	14
 P19111	Bos taurus	Metazoa	533	19
 P21837	Dictyostelium discoideum	Other	550	19
 P41361	Bos taurus	Metazoa	465	32
@@ -1709,6 +1716,7 @@ P19035	Bos taurus	Metazoa	96	23
 P31532	Mus musculus	Metazoa	130	18
 P50448	Bos taurus	Metazoa	468	23
 P81264	Bos taurus	Metazoa	98	22
+Q27972	Bos taurus	Metazoa	361	24
 Q53NL5	Oryza sativa subsp. japonica	Viridiplantae	290	27
 Q5NAT0	Oryza sativa subsp. japonica	Viridiplantae	640	34
 Q5PP12	Arabidopsis thaliana	Viridiplantae	69	25
@@ -2436,6 +2444,7 @@ P83958	Actinidia chinensis var. chinensis	Viridiplantae	225	24
 P84805	Naja kaouthia	Metazoa	239	18
 P86473	Actinidia chinensis var. chinensis	Viridiplantae	322	21
 P86797	Cupiennius salei	Metazoa	142	19
+P86929	Metaphire guillelmi	Metazoa	73	14
 P98184	Bryonia dioica	Viridiplantae	282	21
 Q00945	Lymnaea stagnalis	Metazoa	155	26
 Q02126	Hordeum vulgare	Viridiplantae	330	25
@@ -2823,6 +2832,7 @@ P24478	Trichosanthes kirilowii	Viridiplantae	289	21
 P25497	Pseudechis australis	Metazoa	83	21
 P25871	Nicotiana tabacum	Viridiplantae	251	21
 P27613	Trichostrongylus colubriformis	Metazoa	173	15
+P29701	Ovis aries	Metazoa	364	15
 P31419	Manduca sexta	Metazoa	161	20
 P33575	Petromyzon marinus	Metazoa	139	19
 P33679	Zea mays	Viridiplantae	227	20

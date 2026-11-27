@@ -40,12 +40,15 @@ DATASETS = [
 
 
 def filter_by_ids(ids_file, cluster_file, out_file):
-    """Write every line of cluster_file that contains one of the IDs."""
+    """Write the rows of the MMseqs2 cluster table (representative <tab> member)
+    whose representative is one of the IDs. The accession is matched exactly:
+    a substring test could match one accession inside a longer one."""
     ids = {line.strip() for line in open(ids_file) if line.strip()}
 
     with open(cluster_file) as cluster, open(out_file, "w") as out:
         for line in cluster:
-            if any(seq_id in line for seq_id in ids):
+            representative = line.split("\t", 1)[0].strip()
+            if representative in ids:
                 out.write(line.rstrip() + "\n")
 
 

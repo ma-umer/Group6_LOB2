@@ -1,0 +1,11 @@
+# Python >= 3.10. The results in 03-06 were produced with Python 3.13 and scikit-learn 1.9;
+# other scikit-learn versions can shift the SVM metrics by about 0.001-0.002 MCC (see README).
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+requests
+weblogo        # sequence logos in 03 and 06 (WebLogo 3); also needs Ghostscript
+# Not a Python package: MMseqs2 (step 02), https://github.com/soedinglab/MMseqs2

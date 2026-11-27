@@ -410,9 +410,9 @@ Q4ADV7	Homo sapiens	Metazoa	1423	False
 Q9NSK7	Homo sapiens	Metazoa	141	True
 Q13574	Homo sapiens	Metazoa	928	False
 P38646	Homo sapiens	Metazoa	679	False
+Q9H6R0	Homo sapiens	Metazoa	707	False
 Q66K74	Homo sapiens	Metazoa	1059	False
 Q9GZV1	Homo sapiens	Metazoa	360	False
-Q9H6R0	Homo sapiens	Metazoa	707	False
 O95831	Homo sapiens	Metazoa	613	False
 Q07820	Homo sapiens	Metazoa	350	False
 O43865	Homo sapiens	Metazoa	530	False
@@ -946,9 +946,9 @@ Q8N4Q1	Homo sapiens	Metazoa	142	False
 Q96C01	Homo sapiens	Metazoa	138	False
 Q92905	Homo sapiens	Metazoa	334	False
 Q8GUN2	Arabidopsis thaliana	Viridiplantae	147	False
+O95267	Homo sapiens	Metazoa	797	False
 Q8WYQ3	Homo sapiens	Metazoa	142	False
 Q9H078	Homo sapiens	Metazoa	707	False
-O95267	Homo sapiens	Metazoa	797	False
 Q8IV53	Homo sapiens	Metazoa	801	False
 Q9Y3P9	Homo sapiens	Metazoa	1069	False
 Q96MA6	Homo sapiens	Metazoa	479	False
@@ -1455,9 +1455,9 @@ O00560	Homo sapiens	Metazoa	298	False
 Q5TA50	Homo sapiens	Metazoa	214	False
 Q13501	Homo sapiens	Metazoa	440	False
 Q9Y6B6	Homo sapiens	Metazoa	198	False
-Q9Y2W7	Homo sapiens	Metazoa	256	False
 O00408	Homo sapiens	Metazoa	941	False
 Q9UP65	Homo sapiens	Metazoa	541	False
+Q9Y2W7	Homo sapiens	Metazoa	256	False
 Q6IQ55	Homo sapiens	Metazoa	1244	False
 P49407	Homo sapiens	Metazoa	418	False
 P78395	Homo sapiens	Metazoa	509	False
@@ -2949,8 +2949,8 @@ Q96IL0	Homo sapiens	Metazoa	206	False
 O00299	Homo sapiens	Metazoa	241	True
 Q02297	Homo sapiens	Metazoa	640	False
 Q8WWV3	Homo sapiens	Metazoa	396	False
-Q96RR1	Homo sapiens	Metazoa	684	False
 Q9BSF4	Homo sapiens	Metazoa	260	True
+Q96RR1	Homo sapiens	Metazoa	684	False
 P93736	Arabidopsis thaliana	Viridiplantae	1108	False
 P55957	Homo sapiens	Metazoa	195	False
 A0AV96	Homo sapiens	Metazoa	593	False
@@ -3396,9 +3396,9 @@ Q8TB36	Homo sapiens	Metazoa	358	False
 Q99643	Homo sapiens	Metazoa	169	True
 Q9BQT8	Homo sapiens	Metazoa	299	True
 Q9H061	Homo sapiens	Metazoa	195	True
-Q9NRI5	Homo sapiens	Metazoa	854	False
 Q9P0U1	Homo sapiens	Metazoa	55	True
 Q9Y2R0	Homo sapiens	Metazoa	106	True
+Q9NRI5	Homo sapiens	Metazoa	854	False
 Q16635	Homo sapiens	Metazoa	262	False
 Q96HS1	Homo sapiens	Metazoa	289	True
 Q96NB2	Homo sapiens	Metazoa	322	False
@@ -4311,9 +4311,8 @@ Q9UM01	Homo sapiens	Metazoa	511	True
 Q9Y226	Homo sapiens	Metazoa	551	True
 Q9Y2C5	Homo sapiens	Metazoa	497	False
 P51684	Homo sapiens	Metazoa	374	True
-P23526	Homo sapiens	Metazoa	432	False
-Q9UHV8	Homo sapiens	Metazoa	139	False
 O60356	Homo sapiens	Metazoa	82	False
+P23526	Homo sapiens	Metazoa	432	False
 P31689	Homo sapiens	Metazoa	397	False
 P50613	Homo sapiens	Metazoa	346	False
 P63279	Homo sapiens	Metazoa	158	False
@@ -4324,6 +4323,7 @@ Q15004	Homo sapiens	Metazoa	111	False
 Q6AZZ1	Homo sapiens	Metazoa	485	False
 Q9GZL7	Homo sapiens	Metazoa	423	False
 Q9NR30	Homo sapiens	Metazoa	783	False
+Q9UHV8	Homo sapiens	Metazoa	139	False
 Q9Y3T9	Homo sapiens	Metazoa	749	False
 P30989	Homo sapiens	Metazoa	418	True
 P43353	Homo sapiens	Metazoa	468	False
@@ -4485,15 +4485,15 @@ Q96FL8	Homo sapiens	Metazoa	570	True
 Q96S37	Homo sapiens	Metazoa	553	True
 Q9Y289	Homo sapiens	Metazoa	635	True
 Q9H2V7	Homo sapiens	Metazoa	528	True
+P23610	Homo sapiens	Metazoa	371	False
+Q8TDY2	Homo sapiens	Metazoa	1594	False
 P11387	Homo sapiens	Metazoa	765	False
 P19525	Homo sapiens	Metazoa	551	False
-P23610	Homo sapiens	Metazoa	371	False
 P54259	Homo sapiens	Metazoa	1190	False
 Q03014	Homo sapiens	Metazoa	270	False
 Q6P5Z2	Homo sapiens	Metazoa	889	False
 Q8NC51	Homo sapiens	Metazoa	408	False
 Q8TDD1	Homo sapiens	Metazoa	881	False
-Q8TDY2	Homo sapiens	Metazoa	1594	False
 Q9BWU1	Homo sapiens	Metazoa	502	False
 Q9H6W3	Homo sapiens	Metazoa	641	False
 Q9UDY8	Homo sapiens	Metazoa	824	False
@@ -4539,8 +4539,8 @@ Q9HBU9	Homo sapiens	Metazoa	364	True
 Q9NW15	Homo sapiens	Metazoa	660	False
 Q9UBN4	Homo sapiens	Metazoa	977	False
 Q9Y271	Homo sapiens	Metazoa	337	True
-Q15811	Homo sapiens	Metazoa	1721	False
 P48730	Homo sapiens	Metazoa	415	False
+Q15811	Homo sapiens	Metazoa	1721	False
 O15511	Homo sapiens	Metazoa	151	False
 P18074	Homo sapiens	Metazoa	760	False
 P30260	Homo sapiens	Metazoa	824	False
@@ -4743,7 +4743,6 @@ Q13319	Homo sapiens	Metazoa	367	False
 Q8N5H7	Homo sapiens	Metazoa	860	False
 O95487	Homo sapiens	Metazoa	1268	False
 P08621	Homo sapiens	Metazoa	437	False
-Q12769	Homo sapiens	Metazoa	1436	False
 Q13882	Homo sapiens	Metazoa	451	False
 Q14684	Homo sapiens	Metazoa	758	False
 Q6EMB2	Homo sapiens	Metazoa	1281	False
@@ -4751,9 +4750,10 @@ Q8WXF1	Homo sapiens	Metazoa	523	False
 Q96GM8	Homo sapiens	Metazoa	510	False
 Q9BWG6	Homo sapiens	Metazoa	230	False
 Q9H6E5	Homo sapiens	Metazoa	874	False
-Q9NR21	Homo sapiens	Metazoa	338	False
 Q9NW75	Homo sapiens	Metazoa	528	False
 Q9Y3S2	Homo sapiens	Metazoa	320	False
+Q12769	Homo sapiens	Metazoa	1436	False
+Q9NR21	Homo sapiens	Metazoa	338	False
 O15218	Homo sapiens	Metazoa	404	True
 P01116	Homo sapiens	Metazoa	189	False
 P17081	Homo sapiens	Metazoa	205	False
@@ -4785,8 +4785,8 @@ Q8NG31	Homo sapiens	Metazoa	2342	False
 Q9H410	Homo sapiens	Metazoa	356	False
 Q9H4A3	Homo sapiens	Metazoa	2382	False
 Q9NWZ8	Homo sapiens	Metazoa	242	False
-Q9UJX4	Homo sapiens	Metazoa	755	False
 Q9UIV1	Homo sapiens	Metazoa	285	False
+Q9UJX4	Homo sapiens	Metazoa	755	False
 O00160	Homo sapiens	Metazoa	1098	False
 P16671	Homo sapiens	Metazoa	472	True
 P21281	Homo sapiens	Metazoa	511	False
@@ -4826,19 +4826,19 @@ Q9NUL3	Homo sapiens	Metazoa	570	False
 Q9UEE9	Homo sapiens	Metazoa	299	False
 Q9UHI6	Homo sapiens	Metazoa	824	False
 Q9NR48	Homo sapiens	Metazoa	2969	False
+P37840	Homo sapiens	Metazoa	140	False
 O43427	Homo sapiens	Metazoa	364	False
 P04792	Homo sapiens	Metazoa	205	False
-P37840	Homo sapiens	Metazoa	140	False
 Q13330	Homo sapiens	Metazoa	715	False
 Q15599	Homo sapiens	Metazoa	337	False
+Q5T481	Homo sapiens	Metazoa	1227	False
+Q5TAX3	Homo sapiens	Metazoa	1644	False
 Q6P1K2	Homo sapiens	Metazoa	205	False
 Q8NBT2	Homo sapiens	Metazoa	197	False
 Q96IY1	Homo sapiens	Metazoa	281	False
 Q9NVF7	Homo sapiens	Metazoa	368	False
 Q9UKK3	Homo sapiens	Metazoa	1724	False
 Q9UKT4	Homo sapiens	Metazoa	447	False
-Q5T481	Homo sapiens	Metazoa	1227	False
-Q5TAX3	Homo sapiens	Metazoa	1644	False
 Q7Z449	Homo sapiens	Metazoa	544	True
 O75807	Homo sapiens	Metazoa	674	False
 O43813	Homo sapiens	Metazoa	399	False
@@ -4907,16 +4907,16 @@ Q69YN4	Homo sapiens	Metazoa	1812	False
 Q86UV5	Homo sapiens	Metazoa	1035	False
 Q86W54	Homo sapiens	Metazoa	205	False
 Q8IZL8	Homo sapiens	Metazoa	1130	False
-Q8N1F7	Homo sapiens	Metazoa	819	False
 Q8NCD3	Homo sapiens	Metazoa	748	False
 Q8WTT2	Homo sapiens	Metazoa	800	False
-Q99567	Homo sapiens	Metazoa	741	False
 Q99959	Homo sapiens	Metazoa	881	False
 Q9BRP8	Homo sapiens	Metazoa	204	False
 Q9NPD3	Homo sapiens	Metazoa	245	False
 Q9UPZ9	Homo sapiens	Metazoa	632	False
 Q9Y2W1	Homo sapiens	Metazoa	955	False
 Q9Y6Y0	Homo sapiens	Metazoa	642	False
+Q8N1F7	Homo sapiens	Metazoa	819	False
+Q99567	Homo sapiens	Metazoa	741	False
 P17256	Rattus norvegicus	Metazoa	395	False
 Q96329	Arabidopsis thaliana	Viridiplantae	436	False
 Q9FIK7	Arabidopsis thaliana	Viridiplantae	415	False
@@ -4956,11 +4956,11 @@ Q8NFA2	Homo sapiens	Metazoa	376	False
 Q96GC9	Homo sapiens	Metazoa	406	True
 Q9NTI2	Homo sapiens	Metazoa	1188	False
 Q9Y6D0	Homo sapiens	Metazoa	94	True
+Q9H6Q3	Homo sapiens	Metazoa	261	False
 O75751	Homo sapiens	Metazoa	556	True
 P11836	Homo sapiens	Metazoa	297	True
 Q16206	Homo sapiens	Metazoa	610	False
 Q99808	Homo sapiens	Metazoa	456	True
-Q9H6Q3	Homo sapiens	Metazoa	261	False
 O49627	Arabidopsis thaliana	Viridiplantae	167	False
 Q9VSA3	Drosophila melanogaster	Metazoa	419	False
 P25106	Homo sapiens	Metazoa	362	True
@@ -4975,32 +4975,32 @@ Q14BN4	Homo sapiens	Metazoa	828	False
 P49281	Homo sapiens	Metazoa	568	True
 Q9UM54	Homo sapiens	Metazoa	1294	False
 O15047	Homo sapiens	Metazoa	1707	False
+Q07955	Homo sapiens	Metazoa	248	False
+Q9Y3C5	Homo sapiens	Metazoa	154	False
 O94811	Homo sapiens	Metazoa	219	False
 P78317	Homo sapiens	Metazoa	190	False
-Q07955	Homo sapiens	Metazoa	248	False
 Q14207	Homo sapiens	Metazoa	1427	False
 Q8N2Z9	Homo sapiens	Metazoa	138	False
 Q96BT3	Homo sapiens	Metazoa	561	False
 Q99986	Homo sapiens	Metazoa	396	False
 Q9BS16	Homo sapiens	Metazoa	269	False
 Q9UBK2	Homo sapiens	Metazoa	798	False
-Q9Y3C5	Homo sapiens	Metazoa	154	False
-P61011	Homo sapiens	Metazoa	504	False
-Q71F23	Homo sapiens	Metazoa	418	False
-Q8NDL9	Homo sapiens	Metazoa	886	False
-Q9NSP4	Homo sapiens	Metazoa	180	False
-Q9NUQ3	Homo sapiens	Metazoa	528	False
-Q9UIS9	Homo sapiens	Metazoa	605	False
-Q9ULG1	Homo sapiens	Metazoa	1556	False
 O00192	Homo sapiens	Metazoa	962	False
 P05783	Homo sapiens	Metazoa	430	False
 P26599	Homo sapiens	Metazoa	557	False
 P31483	Homo sapiens	Metazoa	386	False
+P61011	Homo sapiens	Metazoa	504	False
 Q58A45	Homo sapiens	Metazoa	887	False
 Q6P2E9	Homo sapiens	Metazoa	1401	False
+Q71F23	Homo sapiens	Metazoa	418	False
 Q7Z417	Homo sapiens	Metazoa	695	False
+Q8NDL9	Homo sapiens	Metazoa	886	False
 Q9HC16	Homo sapiens	Metazoa	384	False
 Q9NPI6	Homo sapiens	Metazoa	582	False
+Q9NSP4	Homo sapiens	Metazoa	180	False
+Q9NUQ3	Homo sapiens	Metazoa	528	False
+Q9UIS9	Homo sapiens	Metazoa	605	False
+Q9ULG1	Homo sapiens	Metazoa	1556	False
 O15438	Homo sapiens	Metazoa	1527	True
 O43491	Homo sapiens	Metazoa	1005	False
 Q12974	Homo sapiens	Metazoa	167	False
@@ -5040,13 +5040,13 @@ Q8IVM8	Homo sapiens	Metazoa	553	True
 Q9H221	Homo sapiens	Metazoa	673	False
 Q9H222	Homo sapiens	Metazoa	651	False
 Q9Y6R1	Homo sapiens	Metazoa	1079	False
-Q969F2	Homo sapiens	Metazoa	451	False
 O75044	Homo sapiens	Metazoa	1071	False
 P04920	Homo sapiens	Metazoa	1241	False
 P21554	Homo sapiens	Metazoa	472	False
 P62879	Homo sapiens	Metazoa	340	False
 Q14542	Homo sapiens	Metazoa	456	True
 Q86VE9	Homo sapiens	Metazoa	423	True
+Q969F2	Homo sapiens	Metazoa	451	False
 Q96QA5	Homo sapiens	Metazoa	445	False
 Q9BXS9	Homo sapiens	Metazoa	759	False
 Q8S4Y1	Arabidopsis thaliana	Viridiplantae	403	False
@@ -5080,8 +5080,8 @@ Q99941	Homo sapiens	Metazoa	703	False
 Q9BWN1	Homo sapiens	Metazoa	585	False
 Q9NRC8	Homo sapiens	Metazoa	400	False
 Q9NYF8	Homo sapiens	Metazoa	920	False
-O76090	Homo sapiens	Metazoa	585	True
 P11234	Homo sapiens	Metazoa	206	False
+O76090	Homo sapiens	Metazoa	585	True
 P53985	Homo sapiens	Metazoa	500	True
 Q86UW1	Homo sapiens	Metazoa	340	True
 Q9UHI5	Homo sapiens	Metazoa	535	True
@@ -5130,21 +5130,21 @@ Q6NTF7	Homo sapiens	Metazoa	200	False
 Q6ZRY4	Homo sapiens	Metazoa	209	False
 Q8WWY3	Homo sapiens	Metazoa	499	False
 Q96RR4	Homo sapiens	Metazoa	588	False
+P23246	Homo sapiens	Metazoa	707	False
+Q15058	Homo sapiens	Metazoa	1648	False
+Q8IUG5	Homo sapiens	Metazoa	2567	False
+Q8TF76	Homo sapiens	Metazoa	798	False
+Q9UKE5	Homo sapiens	Metazoa	1360	False
+Q9Y230	Homo sapiens	Metazoa	463	False
 O43709	Homo sapiens	Metazoa	281	False
 O75940	Homo sapiens	Metazoa	238	False
-P23246	Homo sapiens	Metazoa	707	False
 P45974	Homo sapiens	Metazoa	858	False
 P55199	Homo sapiens	Metazoa	621	False
 Q01826	Homo sapiens	Metazoa	763	False
-Q15058	Homo sapiens	Metazoa	1648	False
 Q86TP1	Homo sapiens	Metazoa	453	False
 Q8IU60	Homo sapiens	Metazoa	420	False
-Q8IUG5	Homo sapiens	Metazoa	2567	False
-Q8TF76	Homo sapiens	Metazoa	798	False
 Q9UI30	Homo sapiens	Metazoa	125	False
-Q9UKE5	Homo sapiens	Metazoa	1360	False
 Q9UKV8	Homo sapiens	Metazoa	859	False
-Q9Y230	Homo sapiens	Metazoa	463	False
 O15068	Homo sapiens	Metazoa	1137	False
 Q14722	Homo sapiens	Metazoa	419	False
 Q9NRR8	Homo sapiens	Metazoa	79	False
@@ -5163,11 +5163,11 @@ P80457	Bos taurus	Metazoa	1332	False
 Q00055	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	391	False
 O00294	Homo sapiens	Metazoa	542	False
 O43318	Homo sapiens	Metazoa	606	False
-O95484	Homo sapiens	Metazoa	217	True
-P17302	Homo sapiens	Metazoa	382	True
 Q8N3E9	Homo sapiens	Metazoa	789	False
 Q96NE9	Homo sapiens	Metazoa	622	False
 Q9HCE7	Homo sapiens	Metazoa	757	False
+O95484	Homo sapiens	Metazoa	217	True
+P17302	Homo sapiens	Metazoa	382	True
 P17844	Homo sapiens	Metazoa	614	False
 P36956	Homo sapiens	Metazoa	1147	False
 P49585	Homo sapiens	Metazoa	367	False
@@ -5183,17 +5183,17 @@ Q8NDT2	Homo sapiens	Metazoa	890	False
 Q9H079	Homo sapiens	Metazoa	304	False
 Q9NRA0	Homo sapiens	Metazoa	654	False
 Q9GZQ8	Homo sapiens	Metazoa	125	False
+P16389	Homo sapiens	Metazoa	499	False
+Q5NUL3	Homo sapiens	Metazoa	361	True
+Q8TD43	Homo sapiens	Metazoa	1214	False
 D3W0D1	Homo sapiens	Metazoa	207	True
 O14788	Homo sapiens	Metazoa	317	True
-P16389	Homo sapiens	Metazoa	499	False
 P21757	Homo sapiens	Metazoa	451	True
 P56975	Homo sapiens	Metazoa	720	False
 P78562	Homo sapiens	Metazoa	749	True
 Q07108	Homo sapiens	Metazoa	199	True
-Q5NUL3	Homo sapiens	Metazoa	361	True
 Q6UVW9	Homo sapiens	Metazoa	174	True
 Q7Z410	Homo sapiens	Metazoa	1059	True
-Q8TD43	Homo sapiens	Metazoa	1214	False
 Q96E93	Homo sapiens	Metazoa	195	True
 Q9NQX7	Homo sapiens	Metazoa	267	True
 Q9UPX6	Homo sapiens	Metazoa	916	False
@@ -5224,56 +5224,56 @@ Q6ZSZ5	Homo sapiens	Metazoa	1361	False
 Q8IWT6	Homo sapiens	Metazoa	810	True
 Q8WUG5	Homo sapiens	Metazoa	649	False
 Q9Y5S2	Homo sapiens	Metazoa	1711	False
-Q8NCT1	Homo sapiens	Metazoa	418	False
 P23276	Homo sapiens	Metazoa	732	True
 P26718	Homo sapiens	Metazoa	216	True
 Q1HG44	Homo sapiens	Metazoa	320	True
 Q7Z6L0	Homo sapiens	Metazoa	340	False
 Q8IUY3	Homo sapiens	Metazoa	354	False
 Q8IWV1	Homo sapiens	Metazoa	398	True
+Q8NCT1	Homo sapiens	Metazoa	418	False
 P21453	Homo sapiens	Metazoa	382	True
 P21730	Homo sapiens	Metazoa	350	True
 P50148	Homo sapiens	Metazoa	359	False
+Q05193	Homo sapiens	Metazoa	864	False
 Q14254	Homo sapiens	Metazoa	428	False
 Q9BXP2	Homo sapiens	Metazoa	914	True
 Q9NY59	Homo sapiens	Metazoa	655	False
 Q9Y487	Homo sapiens	Metazoa	856	False
-Q05193	Homo sapiens	Metazoa	864	False
 O15554	Homo sapiens	Metazoa	427	True
 P25098	Homo sapiens	Metazoa	689	False
 Q13325	Homo sapiens	Metazoa	482	False
 Q5TGU0	Homo sapiens	Metazoa	170	True
 Q9BRV3	Homo sapiens	Metazoa	221	True
 Q9HAS3	Homo sapiens	Metazoa	691	False
+Q9HB90	Homo sapiens	Metazoa	399	False
 O60336	Homo sapiens	Metazoa	1514	False
 Q8WXD5	Homo sapiens	Metazoa	167	False
 Q93009	Homo sapiens	Metazoa	1102	False
 Q9HAF1	Homo sapiens	Metazoa	191	False
-Q9HB90	Homo sapiens	Metazoa	399	False
 Q9UMS4	Homo sapiens	Metazoa	504	False
 Q70SY1	Homo sapiens	Metazoa	520	False
 P46100	Homo sapiens	Metazoa	2492	False
 P82094	Homo sapiens	Metazoa	1093	False
 Q9UFC0	Homo sapiens	Metazoa	647	False
-A0FGR8	Homo sapiens	Metazoa	921	False
-O43687	Homo sapiens	Metazoa	104	False
 Q9Y2I1	Homo sapiens	Metazoa	1504	False
+A0FGR8	Homo sapiens	Metazoa	921	False
 B2RUZ4	Homo sapiens	Metazoa	78	True
+O43687	Homo sapiens	Metazoa	104	False
 P14415	Homo sapiens	Metazoa	290	True
 Q8IU80	Homo sapiens	Metazoa	811	True
 Q8TCT0	Homo sapiens	Metazoa	537	False
 Q9NY25	Homo sapiens	Metazoa	188	True
 Q9UP52	Homo sapiens	Metazoa	801	True
 O75030	Homo sapiens	Metazoa	526	False
+Q7L523	Homo sapiens	Metazoa	313	False
+Q99873	Homo sapiens	Metazoa	371	False
 P60484	Homo sapiens	Metazoa	403	False
 Q13352	Homo sapiens	Metazoa	177	False
 Q32P44	Homo sapiens	Metazoa	896	False
-Q7L523	Homo sapiens	Metazoa	313	False
-Q99873	Homo sapiens	Metazoa	371	False
 P23497	Homo sapiens	Metazoa	879	False
-Q9NQL2	Homo sapiens	Metazoa	400	False
 P67809	Homo sapiens	Metazoa	324	False
 Q8TEQ6	Homo sapiens	Metazoa	1508	False
+Q9NQL2	Homo sapiens	Metazoa	400	False
 P05023	Homo sapiens	Metazoa	1023	False
 Q5EBL8	Homo sapiens	Metazoa	140	False
 P41440	Homo sapiens	Metazoa	591	True
@@ -5316,8 +5316,8 @@ Q8IY18	Homo sapiens	Metazoa	1101	False
 Q96MF7	Homo sapiens	Metazoa	247	False
 Q9H0H5	Homo sapiens	Metazoa	632	False
 P11802	Homo sapiens	Metazoa	303	False
-P19544	Homo sapiens	Metazoa	449	False
 Q86TG7	Homo sapiens	Metazoa	708	False
+P19544	Homo sapiens	Metazoa	449	False
 Q9H7Z3	Homo sapiens	Metazoa	1164	False
 Q99732	Homo sapiens	Metazoa	161	False
 O43543	Homo sapiens	Metazoa	280	False
@@ -5338,12 +5338,12 @@ Q86UF1	Homo sapiens	Metazoa	283	True
 Q96G30	Homo sapiens	Metazoa	205	True
 Q56WD9	Arabidopsis thaliana	Viridiplantae	462	False
 Q9NP58	Homo sapiens	Metazoa	842	True
-Q9NPB9	Homo sapiens	Metazoa	350	True
 O60235	Homo sapiens	Metazoa	418	True
 Q13368	Homo sapiens	Metazoa	585	False
+Q9NPB9	Homo sapiens	Metazoa	350	True
 Q9UIQ6	Homo sapiens	Metazoa	1025	False
-Q13418	Homo sapiens	Metazoa	452	False
 P23528	Homo sapiens	Metazoa	166	False
+Q13418	Homo sapiens	Metazoa	452	False
 P00813	Homo sapiens	Metazoa	363	False
 P05109	Homo sapiens	Metazoa	93	False
 Q15833	Homo sapiens	Metazoa	593	False
@@ -5362,14 +5362,14 @@ Q8NDX1	Homo sapiens	Metazoa	1056	False
 Q8TCY5	Homo sapiens	Metazoa	172	True
 Q96PS8	Homo sapiens	Metazoa	301	True
 P30279	Homo sapiens	Metazoa	289	False
-Q12923	Homo sapiens	Metazoa	2485	False
 Q9H0H0	Homo sapiens	Metazoa	1196	False
+Q12923	Homo sapiens	Metazoa	2485	False
 Q9H307	Homo sapiens	Metazoa	717	False
 Q9Y3Y2	Homo sapiens	Metazoa	248	False
-Q96GS6	Homo sapiens	Metazoa	310	False
 Q6UX01	Homo sapiens	Metazoa	489	True
 Q8N1N2	Homo sapiens	Metazoa	184	True
 Q8TDX9	Homo sapiens	Metazoa	2849	False
+Q96GS6	Homo sapiens	Metazoa	310	False
 Q9GZN0	Homo sapiens	Metazoa	384	True
 Q9UIG8	Homo sapiens	Metazoa	710	True
 Q5UIP0	Homo sapiens	Metazoa	2472	False
@@ -5381,22 +5381,22 @@ Q6IN85	Homo sapiens	Metazoa	833	False
 Q92831	Homo sapiens	Metazoa	832	False
 P78406	Homo sapiens	Metazoa	368	False
 Q92794	Homo sapiens	Metazoa	2004	False
-O15439	Homo sapiens	Metazoa	1325	True
 O95858	Homo sapiens	Metazoa	294	True
-P63010	Homo sapiens	Metazoa	937	False
 P80511	Homo sapiens	Metazoa	92	False
 Q8N4L1	Homo sapiens	Metazoa	468	True
+O15439	Homo sapiens	Metazoa	1325	True
+P63010	Homo sapiens	Metazoa	937	False
 Q9NRR5	Homo sapiens	Metazoa	601	False
 O95551	Homo sapiens	Metazoa	362	False
 Q15018	Homo sapiens	Metazoa	415	False
 Q9BUR4	Homo sapiens	Metazoa	548	False
 Q9H814	Homo sapiens	Metazoa	394	False
 P35670	Homo sapiens	Metazoa	1465	False
-P36382	Homo sapiens	Metazoa	358	True
-P56880	Homo sapiens	Metazoa	219	True
 Q6ZMU5	Homo sapiens	Metazoa	477	False
 Q8NF50	Homo sapiens	Metazoa	2099	False
 Q96RT1	Homo sapiens	Metazoa	1412	False
+P36382	Homo sapiens	Metazoa	358	True
+P56880	Homo sapiens	Metazoa	219	True
 O14827	Homo sapiens	Metazoa	1237	False
 P78524	Homo sapiens	Metazoa	1137	False
 Q9Y239	Homo sapiens	Metazoa	953	False
@@ -5416,31 +5416,31 @@ Q9NSA0	Homo sapiens	Metazoa	550	True
 Q9Y2J2	Homo sapiens	Metazoa	1087	False
 P78362	Homo sapiens	Metazoa	688	False
 P49754	Homo sapiens	Metazoa	854	False
+O43508	Homo sapiens	Metazoa	249	True
 P01111	Homo sapiens	Metazoa	189	False
+P07306	Homo sapiens	Metazoa	291	True
 P29474	Homo sapiens	Metazoa	1203	False
 P35611	Homo sapiens	Metazoa	737	False
 P62070	Homo sapiens	Metazoa	204	False
-Q9Y4G8	Homo sapiens	Metazoa	1499	False
-O43508	Homo sapiens	Metazoa	249	True
-P07306	Homo sapiens	Metazoa	291	True
 Q68DX3	Homo sapiens	Metazoa	1309	False
+Q9Y4G8	Homo sapiens	Metazoa	1499	False
 P35240	Homo sapiens	Metazoa	595	False
 Q07912	Homo sapiens	Metazoa	1038	False
 Q9HBA0	Homo sapiens	Metazoa	871	False
 O75952	Homo sapiens	Metazoa	493	False
 Q96BK5	Homo sapiens	Metazoa	328	False
-P28907	Homo sapiens	Metazoa	300	True
-P35212	Homo sapiens	Metazoa	333	True
 Q9BZ72	Homo sapiens	Metazoa	1349	False
 Q9NPG8	Homo sapiens	Metazoa	344	True
 Q9NYX4	Homo sapiens	Metazoa	217	True
+P28907	Homo sapiens	Metazoa	300	True
+P35212	Homo sapiens	Metazoa	333	True
 Q9UKL4	Homo sapiens	Metazoa	321	True
-Q6P2H8	Homo sapiens	Metazoa	277	False
-Q9BWF3	Homo sapiens	Metazoa	364	False
 O95359	Homo sapiens	Metazoa	2948	False
 P14635	Homo sapiens	Metazoa	433	False
 Q15942	Homo sapiens	Metazoa	572	False
 Q4JDL3	Homo sapiens	Metazoa	420	False
+Q6P2H8	Homo sapiens	Metazoa	277	False
+Q9BWF3	Homo sapiens	Metazoa	364	False
 Q9NS91	Homo sapiens	Metazoa	495	False
 Q9NY27	Homo sapiens	Metazoa	417	False
 O00522	Homo sapiens	Metazoa	736	False
@@ -5450,8 +5450,8 @@ P26045	Homo sapiens	Metazoa	913	False
 P56750	Homo sapiens	Metazoa	224	True
 Q2M3C6	Homo sapiens	Metazoa	523	False
 P04083	Homo sapiens	Metazoa	346	False
-P35612	Homo sapiens	Metazoa	726	False
 O95471	Homo sapiens	Metazoa	211	True
+P35612	Homo sapiens	Metazoa	726	False
 Q04609	Homo sapiens	Metazoa	750	True
 Q5TCQ9	Homo sapiens	Metazoa	1481	False
 Q96QZ7	Homo sapiens	Metazoa	1491	False
@@ -5464,25 +5464,25 @@ Q5VWP2	Homo sapiens	Metazoa	391	False
 Q8N8Q3	Homo sapiens	Metazoa	282	False
 Q8TAP9	Homo sapiens	Metazoa	179	False
 Q96K30	Homo sapiens	Metazoa	269	False
-O75558	Homo sapiens	Metazoa	287	False
 O15245	Homo sapiens	Metazoa	554	True
+O75558	Homo sapiens	Metazoa	287	False
 P02786	Homo sapiens	Metazoa	760	True
+P51808	Homo sapiens	Metazoa	116	False
+Q8IY26	Homo sapiens	Metazoa	295	False
+Q9NRN9	Homo sapiens	Metazoa	209	False
 O43189	Homo sapiens	Metazoa	567	False
 O75116	Homo sapiens	Metazoa	1388	False
 P0DMV8	Homo sapiens	Metazoa	641	False
-P51808	Homo sapiens	Metazoa	116	False
 P60510	Homo sapiens	Metazoa	307	False
 Q13015	Homo sapiens	Metazoa	90	False
 Q5MIZ7	Homo sapiens	Metazoa	849	False
 Q86UE8	Homo sapiens	Metazoa	772	False
-Q8IY26	Homo sapiens	Metazoa	295	False
 Q9H0N0	Homo sapiens	Metazoa	254	False
-Q9NRN9	Homo sapiens	Metazoa	209	False
 Q9Y2D1	Homo sapiens	Metazoa	282	False
 O00180	Homo sapiens	Metazoa	336	True
 P29033	Homo sapiens	Metazoa	226	True
-O95255	Homo sapiens	Metazoa	1503	True
 P51810	Homo sapiens	Metazoa	404	True
+O95255	Homo sapiens	Metazoa	1503	True
 Q96DZ5	Homo sapiens	Metazoa	547	False
 O95239	Homo sapiens	Metazoa	1232	False
 P61978	Homo sapiens	Metazoa	463	False
@@ -5491,13 +5491,13 @@ O00425	Homo sapiens	Metazoa	579	False
 Q86UD0	Homo sapiens	Metazoa	394	False
 O14757	Homo sapiens	Metazoa	476	False
 P47712	Homo sapiens	Metazoa	749	False
-P51114	Homo sapiens	Metazoa	621	False
 P57088	Homo sapiens	Metazoa	247	True
 Q15020	Homo sapiens	Metazoa	963	False
 Q8IY37	Homo sapiens	Metazoa	1157	False
 Q92830	Homo sapiens	Metazoa	837	False
 Q9BWF2	Homo sapiens	Metazoa	469	False
 Q9GZZ9	Homo sapiens	Metazoa	404	False
+P51114	Homo sapiens	Metazoa	621	False
 P21826	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	554	False
 O15056	Homo sapiens	Metazoa	1496	False
 O95377	Homo sapiens	Metazoa	273	True
@@ -5518,16 +5518,16 @@ Q14699	Homo sapiens	Metazoa	578	False
 P06734	Homo sapiens	Metazoa	321	True
 P35241	Homo sapiens	Metazoa	583	False
 Q8N6U8	Homo sapiens	Metazoa	529	True
-P62166	Homo sapiens	Metazoa	190	False
 O43451	Homo sapiens	Metazoa	2753	True
 P22413	Homo sapiens	Metazoa	925	True
-O14523	Homo sapiens	Metazoa	706	True
+P62166	Homo sapiens	Metazoa	190	False
 P98196	Homo sapiens	Metazoa	1134	True
+O14523	Homo sapiens	Metazoa	706	True
 Q8TEW0	Homo sapiens	Metazoa	1356	False
 Q9NZV8	Homo sapiens	Metazoa	630	False
 Q96AC1	Homo sapiens	Metazoa	680	False
-P50748	Homo sapiens	Metazoa	2209	False
 Q9HAI6	Homo sapiens	Metazoa	301	False
+P50748	Homo sapiens	Metazoa	2209	False
 O43294	Homo sapiens	Metazoa	461	False
 O95714	Homo sapiens	Metazoa	4834	False
 P49790	Homo sapiens	Metazoa	1475	False
@@ -5540,8 +5540,8 @@ O75410	Homo sapiens	Metazoa	805	False
 Q5EE01	Homo sapiens	Metazoa	88	False
 Q8WXG1	Homo sapiens	Metazoa	361	False
 A5PKW4	Homo sapiens	Metazoa	1024	False
-Q9Y5S8	Homo sapiens	Metazoa	564	True
 P05981	Homo sapiens	Metazoa	417	True
+Q9Y5S8	Homo sapiens	Metazoa	564	True
 Q6P9F0	Homo sapiens	Metazoa	684	False
 D3ZDM7	Rattus norvegicus	Metazoa	341	False
 P30952	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	554	False
@@ -5569,13 +5569,13 @@ Q8VHK0	Rattus norvegicus	Metazoa	320	False
 Q96RL7	Homo sapiens	Metazoa	3174	False
 Q8IU99	Homo sapiens	Metazoa	346	True
 Q9NV70	Homo sapiens	Metazoa	894	False
-Q6UXY1	Homo sapiens	Metazoa	529	False
 Q16760	Homo sapiens	Metazoa	1214	False
+Q6UXY1	Homo sapiens	Metazoa	529	False
 Q9P0L9	Homo sapiens	Metazoa	805	False
 Q13772	Homo sapiens	Metazoa	614	False
-Q9BRG1	Homo sapiens	Metazoa	176	False
 Q8TDG2	Homo sapiens	Metazoa	376	False
 Q96FS4	Homo sapiens	Metazoa	1042	False
+Q9BRG1	Homo sapiens	Metazoa	176	False
 Q9ULX6	Homo sapiens	Metazoa	646	False
 Q93062	Homo sapiens	Metazoa	196	False
 Q9Y6M1	Homo sapiens	Metazoa	599	False
@@ -5620,8 +5620,8 @@ Q15038	Homo sapiens	Metazoa	168	False
 Q6IE81	Homo sapiens	Metazoa	842	False
 O60266	Homo sapiens	Metazoa	1144	True
 O95466	Homo sapiens	Metazoa	1100	False
-Q8WXI7	Homo sapiens	Metazoa	14507	False
 Q9Y6H6	Homo sapiens	Metazoa	103	True
+Q8WXI7	Homo sapiens	Metazoa	14507	False
 P21964	Homo sapiens	Metazoa	271	True
 P32245	Homo sapiens	Metazoa	332	True
 Q2WGJ9	Homo sapiens	Metazoa	1857	False
@@ -5656,18 +5656,18 @@ Q8N9A8	Homo sapiens	Metazoa	125	True
 Q8TBM8	Homo sapiens	Metazoa	379	False
 Q9P2K9	Homo sapiens	Metazoa	1392	True
 Q9UPV0	Homo sapiens	Metazoa	1460	False
+Q96B67	Homo sapiens	Metazoa	414	False
 O00219	Homo sapiens	Metazoa	553	True
 O75923	Homo sapiens	Metazoa	2080	False
 P27448	Homo sapiens	Metazoa	753	False
-Q96B67	Homo sapiens	Metazoa	414	False
 Q9H255	Homo sapiens	Metazoa	320	True
-Q49MI3	Homo sapiens	Metazoa	558	False
 Q9HD42	Homo sapiens	Metazoa	196	False
+Q49MI3	Homo sapiens	Metazoa	558	False
 P45844	Homo sapiens	Metazoa	678	False
 P61073	Homo sapiens	Metazoa	352	True
-Q15858	Homo sapiens	Metazoa	1988	False
 Q63HR2	Homo sapiens	Metazoa	1409	False
 Q9H1K0	Homo sapiens	Metazoa	784	False
+Q15858	Homo sapiens	Metazoa	1988	False
 Q13061	Homo sapiens	Metazoa	729	True
 Q8NEC5	Homo sapiens	Metazoa	780	False
 O35864	Mus musculus	Metazoa	334	False
@@ -5701,46 +5701,46 @@ P62714	Homo sapiens	Metazoa	309	False
 Q12772	Homo sapiens	Metazoa	1141	False
 Q9Y2G1	Homo sapiens	Metazoa	1151	False
 Q8NFH3	Homo sapiens	Metazoa	380	False
-Q8TC26	Homo sapiens	Metazoa	289	True
 O43597	Homo sapiens	Metazoa	315	False
 P55064	Homo sapiens	Metazoa	265	True
 Q16348	Homo sapiens	Metazoa	729	True
-Q8NE79	Homo sapiens	Metazoa	360	True
+Q8TC26	Homo sapiens	Metazoa	289	True
 Q9NV29	Homo sapiens	Metazoa	134	True
 Q9NY99	Homo sapiens	Metazoa	539	False
+Q8NE79	Homo sapiens	Metazoa	360	True
 P18848	Homo sapiens	Metazoa	351	False
 F5H094	Homo sapiens	Metazoa	687	True
-O75185	Homo sapiens	Metazoa	946	False
 P78380	Homo sapiens	Metazoa	273	True
+O75185	Homo sapiens	Metazoa	946	False
 P18850	Homo sapiens	Metazoa	670	False
+P62081	Homo sapiens	Metazoa	194	False
 Q13123	Homo sapiens	Metazoa	557	False
 Q53HL2	Homo sapiens	Metazoa	280	False
-Q92575	Homo sapiens	Metazoa	508	False
-P62081	Homo sapiens	Metazoa	194	False
 Q8NFH4	Homo sapiens	Metazoa	326	False
 Q8TD16	Homo sapiens	Metazoa	824	False
 Q8WUM0	Homo sapiens	Metazoa	1156	False
+Q92575	Homo sapiens	Metazoa	508	False
 Q6F5E8	Homo sapiens	Metazoa	1435	False
 Q92508	Homo sapiens	Metazoa	2521	True
 Q9NRR3	Homo sapiens	Metazoa	84	False
 Q9Y2Y6	Homo sapiens	Metazoa	226	True
 P02545	Homo sapiens	Metazoa	664	False
-P67775	Homo sapiens	Metazoa	309	False
 P11940	Homo sapiens	Metazoa	636	False
+P67775	Homo sapiens	Metazoa	309	False
 Q6ZVD7	Homo sapiens	Metazoa	989	False
 P61020	Homo sapiens	Metazoa	215	False
-P63096	Homo sapiens	Metazoa	354	False
 Q14451	Homo sapiens	Metazoa	532	False
 Q9ULP9	Homo sapiens	Metazoa	559	False
 Q9UPY5	Homo sapiens	Metazoa	501	True
 Q9UQD0	Homo sapiens	Metazoa	1980	False
+P63096	Homo sapiens	Metazoa	354	False
 Q08AE8	Homo sapiens	Metazoa	756	False
 Q8IXM6	Homo sapiens	Metazoa	262	True
 Q8NDZ2	Homo sapiens	Metazoa	872	False
-Q8NG50	Homo sapiens	Metazoa	284	False
 Q96PP9	Homo sapiens	Metazoa	640	False
-Q9H2X6	Homo sapiens	Metazoa	1198	False
 Q9Y2U8	Homo sapiens	Metazoa	911	False
+Q8NG50	Homo sapiens	Metazoa	284	False
+Q9H2X6	Homo sapiens	Metazoa	1198	False
 Q92819	Homo sapiens	Metazoa	552	True
 Q9Y696	Homo sapiens	Metazoa	253	True
 Q13257	Homo sapiens	Metazoa	205	False
@@ -5768,8 +5768,8 @@ Q8TE54	Homo sapiens	Metazoa	656	True
 Q96NW4	Homo sapiens	Metazoa	1050	False
 Q9NX76	Homo sapiens	Metazoa	183	True
 Q12959	Homo sapiens	Metazoa	904	False
-Q9BX66	Homo sapiens	Metazoa	1292	False
 Q9UPN3	Homo sapiens	Metazoa	7388	False
+Q9BX66	Homo sapiens	Metazoa	1292	False
 P15692	Homo sapiens	Metazoa	395	False
 P20292	Homo sapiens	Metazoa	161	True
 Q86TB9	Homo sapiens	Metazoa	770	False
@@ -5782,8 +5782,8 @@ Q08209	Homo sapiens	Metazoa	521	False
 Q5TAT6	Homo sapiens	Metazoa	717	True
 O15392	Homo sapiens	Metazoa	142	False
 Q0D2I5	Homo sapiens	Metazoa	559	False
-Q15078	Homo sapiens	Metazoa	307	False
 Q9NXE4	Homo sapiens	Metazoa	866	False
+Q15078	Homo sapiens	Metazoa	307	False
 P25686	Homo sapiens	Metazoa	324	False
 Q9BT78	Homo sapiens	Metazoa	406	False
 Q99527	Homo sapiens	Metazoa	375	True
@@ -5808,14 +5808,14 @@ Q9NRA8	Homo sapiens	Metazoa	985	False
 Q9Y6K0	Homo sapiens	Metazoa	416	True
 Q8NEZ2	Homo sapiens	Metazoa	397	False
 Q8NF91	Homo sapiens	Metazoa	8797	False
+Q96J66	Homo sapiens	Metazoa	1382	False
 P08195	Homo sapiens	Metazoa	529	True
 P60953	Homo sapiens	Metazoa	191	False
 P81274	Homo sapiens	Metazoa	684	False
-Q96J66	Homo sapiens	Metazoa	1382	False
 Q0D9C4	Oryza sativa subsp. japonica	Viridiplantae	492	False
-Q96CX2	Homo sapiens	Metazoa	325	False
 P13796	Homo sapiens	Metazoa	627	False
 Q8IVE3	Homo sapiens	Metazoa	1493	False
+Q96CX2	Homo sapiens	Metazoa	325	False
 Q96NR3	Homo sapiens	Metazoa	888	True
 Q8TCQ1	Homo sapiens	Metazoa	289	False
 Q687X5	Homo sapiens	Metazoa	459	False
@@ -5844,9 +5844,9 @@ P51587	Homo sapiens	Metazoa	3418	False
 Q7Z6E9	Homo sapiens	Metazoa	1792	False
 Q9BXU7	Homo sapiens	Metazoa	913	False
 Q9NPG3	Homo sapiens	Metazoa	1134	False
+Q14739	Homo sapiens	Metazoa	615	False
 Q8N668	Homo sapiens	Metazoa	190	False
 O75190	Homo sapiens	Metazoa	326	False
-Q14739	Homo sapiens	Metazoa	615	False
 Q9Y265	Homo sapiens	Metazoa	456	False
 Q92621	Homo sapiens	Metazoa	2012	False
 Q9NRM7	Homo sapiens	Metazoa	1088	False
@@ -5854,12 +5854,12 @@ Q16513	Homo sapiens	Metazoa	984	False
 Q9NQS7	Homo sapiens	Metazoa	918	False
 Q8NFH5	Homo sapiens	Metazoa	326	False
 O94886	Homo sapiens	Metazoa	807	True
+Q3SXY8	Homo sapiens	Metazoa	428	False
 Q5T3F8	Homo sapiens	Metazoa	832	True
 Q99569	Homo sapiens	Metazoa	1192	False
-Q3SXY8	Homo sapiens	Metazoa	428	False
+P17861	Homo sapiens	Metazoa	261	False
 P46060	Homo sapiens	Metazoa	587	False
 Q7Z403	Homo sapiens	Metazoa	805	False
-P17861	Homo sapiens	Metazoa	261	False
 Q1W6H9	Homo sapiens	Metazoa	321	False
 P56962	Homo sapiens	Metazoa	302	False
 Q6NT76	Homo sapiens	Metazoa	420	False
@@ -5872,9 +5872,9 @@ Q96N96	Homo sapiens	Metazoa	652	False
 A8CG34	Homo sapiens	Metazoa	1229	True
 P06748	Homo sapiens	Metazoa	294	False
 Q08211	Homo sapiens	Metazoa	1270	False
-Q8TC05	Homo sapiens	Metazoa	714	False
 Q9BZE9	Homo sapiens	Metazoa	553	False
 Q9BZF1	Homo sapiens	Metazoa	889	False
+Q8TC05	Homo sapiens	Metazoa	714	False
 Q13496	Homo sapiens	Metazoa	603	False
 Q86YS7	Homo sapiens	Metazoa	1000	False
 Q8NI35	Homo sapiens	Metazoa	1801	False
@@ -5907,29 +5907,29 @@ Q9VAH9	Drosophila melanogaster	Metazoa	597	False
 Q9WTZ9	Mus musculus	Metazoa	124	False
 Q9UER7	Homo sapiens	Metazoa	740	False
 P20309	Homo sapiens	Metazoa	590	True
+Q04656	Homo sapiens	Metazoa	1500	False
 Q7Z698	Homo sapiens	Metazoa	418	False
 Q9NVD7	Homo sapiens	Metazoa	372	False
-Q04656	Homo sapiens	Metazoa	1500	False
 O95476	Homo sapiens	Metazoa	244	True
 Q5TB80	Homo sapiens	Metazoa	1403	False
 Q8NI77	Homo sapiens	Metazoa	898	False
 Q96EV8	Homo sapiens	Metazoa	351	False
 O94901	Homo sapiens	Metazoa	785	False
 P20794	Homo sapiens	Metazoa	623	False
+Q96SB4	Homo sapiens	Metazoa	655	False
 Q00534	Homo sapiens	Metazoa	326	False
 Q68CJ9	Homo sapiens	Metazoa	461	False
 Q96BA8	Homo sapiens	Metazoa	519	False
-Q96SB4	Homo sapiens	Metazoa	655	False
 O75312	Homo sapiens	Metazoa	459	False
 Q12873	Homo sapiens	Metazoa	2000	False
 Q96AZ6	Homo sapiens	Metazoa	181	False
 Q9H2D6	Homo sapiens	Metazoa	2365	False
-O43150	Homo sapiens	Metazoa	1006	False
 P17661	Homo sapiens	Metazoa	470	False
 Q8IZK6	Homo sapiens	Metazoa	566	True
 Q92581	Homo sapiens	Metazoa	701	True
 Q9NZN3	Homo sapiens	Metazoa	535	False
 Q9Y4G6	Homo sapiens	Metazoa	2542	False
+O43150	Homo sapiens	Metazoa	1006	False
 O15504	Homo sapiens	Metazoa	423	False
 P06730	Homo sapiens	Metazoa	217	False
 Q99720	Homo sapiens	Metazoa	223	True
@@ -5960,10 +5960,10 @@ P50402	Homo sapiens	Metazoa	254	False
 Q9UGP4	Homo sapiens	Metazoa	676	False
 Q15286	Homo sapiens	Metazoa	201	False
 Q9P0L0	Homo sapiens	Metazoa	249	False
-Q16637	Homo sapiens	Metazoa	294	False
 Q9BVI4	Homo sapiens	Metazoa	516	False
 Q9UNH7	Homo sapiens	Metazoa	406	False
 O76039	Homo sapiens	Metazoa	960	False
+Q16637	Homo sapiens	Metazoa	294	False
 Q9NZU7	Homo sapiens	Metazoa	370	False
 Q96266	Arabidopsis thaliana	Viridiplantae	263	False
 Q9SL92	Arabidopsis thaliana	Viridiplantae	367	False
@@ -6029,19 +6029,19 @@ P20591	Homo sapiens	Metazoa	662	False
 P49454	Homo sapiens	Metazoa	3114	False
 Q16873	Homo sapiens	Metazoa	150	True
 Q5BJF2	Homo sapiens	Metazoa	176	True
-P42566	Homo sapiens	Metazoa	896	False
 Q9UQ49	Homo sapiens	Metazoa	428	False
+P42566	Homo sapiens	Metazoa	896	False
 Q9NQC7	Homo sapiens	Metazoa	956	False
 O43633	Homo sapiens	Metazoa	222	False
 Q9NYB9	Homo sapiens	Metazoa	513	False
 Q07157	Homo sapiens	Metazoa	1748	False
 P40581	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	163	False
 Q9NS23	Homo sapiens	Metazoa	344	False
+O94875	Homo sapiens	Metazoa	1100	False
 P51787	Homo sapiens	Metazoa	676	False
 Q6ZNL6	Homo sapiens	Metazoa	1462	False
 Q8IUN9	Homo sapiens	Metazoa	316	True
 Q9NUM4	Homo sapiens	Metazoa	274	False
-O94875	Homo sapiens	Metazoa	1100	False
 Q96KG9	Homo sapiens	Metazoa	808	False
 Q12884	Homo sapiens	Metazoa	760	True
 Q9NZ42	Homo sapiens	Metazoa	101	True
@@ -6050,11 +6050,11 @@ O15553	Homo sapiens	Metazoa	781	False
 P52948	Homo sapiens	Metazoa	1817	False
 Q15691	Homo sapiens	Metazoa	268	False
 Q99J47	Mus musculus	Metazoa	323	True
-O43164	Homo sapiens	Metazoa	708	False
-Q9BQL6	Homo sapiens	Metazoa	677	False
 A2IDD5	Homo sapiens	Metazoa	438	False
+O43164	Homo sapiens	Metazoa	708	False
 Q6T4R5	Homo sapiens	Metazoa	1651	False
 Q96T83	Homo sapiens	Metazoa	725	True
+Q9BQL6	Homo sapiens	Metazoa	677	False
 P42167	Homo sapiens	Metazoa	454	False
 Q96JB5	Homo sapiens	Metazoa	506	False
 Q14494	Homo sapiens	Metazoa	772	True
@@ -6075,26 +6075,26 @@ Q7Z6G8	Homo sapiens	Metazoa	1248	False
 Q15642	Homo sapiens	Metazoa	601	False
 Q8IWZ6	Homo sapiens	Metazoa	715	False
 Q8N3R9	Homo sapiens	Metazoa	675	False
-P25054	Homo sapiens	Metazoa	2843	False
-Q9BXC9	Homo sapiens	Metazoa	721	False
 Q9P0N8	Homo sapiens	Metazoa	246	False
 P15291	Homo sapiens	Metazoa	398	True
+P25054	Homo sapiens	Metazoa	2843	False
+Q9BXC9	Homo sapiens	Metazoa	721	False
 Q93084	Homo sapiens	Metazoa	999	True
 Q9HC98	Homo sapiens	Metazoa	313	False
 Q9Y448	Homo sapiens	Metazoa	316	False
 O95721	Homo sapiens	Metazoa	258	False
+Q9Y4D2	Homo sapiens	Metazoa	1042	True
 P84085	Homo sapiens	Metazoa	180	False
 Q8N3I7	Homo sapiens	Metazoa	341	False
 Q8NFJ9	Homo sapiens	Metazoa	593	False
-Q9Y4D2	Homo sapiens	Metazoa	1042	True
 Q5SNT2	Homo sapiens	Metazoa	666	False
 Q7Z333	Homo sapiens	Metazoa	2677	False
 O15182	Homo sapiens	Metazoa	167	False
 P41208	Homo sapiens	Metazoa	172	False
-Q96RU3	Homo sapiens	Metazoa	617	False
 P17677	Homo sapiens	Metazoa	238	False
 Q8TAC9	Homo sapiens	Metazoa	235	True
 Q8WVQ1	Homo sapiens	Metazoa	401	True
+Q96RU3	Homo sapiens	Metazoa	617	False
 Q9BSW2	Homo sapiens	Metazoa	731	False
 Q9UBW5	Homo sapiens	Metazoa	565	False
 Q91VJ1	Mus musculus	Metazoa	354	False
@@ -6107,16 +6107,16 @@ O43379	Homo sapiens	Metazoa	1518	False
 Q8NHG8	Homo sapiens	Metazoa	242	False
 Q9NRA2	Homo sapiens	Metazoa	495	True
 P41181	Homo sapiens	Metazoa	271	True
-Q96Q89	Homo sapiens	Metazoa	1820	False
 Q9NZJ0	Homo sapiens	Metazoa	730	False
+Q96Q89	Homo sapiens	Metazoa	1820	False
 Q9UBU9	Homo sapiens	Metazoa	619	False
 Q9UH99	Homo sapiens	Metazoa	717	False
 Q86XR7	Homo sapiens	Metazoa	235	False
-Q8TAM2	Homo sapiens	Metazoa	541	False
 Q9BTU6	Homo sapiens	Metazoa	479	False
+Q8TAM2	Homo sapiens	Metazoa	541	False
 Q9SH69	Arabidopsis thaliana	Viridiplantae	487	False
-Q8IXJ6	Homo sapiens	Metazoa	389	False
 Q96EA4	Homo sapiens	Metazoa	605	False
+Q8IXJ6	Homo sapiens	Metazoa	389	False
 P08962	Homo sapiens	Metazoa	238	True
 Q14160	Homo sapiens	Metazoa	1655	False
 Q8IUH5	Homo sapiens	Metazoa	632	False
@@ -6158,9 +6158,9 @@ Q92974	Homo sapiens	Metazoa	986	False
 P05066	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	565	False
 Q9XI00	Arabidopsis thaliana	Viridiplantae	328	False
 O75970	Homo sapiens	Metazoa	2070	False
-P49768	Homo sapiens	Metazoa	467	True
 P51790	Homo sapiens	Metazoa	818	False
 Q01628	Homo sapiens	Metazoa	133	False
+P49768	Homo sapiens	Metazoa	467	True
 Q5VT06	Homo sapiens	Metazoa	3117	False
 P51955	Homo sapiens	Metazoa	445	False
 Q9BW27	Homo sapiens	Metazoa	656	False
@@ -6189,8 +6189,8 @@ Q14203	Homo sapiens	Metazoa	1278	False
 Q13618	Homo sapiens	Metazoa	768	False
 Q9NZI8	Homo sapiens	Metazoa	577	False
 Q9BZH6	Homo sapiens	Metazoa	1224	False
-Q13563	Homo sapiens	Metazoa	968	False
 Q6ZU64	Homo sapiens	Metazoa	1925	False
+Q13563	Homo sapiens	Metazoa	968	False
 O75844	Homo sapiens	Metazoa	475	True
 Q00613	Homo sapiens	Metazoa	529	False
 Q5FBB7	Homo sapiens	Metazoa	561	False
@@ -6232,8 +6232,8 @@ O95271	Homo sapiens	Metazoa	1327	False
 Q13286	Homo sapiens	Metazoa	438	True
 Q03001	Homo sapiens	Metazoa	7570	False
 Q96RQ1	Homo sapiens	Metazoa	377	True
-P61006	Homo sapiens	Metazoa	207	False
 Q9GZV3	Homo sapiens	Metazoa	580	True
+P61006	Homo sapiens	Metazoa	207	False
 P24004	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	1043	False
 O43805	Homo sapiens	Metazoa	119	False
 Q14511	Homo sapiens	Metazoa	834	False
@@ -7434,6 +7434,7 @@ Q8C1E7	Mus musculus	Metazoa	343	False
 Q50L42	Mus musculus	Metazoa	875	False
 D3ZUI5	Rattus norvegicus	Metazoa	1133	False
 P27450	Arabidopsis thaliana	Viridiplantae	419	False
+A2AMM0	Mus musculus	Metazoa	362	False
 P00044	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	109	False
 P36552	Mus musculus	Metazoa	443	False
 P38075	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	228	False
@@ -7441,7 +7442,6 @@ P62894	Bos taurus	Metazoa	105	False
 P84029	Drosophila melanogaster	Metazoa	108	False
 Q12511	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	572	False
 Q9JIY5	Mus musculus	Metazoa	458	False
-A2AMM0	Mus musculus	Metazoa	362	False
 Q57W55	Trypanosoma brucei brucei (strain 927/4 GUTat10.1)	Other	655	False
 Q9Z0X1	Mus musculus	Metazoa	612	False
 Q5SWZ9	Mus musculus	Metazoa	221	True
@@ -11434,8 +11434,8 @@ Q96321	Arabidopsis thaliana	Viridiplantae	532	False
 Q9ERZ6	Mus musculus	Metazoa	759	False
 Q9JJF2	Mus musculus	Metazoa	443	False
 Q9V3H8	Drosophila melanogaster	Metazoa	133	False
-Q93654	Caenorhabditis elegans	Metazoa	245	False
 F4JYC8	Arabidopsis thaliana	Viridiplantae	1706	False
+Q93654	Caenorhabditis elegans	Metazoa	245	False
 Q93WX6	Arabidopsis thaliana	Viridiplantae	463	False
 O35465	Mus musculus	Metazoa	402	False
 Q497L9	Mus musculus	Metazoa	629	True
@@ -11518,9 +11518,9 @@ P58281	Mus musculus	Metazoa	960	False
 Q03265	Mus musculus	Metazoa	553	False
 Q80X86	Mus musculus	Metazoa	340	False
 Q8VCX5	Mus musculus	Metazoa	477	False
-P79114	Bos taurus	Metazoa	2052	False
 Q91Z67	Mus musculus	Metazoa	1071	False
 Q9R0N8	Mus musculus	Metazoa	511	True
+P79114	Bos taurus	Metazoa	2052	False
 Q12275	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	1648	False
 O18412	Drosophila melanogaster	Metazoa	718	False
 O22049	Arabidopsis thaliana	Viridiplantae	353	False
@@ -11613,11 +11613,11 @@ P62746	Mus musculus	Metazoa	196	False
 P39962	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	524	False
 Q2IBC5	Rattus norvegicus	Metazoa	162	False
 Q66WT7	Bos taurus	Metazoa	162	False
+P36017	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	210	False
 P00158	Mus musculus	Metazoa	381	True
 P00423	Bos taurus	Metazoa	169	False
 P08067	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	215	True
 P32839	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	456	True
-P36017	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	210	False
 P38825	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	639	True
 P40556	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	373	True
 P43023	Mus musculus	Metazoa	97	True
@@ -11733,8 +11733,8 @@ Q9W088	Drosophila melanogaster	Metazoa	431	False
 Q9ZVW2	Arabidopsis thaliana	Viridiplantae	995	False
 A4FVP2	Arabidopsis thaliana	Viridiplantae	565	False
 Q9LU64	Arabidopsis thaliana	Viridiplantae	305	False
-Q9LX99	Arabidopsis thaliana	Viridiplantae	1273	False
 O24527	Arabidopsis thaliana	Viridiplantae	836	False
+Q9LX99	Arabidopsis thaliana	Viridiplantae	1273	False
 Q5EGY4	Rattus norvegicus	Metazoa	198	False
 Q9WTR8	Rattus norvegicus	Metazoa	1696	False
 Q9FGT8	Arabidopsis thaliana	Viridiplantae	186	False
@@ -11912,8 +11912,8 @@ Q12267	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	1418	False
 Q64434	Mus musculus	Metazoa	451	False
 Q91WK7	Mus musculus	Metazoa	299	False
 Q95QI7	Caenorhabditis elegans	Metazoa	892	False
-Q62417	Mus musculus	Metazoa	1290	False
 Q9JMG3	Mus musculus	Metazoa	245	True
+Q62417	Mus musculus	Metazoa	1290	False
 Q7K3L1	Drosophila melanogaster	Metazoa	921	False
 Q9WVC3	Mus musculus	Metazoa	162	False
 A0A2P1GIW3	Catharanthus roseus	Viridiplantae	320	False
@@ -12419,8 +12419,8 @@ P46561	Caenorhabditis elegans	Metazoa	538	False
 Q6PDS3	Mus musculus	Metazoa	724	False
 O70585	Mus musculus	Metazoa	659	False
 Q9QXJ1	Mus musculus	Metazoa	710	False
-P67999	Rattus norvegicus	Metazoa	525	False
 P36060	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	302	True
+P67999	Rattus norvegicus	Metazoa	525	False
 P52296	Rattus norvegicus	Metazoa	875	False
 P91276	Caenorhabditis elegans	Metazoa	531	False
 Q00899	Mus musculus	Metazoa	414	False
@@ -12871,21 +12871,22 @@ Q9DBM0	Mus musculus	Metazoa	673	False
 Q9FMF5	Arabidopsis thaliana	Viridiplantae	746	False
 Q9JHI9	Mus musculus	Metazoa	570	True
 Q9XUB9	Caenorhabditis elegans	Metazoa	634	False
-O54784	Mus musculus	Metazoa	448	False
 P83103	Drosophila melanogaster	Metazoa	566	False
 Q28165	Bos taurus	Metazoa	306	False
-Q3TQ03	Mus musculus	Metazoa	375	False
 Q54HC6	Dictyostelium discoideum	Other	1460	False
-Q7XA66	Arabidopsis thaliana	Viridiplantae	242	False
 Q8MQX9	Drosophila melanogaster	Metazoa	1174	False
 Q8R1N0	Mus musculus	Metazoa	363	False
 Q8VC56	Mus musculus	Metazoa	488	False
-Q923W1	Mus musculus	Metazoa	853	False
 Q9QXM1	Mus musculus	Metazoa	983	False
+O54784	Mus musculus	Metazoa	448	False
+Q3TQ03	Mus musculus	Metazoa	375	False
+Q7XA66	Arabidopsis thaliana	Viridiplantae	242	False
+Q923W1	Mus musculus	Metazoa	853	False
 Q8S4F6	Arabidopsis thaliana	Viridiplantae	510	False
+Q9NTK1	Homo sapiens	Metazoa	212	False
+P16892	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	353	False
 O54943	Mus musculus	Metazoa	1257	False
 P16554	Drosophila melanogaster	Metazoa	556	False
-P16892	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	353	False
 P38557	Arabidopsis thaliana	Viridiplantae	474	False
 P93002	Arabidopsis thaliana	Viridiplantae	593	False
 Q0WVH0	Arabidopsis thaliana	Viridiplantae	594	False
@@ -13046,14 +13047,12 @@ Q8GXU8	Arabidopsis thaliana	Viridiplantae	356	False
 Q8VY77	Arabidopsis thaliana	Viridiplantae	91	True
 Q9SYM0	Arabidopsis thaliana	Viridiplantae	333	False
 Q29455	Bos taurus	Metazoa	198	False
-O23530	Arabidopsis thaliana	Viridiplantae	1437	False
-P25293	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	417	False
-Q9QZ04	Mus musculus	Metazoa	1284	False
-Q9SU72	Arabidopsis thaliana	Viridiplantae	623	False
 O18158	Caenorhabditis elegans	Metazoa	1151	False
+O23530	Arabidopsis thaliana	Viridiplantae	1437	False
 O54972	Mus musculus	Metazoa	620	False
 O82504	Arabidopsis thaliana	Viridiplantae	1133	False
 P04786	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	769	False
+P25293	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	417	False
 P29617	Drosophila melanogaster	Metazoa	1703	False
 P30822	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	1084	False
 P39015	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	273	False
@@ -13066,6 +13065,8 @@ Q54I18	Dictyostelium discoideum	Other	1046	False
 Q7TQK0	Mus musculus	Metazoa	723	False
 Q80T69	Mus musculus	Metazoa	795	False
 Q9M297	Arabidopsis thaliana	Viridiplantae	1256	False
+Q9QZ04	Mus musculus	Metazoa	1284	False
+Q9SU72	Arabidopsis thaliana	Viridiplantae	623	False
 Q9VEX5	Drosophila melanogaster	Metazoa	689	False
 Q9Z2F6	Mus musculus	Metazoa	448	False
 Q94A03	Arabidopsis thaliana	Viridiplantae	391	False
@@ -13136,25 +13137,25 @@ P16522	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	626	False
 P25233	Mus musculus	Metazoa	325	False
 P40460	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	691	False
 P41695	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	1021	False
-P50464	Caenorhabditis elegans	Metazoa	348	False
 P70399	Mus musculus	Metazoa	1969	False
 Q04477	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	213	False
-Q3UQS8	Mus musculus	Metazoa	1199	False
-Q63844	Mus musculus	Metazoa	380	False
 Q6ZWR6	Mus musculus	Metazoa	8799	False
 Q9QYM8	Mus musculus	Metazoa	241	False
 Q9U1H9	Drosophila melanogaster	Metazoa	672	False
+P50464	Caenorhabditis elegans	Metazoa	348	False
+Q3UQS8	Mus musculus	Metazoa	1199	False
+Q63844	Mus musculus	Metazoa	380	False
 Q9VUQ5	Drosophila melanogaster	Metazoa	1214	False
 A9C3R8	Danio rerio	Metazoa	532	False
 A9C3R9	Danio rerio	Metazoa	532	False
 P12624	Bos taurus	Metazoa	333	False
 P26645	Mus musculus	Metazoa	309	False
 P51577	Rattus norvegicus	Metazoa	388	True
+P91926	Drosophila melanogaster	Metazoa	940	False
 P97348	Mus musculus	Metazoa	210	False
 Q7DM58	Arabidopsis thaliana	Viridiplantae	1516	True
 Q8T062	Drosophila melanogaster	Metazoa	1040	True
 Q9D658	Mus musculus	Metazoa	173	False
-P91926	Drosophila melanogaster	Metazoa	940	False
 P50085	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	310	True
 P50093	Caenorhabditis elegans	Metazoa	294	True
 Q06324	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	491	False
@@ -13346,19 +13347,19 @@ Q9LZD0	Arabidopsis thaliana	Viridiplantae	599	False
 Q9STS7	Arabidopsis thaliana	Viridiplantae	353	False
 Q9CQB5	Mus musculus	Metazoa	135	True
 Q1M168	Rattus norvegicus	Metazoa	372	False
+P17427	Mus musculus	Metazoa	938	False
 P62833	Bos taurus	Metazoa	184	False
 P97520	Rattus norvegicus	Metazoa	352	True
 Q8BJQ4	Mus musculus	Metazoa	232	False
-P17427	Mus musculus	Metazoa	938	False
 P0C6T3	Rattus norvegicus	Metazoa	269	True
 Q02248	Mus musculus	Metazoa	781	False
 Q6ZWQ0	Mus musculus	Metazoa	6874	False
-P20070	Rattus norvegicus	Metazoa	301	False
 A2SWM2	Danio rerio	Metazoa	504	True
 Q80WM3	Mus musculus	Metazoa	160	False
 Q8BWB6	Mus musculus	Metazoa	489	False
 Q8R1B5	Mus musculus	Metazoa	158	False
 Q93227	Caenorhabditis elegans	Metazoa	431	False
+P20070	Rattus norvegicus	Metazoa	301	False
 P25028	Drosophila melanogaster	Metazoa	696	False
 P33895	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	451	False
 P34766	Caenorhabditis elegans	Metazoa	270	False
@@ -13439,10 +13440,10 @@ P53298	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	406	False
 Q03048	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	143	False
 Q0JJ05	Oryza sativa subsp. japonica	Viridiplantae	987	False
 Q10758	Rattus norvegicus	Metazoa	483	False
+Q7KN62	Drosophila melanogaster	Metazoa	801	False
 Q9FHM4	Arabidopsis thaliana	Viridiplantae	707	False
 Q9V6Q2	Drosophila melanogaster	Metazoa	225	False
 Q9VCC0	Drosophila melanogaster	Metazoa	354	False
-Q7KN62	Drosophila melanogaster	Metazoa	801	False
 Q9VQ91	Drosophila melanogaster	Metazoa	576	False
 P82715	Arabidopsis thaliana	Viridiplantae	297	False
 Q42029	Arabidopsis thaliana	Viridiplantae	263	False
@@ -13528,10 +13529,10 @@ Q9LU10	Arabidopsis thaliana	Viridiplantae	448	False
 Q9SCY2	Arabidopsis thaliana	Viridiplantae	208	False
 O88466	Mus musculus	Metazoa	1888	False
 P05205	Drosophila melanogaster	Metazoa	206	False
-P53874	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	792	False
-P57725	Mus musculus	Metazoa	372	False
 P17955	Rattus norvegicus	Metazoa	525	False
 P47054	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	1683	False
+P53874	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	792	False
+P57725	Mus musculus	Metazoa	372	False
 O82204	Arabidopsis thaliana	Viridiplantae	143	False
 P48678	Mus musculus	Metazoa	665	False
 Q0VGT2	Mus musculus	Metazoa	1544	False
@@ -13542,13 +13543,13 @@ Q9SF32	Arabidopsis thaliana	Viridiplantae	454	False
 Q9Z0P7	Mus musculus	Metazoa	484	False
 F6ZDS4	Mus musculus	Metazoa	2431	False
 Q9VKJ3	Drosophila melanogaster	Metazoa	1411	False
+Q00684	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	551	False
+Q9LV85	Arabidopsis thaliana	Viridiplantae	564	False
 P34087	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	171	False
 P46938	Mus musculus	Metazoa	488	False
 P63085	Mus musculus	Metazoa	358	False
-Q00684	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	551	False
 Q60809	Mus musculus	Metazoa	285	False
 Q8IH18	Drosophila melanogaster	Metazoa	1010	False
-Q9LV85	Arabidopsis thaliana	Viridiplantae	564	False
 P10852	Mus musculus	Metazoa	526	True
 P19145	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	602	False
 P29473	Bos taurus	Metazoa	1205	False
@@ -13627,10 +13628,10 @@ Q9C639	Arabidopsis thaliana	Viridiplantae	256	False
 Q9S7J7	Arabidopsis thaliana	Viridiplantae	265	False
 Q9S7M0	Arabidopsis thaliana	Viridiplantae	265	False
 Q9SZC9	Arabidopsis thaliana	Viridiplantae	949	False
-O35625	Mus musculus	Metazoa	863	False
 E0CZ42	Mus musculus	Metazoa	1862	False
 E9Q236	Mus musculus	Metazoa	1325	True
 G5EET6	Caenorhabditis elegans	Metazoa	818	False
+O35625	Mus musculus	Metazoa	863	False
 Q3T9X0	Mus musculus	Metazoa	538	True
 Q5DTT2	Mus musculus	Metazoa	1024	False
 Q63089	Rattus norvegicus	Metazoa	556	True
@@ -13664,47 +13665,47 @@ Q924N4	Mus musculus	Metazoa	1150	False
 Q9CWR0	Mus musculus	Metazoa	618	False
 Q9QXP0	Mus musculus	Metazoa	498	True
 Q9Z1F2	Rattus norvegicus	Metazoa	673	True
-P22561	Mus musculus	Metazoa	449	False
 Q3UPF5	Mus musculus	Metazoa	996	False
-Q9XFR5	Arabidopsis thaliana	Viridiplantae	268	False
-O88846	Rattus norvegicus	Metazoa	194	False
-Q9VWE6	Drosophila melanogaster	Metazoa	2111	False
+P22561	Mus musculus	Metazoa	449	False
 Q5RJQ4	Rattus norvegicus	Metazoa	350	False
 Q8MUJ1	Drosophila melanogaster	Metazoa	415	True
 Q9M2R0	Arabidopsis thaliana	Viridiplantae	773	False
+Q9XFR5	Arabidopsis thaliana	Viridiplantae	268	False
 O08966	Mus musculus	Metazoa	556	True
+O88846	Rattus norvegicus	Metazoa	194	False
 Q61451	Mus musculus	Metazoa	219	True
 Q80VM7	Mus musculus	Metazoa	985	False
 Q9C8K2	Arabidopsis thaliana	Viridiplantae	687	False
 Q9R0W2	Rattus norvegicus	Metazoa	555	True
+Q9VWE6	Drosophila melanogaster	Metazoa	2111	False
 Q01667	Arabidopsis thaliana	Viridiplantae	241	False
 Q9C6Z1	Arabidopsis thaliana	Viridiplantae	589	False
 Q9SHR7	Arabidopsis thaliana	Viridiplantae	265	False
 F4IIM1	Arabidopsis thaliana	Viridiplantae	2150	False
 O04209	Arabidopsis thaliana	Viridiplantae	258	False
+O88551	Mus musculus	Metazoa	211	True
 P34164	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	415	False
 P42951	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	607	False
+Q00977	Mus musculus	Metazoa	226	True
 Q02201	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	448	False
 Q06389	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	190	False
 Q99JZ7	Mus musculus	Metazoa	461	False
 Q99N50	Mus musculus	Metazoa	950	False
-O88551	Mus musculus	Metazoa	211	True
-Q00977	Mus musculus	Metazoa	226	True
 Q9R0Q8	Mus musculus	Metazoa	214	True
 O55242	Mus musculus	Metazoa	223	True
 P08456	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	276	True
 Q8L844	Arabidopsis thaliana	Viridiplantae	709	False
 P13231	Dictyostelium discoideum	Other	118	False
 P51637	Mus musculus	Metazoa	151	False
-P52286	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	194	False
-Q09601	Caenorhabditis elegans	Metazoa	381	False
 O22873	Arabidopsis thaliana	Viridiplantae	367	False
 O35346	Rattus norvegicus	Metazoa	1055	False
+P52286	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	194	False
 P70372	Mus musculus	Metazoa	326	False
+Q09601	Caenorhabditis elegans	Metazoa	381	False
 Q5XET5	Arabidopsis thaliana	Viridiplantae	511	False
 Q9PVF8	Danio rerio	Metazoa	907	False
-Q05816	Mus musculus	Metazoa	135	False
 O22208	Arabidopsis thaliana	Viridiplantae	721	False
+Q05816	Mus musculus	Metazoa	135	False
 Q9VZ23	Drosophila melanogaster	Metazoa	216	False
 P38217	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	918	False
 P40615	Rattus norvegicus	Metazoa	509	False
@@ -13760,15 +13761,15 @@ Q21227	Caenorhabditis elegans	Metazoa	1188	False
 Q95QV8	Caenorhabditis elegans	Metazoa	408	False
 Q9JKY0	Mus musculus	Metazoa	299	False
 Q9SYX2	Arabidopsis thaliana	Viridiplantae	1029	False
-P21708	Rattus norvegicus	Metazoa	380	False
-Q95U54	Drosophila melanogaster	Metazoa	959	False
-Q9W1C5	Drosophila melanogaster	Metazoa	2053	False
 O46043	Drosophila melanogaster	Metazoa	723	False
 O55047	Mus musculus	Metazoa	718	False
+P21708	Rattus norvegicus	Metazoa	380	False
 P47977	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	285	False
 P52912	Mus musculus	Metazoa	386	False
+Q95U54	Drosophila melanogaster	Metazoa	959	False
 Q99383	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	534	False
 Q9SZD4	Arabidopsis thaliana	Viridiplantae	443	False
+Q9W1C5	Drosophila melanogaster	Metazoa	2053	False
 Q058N4	Arabidopsis thaliana	Viridiplantae	459	False
 Q1ACB3	Arabidopsis thaliana	Viridiplantae	386	False
 Q66WT5	Arabidopsis thaliana	Viridiplantae	271	False
@@ -13814,23 +13815,23 @@ Q8T498	Drosophila melanogaster	Metazoa	1580	False
 Q8VIE6	Mus musculus	Metazoa	465	True
 P25992	Drosophila melanogaster	Metazoa	1002	False
 Q9ESV1	Rattus norvegicus	Metazoa	1051	False
-P19327	Rattus norvegicus	Metazoa	422	True
 P35288	Mus musculus	Metazoa	237	False
-P97438	Mus musculus	Metazoa	426	True
-Q3LS21	Mus musculus	Metazoa	402	True
-Q8BZB3	Mus musculus	Metazoa	538	False
 Q8VYR7	Arabidopsis thaliana	Viridiplantae	704	True
 A3KPQ7	Danio rerio	Metazoa	1378	True
 O88713	Mus musculus	Metazoa	188	True
+P19327	Rattus norvegicus	Metazoa	422	True
+P97438	Mus musculus	Metazoa	426	True
 Q38890	Arabidopsis thaliana	Viridiplantae	621	True
-O54942	Mus musculus	Metazoa	218	True
+Q3LS21	Mus musculus	Metazoa	402	True
+Q8BZB3	Mus musculus	Metazoa	538	False
 P38755	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	437	False
+Q64096	Mus musculus	Metazoa	1149	False
+Q924S7	Mus musculus	Metazoa	410	False
+O54942	Mus musculus	Metazoa	218	True
 P52188	Rattus norvegicus	Metazoa	427	True
 Q02738	Mus musculus	Metazoa	266	True
 Q08850	Rattus norvegicus	Metazoa	298	False
 Q61146	Mus musculus	Metazoa	521	True
-Q64096	Mus musculus	Metazoa	1149	False
-Q924S7	Mus musculus	Metazoa	410	False
 Q9EQP2	Mus musculus	Metazoa	541	False
 Q3ZK22	Mus musculus	Metazoa	780	False
 P40458	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	529	False
@@ -13853,16 +13854,16 @@ Q17958	Caenorhabditis elegans	Metazoa	215	False
 Q9FGH9	Arabidopsis thaliana	Viridiplantae	624	False
 Q9JJY3	Mus musculus	Metazoa	655	False
 Q9QX75	Rattus norvegicus	Metazoa	687	True
-P24389	Rattus norvegicus	Metazoa	257	True
 P31414	Arabidopsis thaliana	Viridiplantae	770	True
 Q04705	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	352	True
 Q05062	Caenorhabditis elegans	Metazoa	191	False
-Q18321	Caenorhabditis elegans	Metazoa	482	True
-Q6NXK8	Mus musculus	Metazoa	526	True
 O54709	Mus musculus	Metazoa	232	True
 O54957	Mus musculus	Metazoa	242	True
+P24389	Rattus norvegicus	Metazoa	257	True
 P42893	Rattus norvegicus	Metazoa	762	True
 Q07950	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	538	True
+Q18321	Caenorhabditis elegans	Metazoa	482	True
+Q6NXK8	Mus musculus	Metazoa	526	True
 Q6PE84	Mus musculus	Metazoa	287	True
 Q7TS55	Mus musculus	Metazoa	173	True
 Q9JHL0	Mus musculus	Metazoa	203	True
@@ -13901,18 +13902,18 @@ Q9W2E7	Drosophila melanogaster	Metazoa	346	False
 A2AAJ9	Mus musculus	Metazoa	8886	False
 P22893	Mus musculus	Metazoa	319	False
 Q03898	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	291	False
-Q22227	Caenorhabditis elegans	Metazoa	672	False
-Q61327	Mus musculus	Metazoa	619	False
 P14231	Mus musculus	Metazoa	290	True
 P59648	Mus musculus	Metazoa	80	True
 P97629	Rattus norvegicus	Metazoa	1025	False
+Q22227	Caenorhabditis elegans	Metazoa	672	False
+Q61327	Mus musculus	Metazoa	619	False
 Q8BIK6	Mus musculus	Metazoa	829	True
 Q8K5A9	Rattus norvegicus	Metazoa	228	True
 Q9DBI0	Mus musculus	Metazoa	811	True
+Q80U87	Mus musculus	Metazoa	1080	False
 F4JS25	Arabidopsis thaliana	Viridiplantae	1052	False
 G5EDE1	Caenorhabditis elegans	Metazoa	336	False
 G5EE86	Caenorhabditis elegans	Metazoa	409	False
-Q80U87	Mus musculus	Metazoa	1080	False
 Q925G0	Rattus norvegicus	Metazoa	155	False
 Q93246	Caenorhabditis elegans	Metazoa	310	False
 Q9SZ15	Arabidopsis thaliana	Viridiplantae	421	False
@@ -13951,21 +13952,21 @@ Q8K299	Mus musculus	Metazoa	491	True
 Q91V08	Mus musculus	Metazoa	207	True
 Q9EQR5	Mus musculus	Metazoa	269	True
 Q9R007	Mus musculus	Metazoa	190	True
-F4IS56	Arabidopsis thaliana	Viridiplantae	479	False
 F4JQH3	Arabidopsis thaliana	Viridiplantae	645	False
 G5EDW5	Caenorhabditis elegans	Metazoa	952	False
+F4IS56	Arabidopsis thaliana	Viridiplantae	479	False
 P15385	Rattus norvegicus	Metazoa	655	False
-Q12451	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	1283	False
 P42891	Bos taurus	Metazoa	754	True
+Q12451	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	1283	False
 Q6QLQ4	Mus musculus	Metazoa	244	True
 Q84MB5	Arabidopsis thaliana	Viridiplantae	280	True
 Q8GWA7	Arabidopsis thaliana	Viridiplantae	349	False
 Q9FI56	Arabidopsis thaliana	Viridiplantae	929	False
 Q9S7D1	Arabidopsis thaliana	Viridiplantae	808	False
 Q9SSS9	Arabidopsis thaliana	Viridiplantae	234	False
-Q9S814	Arabidopsis thaliana	Viridiplantae	1294	True
 F7BJB9	Mus musculus	Metazoa	942	False
 O35613	Mus musculus	Metazoa	739	False
+Q9S814	Arabidopsis thaliana	Viridiplantae	1294	True
 Q8L7N4	Arabidopsis thaliana	Viridiplantae	343	True
 Q8LPR8	Arabidopsis thaliana	Viridiplantae	871	False
 Q93YN0	Arabidopsis thaliana	Viridiplantae	187	False
@@ -13974,12 +13975,12 @@ Q9ERE4	Rattus norvegicus	Metazoa	298	False
 Q9CY57	Mus musculus	Metazoa	249	False
 Q8I566	Plasmodium falciparum (isolate 3D7)	Other	442	False
 Q9Z158	Rattus norvegicus	Metazoa	301	False
+Q9VGE3	Drosophila melanogaster	Metazoa	459	False
 O08774	Rattus norvegicus	Metazoa	1387	False
 O45952	Caenorhabditis elegans	Metazoa	249	False
 Q23670	Caenorhabditis elegans	Metazoa	1520	False
 Q80TN7	Mus musculus	Metazoa	2359	False
 Q9D0Z3	Mus musculus	Metazoa	276	False
-Q9VGE3	Drosophila melanogaster	Metazoa	459	False
 Q9XUB3	Caenorhabditis elegans	Metazoa	781	False
 Q54T86	Dictyostelium discoideum	Other	568	False
 P97838	Rattus norvegicus	Metazoa	977	False
@@ -14001,13 +14002,13 @@ Q8LBP4	Arabidopsis thaliana	Viridiplantae	462	False
 Q949Q5	Arabidopsis thaliana	Viridiplantae	140	True
 Q9LFY0	Arabidopsis thaliana	Viridiplantae	532	False
 Q9XF89	Arabidopsis thaliana	Viridiplantae	280	False
-H2L0G5	Caenorhabditis elegans	Metazoa	1367	False
 O45923	Caenorhabditis elegans	Metazoa	410	False
 P40073	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	367	True
 P56402	Mus musculus	Metazoa	271	True
 P70392	Mus musculus	Metazoa	1189	False
-P79391	Bos taurus	Metazoa	270	True
 Q6XUX1	Mus musculus	Metazoa	927	False
+H2L0G5	Caenorhabditis elegans	Metazoa	1367	False
+P79391	Bos taurus	Metazoa	270	True
 Q9VXE5	Drosophila melanogaster	Metazoa	639	False
 P14142	Mus musculus	Metazoa	509	True
 P32600	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	2474	False
@@ -14020,6 +14021,7 @@ Q71MB6	Rattus norvegicus	Metazoa	724	False
 Q923B6	Mus musculus	Metazoa	470	False
 Q9SZF7	Arabidopsis thaliana	Viridiplantae	531	False
 Q39255	Arabidopsis thaliana	Viridiplantae	160	False
+Q8H112	Arabidopsis thaliana	Viridiplantae	324	False
 P06002	Drosophila melanogaster	Metazoa	373	True
 P08539	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	472	False
 P18502	Drosophila melanogaster	Metazoa	1286	True
@@ -14028,7 +14030,6 @@ P97836	Rattus norvegicus	Metazoa	992	False
 Q00195	Rattus norvegicus	Metazoa	664	False
 Q7SZC2	Danio rerio	Metazoa	971	False
 Q8BGS1	Mus musculus	Metazoa	731	False
-Q8H112	Arabidopsis thaliana	Viridiplantae	324	False
 Q8VGC3	Rattus norvegicus	Metazoa	655	False
 Q94CF0	Arabidopsis thaliana	Viridiplantae	545	False
 Q99MK8	Mus musculus	Metazoa	689	False
@@ -14054,12 +14055,12 @@ P42699	Arabidopsis thaliana	Viridiplantae	167	False
 P49107	Arabidopsis thaliana	Viridiplantae	171	False
 Q9XFT3	Arabidopsis thaliana	Viridiplantae	224	False
 P12683	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	1054	True
+P23116	Mus musculus	Metazoa	1344	False
 Q20745	Caenorhabditis elegans	Metazoa	1111	False
 Q23064	Caenorhabditis elegans	Metazoa	1041	False
 Q3U9G9	Mus musculus	Metazoa	626	False
 Q99L90	Mus musculus	Metazoa	462	False
 Q9ERH4	Mus musculus	Metazoa	427	False
-P23116	Mus musculus	Metazoa	1344	False
 P38688	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	640	False
 P38770	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	471	False
 P26231	Mus musculus	Metazoa	906	False
@@ -14078,15 +14079,15 @@ Q80XF7	Rattus norvegicus	Metazoa	440	True
 Q8BQU6	Mus musculus	Metazoa	440	True
 Q8CJ53	Mus musculus	Metazoa	603	False
 Q8VE11	Mus musculus	Metazoa	617	False
-P28648	Rattus norvegicus	Metazoa	238	True
-Q8BMF8	Mus musculus	Metazoa	549	True
-Q9JL26	Mus musculus	Metazoa	1094	False
 A2ASQ1	Mus musculus	Metazoa	1950	True
 P06804	Mus musculus	Metazoa	235	True
 P14740	Rattus norvegicus	Metazoa	767	True
 P25304	Rattus norvegicus	Metazoa	1959	True
+P28648	Rattus norvegicus	Metazoa	238	True
 P56857	Mus musculus	Metazoa	264	True
 Q5S248	Mus musculus	Metazoa	423	True
+Q8BMF8	Mus musculus	Metazoa	549	True
+Q9JL26	Mus musculus	Metazoa	1094	False
 Q9LQ55	Arabidopsis thaliana	Viridiplantae	920	False
 Q9Z1L1	Rattus norvegicus	Metazoa	211	True
 Q9P3A7	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	809	False
@@ -14109,8 +14110,8 @@ P47863	Rattus norvegicus	Metazoa	323	True
 Q00381	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	147	False
 Q9Z0S6	Mus musculus	Metazoa	231	True
 Q60766	Mus musculus	Metazoa	409	False
-P39946	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	494	False
 Q12063	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	375	False
+P39946	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	494	False
 Q9ESJ1	Mus musculus	Metazoa	568	False
 P48598	Drosophila melanogaster	Metazoa	259	False
 Q84ST4	Oryza sativa subsp. japonica	Viridiplantae	343	False
@@ -14122,12 +14123,12 @@ Q8LCA1	Arabidopsis thaliana	Viridiplantae	174	False
 O22609	Arabidopsis thaliana	Viridiplantae	439	False
 Q9ASS6	Arabidopsis thaliana	Viridiplantae	259	False
 F1REV3	Danio rerio	Metazoa	740	False
-Q63099	Rattus norvegicus	Metazoa	907	False
-Q9QYC0	Mus musculus	Metazoa	735	False
 P27716	Drosophila melanogaster	Metazoa	362	True
 Q5SUA5	Mus musculus	Metazoa	1024	False
-P29465	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	1165	False
+Q63099	Rattus norvegicus	Metazoa	907	False
+Q9QYC0	Mus musculus	Metazoa	735	False
 H2L0N8	Caenorhabditis elegans	Metazoa	370	False
+P29465	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	1165	False
 Q8JHI3	Danio rerio	Metazoa	407	False
 Q9SM23	Arabidopsis thaliana	Viridiplantae	338	True
 Q8K480	Mus musculus	Metazoa	584	True
@@ -14135,13 +14136,13 @@ Q64373	Mus musculus	Metazoa	233	False
 P30355	Mus musculus	Metazoa	161	True
 Q94A52	Arabidopsis thaliana	Viridiplantae	408	False
 Q9JHI8	Mus musculus	Metazoa	578	True
-O80528	Arabidopsis thaliana	Viridiplantae	599	False
 P07150	Rattus norvegicus	Metazoa	346	False
+O80528	Arabidopsis thaliana	Viridiplantae	599	False
 Q3ZN08	Mus musculus	Metazoa	260	False
 Q9C9T3	Arabidopsis thaliana	Viridiplantae	67	False
-Q60738	Mus musculus	Metazoa	503	True
 O54851	Mus musculus	Metazoa	321	True
 P70689	Mus musculus	Metazoa	261	True
+Q60738	Mus musculus	Metazoa	503	True
 Q6IMP4	Mus musculus	Metazoa	677	True
 Q9ET38	Mus musculus	Metazoa	224	True
 Q9R269	Mus musculus	Metazoa	1755	False
@@ -14153,12 +14154,12 @@ Q9M903	Arabidopsis thaliana	Viridiplantae	479	False
 Q9SGH4	Arabidopsis thaliana	Viridiplantae	220	False
 Q9SL05	Arabidopsis thaliana	Viridiplantae	133	False
 Q9XI73	Arabidopsis thaliana	Viridiplantae	190	False
+Q9VQZ6	Drosophila melanogaster	Metazoa	552	False
 P0CW70	Mus musculus	Metazoa	773	False
 Q18909	Caenorhabditis elegans	Metazoa	319	False
 Q54HI5	Dictyostelium discoideum	Other	716	False
 Q94F30	Arabidopsis thaliana	Viridiplantae	489	False
 Q9VLD6	Drosophila melanogaster	Metazoa	315	False
-Q9VQZ6	Drosophila melanogaster	Metazoa	552	False
 O76932	Drosophila melanogaster	Metazoa	307	False
 Q9Z0U1	Mus musculus	Metazoa	1167	False
 P10795	Arabidopsis thaliana	Viridiplantae	180	False
@@ -14209,18 +14210,18 @@ Q949W6	Arabidopsis thaliana	Viridiplantae	485	False
 Q9EQN3	Mus musculus	Metazoa	387	False
 Q9N4M4	Caenorhabditis elegans	Metazoa	8545	False
 Q9V9V9	Drosophila melanogaster	Metazoa	200	False
-P30560	Rattus norvegicus	Metazoa	424	True
-Q9LUI2	Arabidopsis thaliana	Viridiplantae	1728	False
-Q9Z2D0	Mus musculus	Metazoa	545	False
 P28230	Mus musculus	Metazoa	283	True
 P28231	Mus musculus	Metazoa	270	True
+P30560	Rattus norvegicus	Metazoa	424	True
 P56745	Rattus norvegicus	Metazoa	211	True
+Q9LUI2	Arabidopsis thaliana	Viridiplantae	1728	False
 Q9Z262	Mus musculus	Metazoa	219	True
+Q9Z2D0	Mus musculus	Metazoa	545	False
 O35492	Mus musculus	Metazoa	490	False
 Q7TPH6	Mus musculus	Metazoa	4749	False
 Q8R400	Mus musculus	Metazoa	80	True
-P06782	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	633	False
 F4I2H7	Arabidopsis thaliana	Viridiplantae	790	False
+P06782	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	633	False
 O23680	Arabidopsis thaliana	Viridiplantae	297	True
 Q39102	Arabidopsis thaliana	Viridiplantae	716	False
 Q9FK13	Arabidopsis thaliana	Viridiplantae	272	False
@@ -14228,8 +14229,8 @@ Q9STE8	Arabidopsis thaliana	Viridiplantae	818	False
 O61715	Caenorhabditis elegans	Metazoa	454	True
 Q9WUS4	Mus musculus	Metazoa	505	True
 P97717	Mus musculus	Metazoa	514	True
-Q8SAB7	Arabidopsis thaliana	Viridiplantae	1830	False
 Q02647	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	92	False
+Q8SAB7	Arabidopsis thaliana	Viridiplantae	1830	False
 Q2HJ10	Mus musculus	Metazoa	371	True
 P48148	Drosophila melanogaster	Metazoa	192	False
 Q1XH17	Mus musculus	Metazoa	477	False
@@ -14273,16 +14274,15 @@ Q9EPI6	Rattus norvegicus	Metazoa	532	False
 H2KZB2	Caenorhabditis elegans	Metazoa	603	True
 P53062	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	197	True
 Q9ZVD5	Arabidopsis thaliana	Viridiplantae	924	False
-Q9NTK1	Homo sapiens	Metazoa	212	False
 P69851	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	72	False
 Q06148	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	342	True
 Q86BY9	Drosophila melanogaster	Metazoa	1235	False
 Q9D067	Mus musculus	Metazoa	708	False
 Q9Z270	Rattus norvegicus	Metazoa	249	False
 P33419	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	253	False
+P21932	Rattus norvegicus	Metazoa	1144	True
 P38856	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	637	False
 P53309	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	568	False
-P21932	Rattus norvegicus	Metazoa	1144	True
 Q23979	Drosophila melanogaster	Metazoa	1035	False
 Q8T0G4	Drosophila melanogaster	Metazoa	629	False
 Q8BN21	Mus musculus	Metazoa	503	False
@@ -14290,11 +14290,11 @@ Q9VIF5	Drosophila melanogaster	Metazoa	981	False
 P34225	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	687	False
 Q6P1I6	Mus musculus	Metazoa	770	False
 O08878	Rattus norvegicus	Metazoa	375	True
+P38922	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	454	False
+P60324	Mus musculus	Metazoa	178	False
 Q21776	Caenorhabditis elegans	Metazoa	987	False
 Q9C7S0	Arabidopsis thaliana	Viridiplantae	295	False
 Q9M0N8	Arabidopsis thaliana	Viridiplantae	71	False
-P38922	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	454	False
-P60324	Mus musculus	Metazoa	178	False
 B8XCH5	Arabidopsis thaliana	Viridiplantae	1081	False
 O76902	Drosophila melanogaster	Metazoa	316	False
 P08482	Rattus norvegicus	Metazoa	460	True
@@ -14302,18 +14302,18 @@ P08911	Rattus norvegicus	Metazoa	531	True
 O88735	Mus musculus	Metazoa	730	False
 Q62897	Rattus norvegicus	Metazoa	655	False
 F4JT76	Arabidopsis thaliana	Viridiplantae	1034	False
-A2A259	Mus musculus	Metazoa	760	False
 P35363	Mus musculus	Metazoa	471	True
+Q9WTU3	Mus musculus	Metazoa	1978	False
+A2A259	Mus musculus	Metazoa	760	False
 Q148W0	Mus musculus	Metazoa	1251	False
 Q61115	Mus musculus	Metazoa	1434	True
-Q9WTU3	Mus musculus	Metazoa	1978	False
 Q9WTV0	Rattus norvegicus	Metazoa	417	False
 O22788	Arabidopsis thaliana	Viridiplantae	236	False
-G5EC32	Caenorhabditis elegans	Metazoa	1005	False
 G5EDM4	Caenorhabditis elegans	Metazoa	467	False
 O01811	Caenorhabditis elegans	Metazoa	377	True
 O35235	Mus musculus	Metazoa	316	True
 Q7TP54	Rattus norvegicus	Metazoa	1310	False
+G5EC32	Caenorhabditis elegans	Metazoa	1005	False
 Q8RWG2	Arabidopsis thaliana	Viridiplantae	652	False
 Q8RWX4	Arabidopsis thaliana	Viridiplantae	611	False
 Q9FH02	Arabidopsis thaliana	Viridiplantae	704	False
@@ -14322,24 +14322,24 @@ Q9MBA2	Arabidopsis thaliana	Viridiplantae	326	False
 Q9SAJ3	Arabidopsis thaliana	Viridiplantae	1008	False
 Q9SK50	Arabidopsis thaliana	Viridiplantae	539	False
 Q9XII1	Arabidopsis thaliana	Viridiplantae	307	False
-F4KCE9	Arabidopsis thaliana	Viridiplantae	598	False
 Q558Z2	Dictyostelium discoideum	Other	905	False
-Q9FLP0	Arabidopsis thaliana	Viridiplantae	587	False
 Q9VC03	Drosophila melanogaster	Metazoa	389	False
+F4KCE9	Arabidopsis thaliana	Viridiplantae	598	False
+Q9FLP0	Arabidopsis thaliana	Viridiplantae	587	False
 P35233	Rattus norvegicus	Metazoa	416	False
+Q80WJ1	Mus musculus	Metazoa	673	False
 Q8BHY2	Mus musculus	Metazoa	516	False
 P25555	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	427	False
 P32588	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	453	False
-Q80WJ1	Mus musculus	Metazoa	673	False
 P22803	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	104	False
 P35734	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	292	False
 P38991	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	367	False
 P53267	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	343	False
 Q06833	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	770	True
 Q12248	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	94	False
+Q62219	Mus musculus	Metazoa	461	False
 Q9TVM2	Drosophila melanogaster	Metazoa	1063	False
 P38863	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	823	False
-Q62219	Mus musculus	Metazoa	461	False
 Q9SLD2	Arabidopsis thaliana	Viridiplantae	520	False
 A1Z9X0	Drosophila melanogaster	Metazoa	606	False
 Q05175	Rattus norvegicus	Metazoa	220	False
@@ -14368,17 +14368,17 @@ Q12142	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	997	False
 P48994	Drosophila melanogaster	Metazoa	1124	False
 Q06604	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	576	False
 Q91XD2	Mus musculus	Metazoa	341	False
-Q9V6L9	Drosophila melanogaster	Metazoa	255	False
 P38199	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	381	False
+Q9V6L9	Drosophila melanogaster	Metazoa	255	False
 P39929	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	240	False
+Q921W0	Mus musculus	Metazoa	196	False
 P53983	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	676	True
 Q91WB2	Mus musculus	Metazoa	271	False
-Q921W0	Mus musculus	Metazoa	196	False
 Q9QWV4	Mus musculus	Metazoa	267	False
-Q8CIW6	Mus musculus	Metazoa	758	False
-Q9CB01	Arabidopsis thaliana	Viridiplantae	202	False
 Q6PCQ0	Mus musculus	Metazoa	778	False
+Q8CIW6	Mus musculus	Metazoa	758	False
 Q8R4D1	Mus musculus	Metazoa	576	True
+Q9CB01	Arabidopsis thaliana	Viridiplantae	202	False
 Q9LD43	Arabidopsis thaliana	Viridiplantae	769	False
 Q09967	Caenorhabditis elegans	Metazoa	551	True
 Q18807	Caenorhabditis elegans	Metazoa	339	True
@@ -14403,8 +14403,8 @@ P38242	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	237	True
 P38283	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	698	False
 P69850	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	94	False
 Q12382	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	290	True
-Q19404	Caenorhabditis elegans	Metazoa	442	False
 Q55GF9	Dictyostelium discoideum	Other	1320	False
+Q19404	Caenorhabditis elegans	Metazoa	442	False
 O04616	Arabidopsis thaliana	Viridiplantae	164	False
 Q6S5G3	Arabidopsis thaliana	Viridiplantae	793	False
 Q9LI74	Arabidopsis thaliana	Viridiplantae	1004	False
@@ -14417,14 +14417,14 @@ Q7TME0	Mus musculus	Metazoa	766	True
 Q8BHK3	Mus musculus	Metazoa	478	True
 Q8VHW8	Rattus norvegicus	Metazoa	275	True
 Q7KRY7	Drosophila melanogaster	Metazoa	1851	False
-Q1HFZ0	Mus musculus	Metazoa	757	False
 Q7TN99	Mus musculus	Metazoa	716	False
-F4I316	Arabidopsis thaliana	Viridiplantae	660	True
-Q9C811	Arabidopsis thaliana	Viridiplantae	1495	False
+Q1HFZ0	Mus musculus	Metazoa	757	False
 A0A087WPF7	Mus musculus	Metazoa	1261	False
+F4I316	Arabidopsis thaliana	Viridiplantae	660	True
+P36094	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	363	False
 Q8K3V4	Mus musculus	Metazoa	682	False
 Q99PD6	Rattus norvegicus	Metazoa	461	False
-P36094	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	363	False
+Q9C811	Arabidopsis thaliana	Viridiplantae	1495	False
 P06802	Mus musculus	Metazoa	906	True
 Q01341	Mus musculus	Metazoa	1165	False
 Q3TWI9	Mus musculus	Metazoa	832	True
@@ -14439,29 +14439,29 @@ H2KZH5	Caenorhabditis elegans	Metazoa	621	False
 Q3U827	Mus musculus	Metazoa	592	False
 Q8BIZ1	Mus musculus	Metazoa	1259	False
 Q9WU62	Mus musculus	Metazoa	880	False
+O35671	Mus musculus	Metazoa	200	False
 O46385	Bos taurus	Metazoa	2194	False
 P34260	Caenorhabditis elegans	Metazoa	603	False
-O35671	Mus musculus	Metazoa	200	False
 Q06002	Bos taurus	Metazoa	757	False
 Q28177	Bos taurus	Metazoa	415	False
 Q9ERG0	Mus musculus	Metazoa	753	False
-Q9Z2T2	Rattus norvegicus	Metazoa	336	True
 Q91YM2	Mus musculus	Metazoa	1499	False
 Q9QXZ9	Mus musculus	Metazoa	521	True
+Q9Z2T2	Rattus norvegicus	Metazoa	336	True
 F4I8I0	Arabidopsis thaliana	Viridiplantae	596	True
+O01501	Caenorhabditis elegans	Metazoa	524	False
 O22806	Arabidopsis thaliana	Viridiplantae	395	False
 P36162	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	133	False
-Q03954	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	165	False
-O01501	Caenorhabditis elegans	Metazoa	524	False
 P49791	Rattus norvegicus	Metazoa	1468	False
+Q03954	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	165	False
 P32380	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	944	False
 P53540	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	846	False
 Q03018	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	1630	False
 O82533	Arabidopsis thaliana	Viridiplantae	478	False
 Q42545	Arabidopsis thaliana	Viridiplantae	433	False
 Q9LXJ0	Arabidopsis thaliana	Viridiplantae	473	False
-O54931	Mus musculus	Metazoa	1089	False
 O88382	Rattus norvegicus	Metazoa	1277	False
+O54931	Mus musculus	Metazoa	1089	False
 Q9CQP8	Mus musculus	Metazoa	194	False
 Q9ES83	Mus musculus	Metazoa	358	True
 Q9VDW3	Drosophila melanogaster	Metazoa	1669	False
@@ -14469,8 +14469,8 @@ Q9VDW6	Drosophila melanogaster	Metazoa	3598	False
 P42208	Mus musculus	Metazoa	361	False
 Q61097	Mus musculus	Metazoa	873	False
 Q7YU29	Drosophila melanogaster	Metazoa	1051	False
-Q9DBU5	Mus musculus	Metazoa	667	False
 P32336	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	851	False
+Q9DBU5	Mus musculus	Metazoa	667	False
 A2ALU4	Mus musculus	Metazoa	1481	False
 E1AZ71	Mus musculus	Metazoa	1325	False
 P18901	Rattus norvegicus	Metazoa	446	True
@@ -14478,8 +14478,8 @@ P58391	Mus musculus	Metazoa	732	False
 Q2PFD7	Mus musculus	Metazoa	1037	False
 Q9QXN0	Mus musculus	Metazoa	1986	False
 O08967	Mus musculus	Metazoa	399	False
-Q3KNY0	Mus musculus	Metazoa	2849	False
 Q8CI15	Mus musculus	Metazoa	382	False
+Q3KNY0	Mus musculus	Metazoa	2849	False
 Q8GXA4	Arabidopsis thaliana	Viridiplantae	489	False
 Q9FH18	Arabidopsis thaliana	Viridiplantae	509	False
 P18824	Drosophila melanogaster	Metazoa	843	False
@@ -14487,14 +14487,14 @@ P40797	Drosophila melanogaster	Metazoa	539	False
 P70600	Rattus norvegicus	Metazoa	1009	False
 Q9QVP9	Mus musculus	Metazoa	1009	False
 Q9Z0W5	Rattus norvegicus	Metazoa	441	False
-P04177	Rattus norvegicus	Metazoa	498	False
 Q9FLH0	Arabidopsis thaliana	Viridiplantae	1010	False
 Q9VIW3	Drosophila melanogaster	Metazoa	596	False
+P04177	Rattus norvegicus	Metazoa	498	False
 P20484	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	414	False
 Q91YE8	Mus musculus	Metazoa	1087	False
-Q9VGL8	Drosophila melanogaster	Metazoa	363	False
 P14270	Rattus norvegicus	Metazoa	803	False
 Q28205	Bos taurus	Metazoa	1199	False
+Q9VGL8	Drosophila melanogaster	Metazoa	363	False
 O61307	Drosophila melanogaster	Metazoa	2731	False
 Q02257	Mus musculus	Metazoa	745	False
 Q5I6B8	Rattus norvegicus	Metazoa	688	False
@@ -14517,10 +14517,10 @@ Q8BRE0	Mus musculus	Metazoa	195	False
 Q9DAM9	Mus musculus	Metazoa	344	False
 Q9JKV2	Mus musculus	Metazoa	629	False
 Q9WU40	Mus musculus	Metazoa	921	False
-Q9LU93	Arabidopsis thaliana	Viridiplantae	209	False
 O23676	Arabidopsis thaliana	Viridiplantae	150	False
 P06704	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	161	False
 Q64GA5	Mus musculus	Metazoa	597	False
+Q9LU93	Arabidopsis thaliana	Viridiplantae	209	False
 Q9FNB0	Arabidopsis thaliana	Viridiplantae	1381	False
 G5EGK5	Caenorhabditis elegans	Metazoa	928	False
 Q5SSG4	Mus musculus	Metazoa	860	False
@@ -14534,41 +14534,41 @@ Q12045	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	647	False
 P58390	Mus musculus	Metazoa	574	False
 Q45VK7	Mus musculus	Metazoa	4306	False
 Q8VHW2	Mus musculus	Metazoa	423	True
-E9Q557	Mus musculus	Metazoa	2883	False
-O88662	Mus musculus	Metazoa	172	True
 P52189	Mus musculus	Metazoa	445	True
 Q60603	Mus musculus	Metazoa	989	False
 Q8BHY3	Mus musculus	Metazoa	960	False
+E9Q557	Mus musculus	Metazoa	2883	False
+O88662	Mus musculus	Metazoa	172	True
 Q8BZ71	Mus musculus	Metazoa	360	False
 P10080	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	294	False
 Q9VJL6	Drosophila melanogaster	Metazoa	138	False
-Q03455	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	724	True
 B7Z0I7	Drosophila melanogaster	Metazoa	351	False
+Q03455	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	724	True
 Q94131	Caenorhabditis elegans	Metazoa	335	False
 O35425	Mus musculus	Metazoa	213	False
 P32521	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	1480	False
-Q9CR95	Mus musculus	Metazoa	275	False
 Q9HB97	Rattus norvegicus	Metazoa	372	False
+Q9CR95	Mus musculus	Metazoa	275	False
 F4HRT5	Arabidopsis thaliana	Viridiplantae	1132	False
 P32584	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	239	True
 P81299	Caenorhabditis elegans	Metazoa	709	False
-Q19131	Caenorhabditis elegans	Metazoa	813	False
 P35875	Drosophila melanogaster	Metazoa	994	False
+Q19131	Caenorhabditis elegans	Metazoa	813	False
 Q9N2W5	Caenorhabditis elegans	Metazoa	301	False
 O82245	Arabidopsis thaliana	Viridiplantae	196	True
 Q8RWI0	Arabidopsis thaliana	Viridiplantae	391	True
 Q9SW18	Arabidopsis thaliana	Viridiplantae	312	False
 Q04847	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	553	False
-Q93Y07	Arabidopsis thaliana	Viridiplantae	622	True
 Q9FKW6	Arabidopsis thaliana	Viridiplantae	360	False
+Q93Y07	Arabidopsis thaliana	Viridiplantae	622	True
 Q9P804	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	548	False
+P35802	Mus musculus	Metazoa	278	True
 P38870	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	785	False
 Q64568	Rattus norvegicus	Metazoa	1258	False
 Q9EPA0	Rattus norvegicus	Metazoa	957	False
 Q9ES56	Mus musculus	Metazoa	219	False
-Q9WTS5	Mus musculus	Metazoa	2764	False
-P35802	Mus musculus	Metazoa	278	True
 Q9ET77	Mus musculus	Metazoa	744	False
+Q9WTS5	Mus musculus	Metazoa	2764	False
 P22204	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	572	False
 Q9V3C4	Drosophila melanogaster	Metazoa	1028	False
 Q8C0V1	Mus musculus	Metazoa	768	False
@@ -14578,11 +14578,11 @@ Q9U3V9	Drosophila melanogaster	Metazoa	2079	False
 Q9SNB7	Arabidopsis thaliana	Viridiplantae	665	False
 Q9ZV24	Arabidopsis thaliana	Viridiplantae	148	True
 F4ISL7	Arabidopsis thaliana	Viridiplantae	2166	False
-Q63739	Mus musculus	Metazoa	173	False
 P28660	Mus musculus	Metazoa	1128	False
 P60879	Mus musculus	Metazoa	206	False
 P82347	Mus musculus	Metazoa	289	True
 P82349	Mus musculus	Metazoa	320	True
+Q63739	Mus musculus	Metazoa	173	False
 Q99L88	Mus musculus	Metazoa	537	False
 Q9EPK8	Mus musculus	Metazoa	871	False
 O01971	Caenorhabditis elegans	Metazoa	166	False
@@ -14605,8 +14605,8 @@ Q8K448	Mus musculus	Metazoa	1642	True
 Q8R5G7	Mus musculus	Metazoa	1538	False
 Q9JMH7	Mus musculus	Metazoa	418	False
 Q9QY17	Rattus norvegicus	Metazoa	488	False
-A0A1C3NSL9	Caenorhabditis elegans	Metazoa	1644	False
 P59267	Mus musculus	Metazoa	366	True
+A0A1C3NSL9	Caenorhabditis elegans	Metazoa	1644	False
 P82348	Mus musculus	Metazoa	291	True
 Q61234	Mus musculus	Metazoa	503	False
 Q95QA6	Caenorhabditis elegans	Metazoa	663	False
@@ -14614,9 +14614,9 @@ Q9WV52	Mus musculus	Metazoa	353	False
 Q8R2Q8	Mus musculus	Metazoa	172	True
 P14842	Rattus norvegicus	Metazoa	471	True
 Q61233	Mus musculus	Metazoa	627	False
-Q7SIG6	Mus musculus	Metazoa	958	False
 Q923S6	Mus musculus	Metazoa	574	False
 Q9U280	Caenorhabditis elegans	Metazoa	1139	True
+Q7SIG6	Mus musculus	Metazoa	958	False
 Q61884	Mus musculus	Metazoa	491	False
 Q80VJ8	Mus musculus	Metazoa	648	False
 Q9D992	Mus musculus	Metazoa	256	False
@@ -14627,27 +14627,27 @@ Q8K4K6	Mus musculus	Metazoa	548	False
 Q9N2L7	Caenorhabditis elegans	Metazoa	632	False
 Q9VVA8	Drosophila melanogaster	Metazoa	78	True
 Q59RW5	Candida albicans (strain SC5314 / ATCC MYA-2876)	Fungi	493	False
+Q9Z1N1	Rattus norvegicus	Metazoa	339	False
 E9Q3G8	Mus musculus	Metazoa	1462	False
 O89019	Mus musculus	Metazoa	1062	False
 Q8K4D7	Mus musculus	Metazoa	647	False
-Q9Z1N1	Rattus norvegicus	Metazoa	339	False
 O60952	Dictyostelium discoideum	Other	199	False
-Q6DFW0	Mus musculus	Metazoa	481	False
 P53168	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	247	False
+Q6DFW0	Mus musculus	Metazoa	481	False
 P55853	Caenorhabditis elegans	Metazoa	91	False
 Q8K3Y3	Mus musculus	Metazoa	209	False
 Q9DB96	Mus musculus	Metazoa	315	False
 Q9V4P1	Drosophila melanogaster	Metazoa	1239	False
 Q9VC45	Drosophila melanogaster	Metazoa	1954	False
-P35183	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	429	False
-P62483	Rattus norvegicus	Metazoa	367	False
-Q8BGY9	Mus musculus	Metazoa	580	True
 Q9XUS7	Caenorhabditis elegans	Metazoa	610	False
 A1Z9P3	Drosophila melanogaster	Metazoa	1576	False
 A2ARP9	Mus musculus	Metazoa	588	False
 G5E8K5	Mus musculus	Metazoa	1961	False
 G5EEK9	Caenorhabditis elegans	Metazoa	873	False
+P35183	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	429	False
+P62483	Rattus norvegicus	Metazoa	367	False
 Q03717	Mus musculus	Metazoa	857	False
+Q8BGY9	Mus musculus	Metazoa	580	True
 Q91ZR5	Mus musculus	Metazoa	686	False
 Q9SU08	Arabidopsis thaliana	Viridiplantae	904	False
 O65502	Arabidopsis thaliana	Viridiplantae	395	False
@@ -14655,8 +14655,8 @@ O80842	Arabidopsis thaliana	Viridiplantae	366	False
 Q8W493	Arabidopsis thaliana	Viridiplantae	369	False
 P20676	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	1076	False
 P49686	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	430	False
-O44514	Caenorhabditis elegans	Metazoa	474	False
 P40318	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	1319	False
+O44514	Caenorhabditis elegans	Metazoa	474	False
 Q9N4A7	Caenorhabditis elegans	Metazoa	313	False
 E9PUL5	Mus musculus	Metazoa	346	False
 O70258	Mus musculus	Metazoa	437	False
@@ -14666,12 +14666,12 @@ Q8S8K8	Arabidopsis thaliana	Viridiplantae	152	True
 Q8VY88	Arabidopsis thaliana	Viridiplantae	175	False
 P18410	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	259	True
 Q9Z125	Mus musculus	Metazoa	519	False
-Q63622	Rattus norvegicus	Metazoa	852	False
 O35394	Rattus norvegicus	Metazoa	185	True
+Q63622	Rattus norvegicus	Metazoa	852	False
 Q9R1K2	Rattus norvegicus	Metazoa	2774	False
-O08650	Mus musculus	Metazoa	554	True
 P98200	Mus musculus	Metazoa	1148	True
 Q12246	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	624	False
+O08650	Mus musculus	Metazoa	554	True
 P39013	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	349	False
 Q8BVN3	Mus musculus	Metazoa	442	True
 Q9FDX9	Arabidopsis thaliana	Viridiplantae	98	False
@@ -14701,21 +14701,21 @@ Q3UK10	Mus musculus	Metazoa	175	False
 Q9Z2V5	Mus musculus	Metazoa	1149	False
 P14906	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	663	True
 Q53AQ4	Rattus norvegicus	Metazoa	245	True
-Q9VUW9	Drosophila melanogaster	Metazoa	637	False
 P22462	Rattus norvegicus	Metazoa	638	False
 Q0ILQ6	Oryza sativa subsp. japonica	Viridiplantae	203	False
+Q9VUW9	Drosophila melanogaster	Metazoa	637	False
 Q0QWG9	Mus musculus	Metazoa	1203	False
 Q62696	Rattus norvegicus	Metazoa	911	False
 Q9QX74	Rattus norvegicus	Metazoa	1474	False
 Q9QZS8	Mus musculus	Metazoa	854	False
 Q56X52	Arabidopsis thaliana	Viridiplantae	351	False
-Q8BVM4	Mus musculus	Metazoa	459	False
 Q9QY84	Mus musculus	Metazoa	440	False
 Q9WVM1	Mus musculus	Metazoa	628	False
+Q8BVM4	Mus musculus	Metazoa	459	False
+A7L9Z8	Mus musculus	Metazoa	944	False
 P63329	Rattus norvegicus	Metazoa	521	False
 Q3UHU5	Mus musculus	Metazoa	1945	False
 Q9N589	Caenorhabditis elegans	Metazoa	588	False
-A7L9Z8	Mus musculus	Metazoa	944	False
 Q9D9W1	Mus musculus	Metazoa	207	False
 Q01649	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	594	False
 P25644	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	796	False
@@ -14729,8 +14729,8 @@ Q09349	Caenorhabditis elegans	Metazoa	984	False
 Q3V2A7	Mus musculus	Metazoa	592	False
 Q9VCH5	Drosophila melanogaster	Metazoa	1960	False
 P32504	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	956	False
-Q5DTL9	Mus musculus	Metazoa	1118	False
 P63319	Rattus norvegicus	Metazoa	697	False
+Q5DTL9	Mus musculus	Metazoa	1118	False
 Q6WQJ1	Mus musculus	Metazoa	1044	True
 Q9XWR6	Caenorhabditis elegans	Metazoa	248	False
 Q64702	Mus musculus	Metazoa	925	False
@@ -14750,13 +14750,13 @@ P49687	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	1317	False
 Q02199	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	472	False
 Q9Y0E4	Drosophila melanogaster	Metazoa	2262	False
 A1L3P4	Mus musculus	Metazoa	702	True
+Q18685	Caenorhabditis elegans	Metazoa	720	False
 P0C0A9	Rattus norvegicus	Metazoa	76	False
 P31007	Drosophila melanogaster	Metazoa	970	False
-Q18685	Caenorhabditis elegans	Metazoa	720	False
 A4GSN8	Arabidopsis thaliana	Viridiplantae	2093	False
 P40477	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	1460	False
-Q8K3W3	Mus musculus	Metazoa	698	False
 Q9QWT9	Mus musculus	Metazoa	674	False
+Q8K3W3	Mus musculus	Metazoa	698	False
 H2KYS8	Caenorhabditis elegans	Metazoa	1107	True
 Q8R4T1	Mus musculus	Metazoa	145	False
 Q63666	Rattus norvegicus	Metazoa	118	False
@@ -14775,15 +14775,15 @@ Q23978	Drosophila melanogaster	Metazoa	1011	False
 P21218	Arabidopsis thaliana	Viridiplantae	401	False
 Q1KPV0	Arabidopsis thaliana	Viridiplantae	912	False
 Q9M0Z3	Arabidopsis thaliana	Viridiplantae	776	False
-P42697	Arabidopsis thaliana	Viridiplantae	610	False
 Q61616	Mus musculus	Metazoa	446	True
 Q9WU70	Rattus norvegicus	Metazoa	1152	False
+P42697	Arabidopsis thaliana	Viridiplantae	610	False
 P26434	Rattus norvegicus	Metazoa	717	False
 Q5DTY9	Mus musculus	Metazoa	427	False
 Q920B6	Rattus norvegicus	Metazoa	426	True
-Q9C865	Arabidopsis thaliana	Viridiplantae	439	False
 Q9FMJ0	Arabidopsis thaliana	Viridiplantae	1121	False
 Q9R0N6	Mus musculus	Metazoa	395	True
+Q9C865	Arabidopsis thaliana	Viridiplantae	439	False
 Q84XU2	Arabidopsis thaliana	Viridiplantae	538	False
 Q9ASS2	Arabidopsis thaliana	Viridiplantae	601	False
 P36161	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	1157	False
@@ -14799,23 +14799,23 @@ O23140	Arabidopsis thaliana	Viridiplantae	438	False
 P17119	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	729	False
 P70704	Mus musculus	Metazoa	1164	True
 Q9ESE1	Mus musculus	Metazoa	2856	False
+Q9VN45	Drosophila melanogaster	Metazoa	553	False
 P07560	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	215	False
 P91645	Drosophila melanogaster	Metazoa	1851	True
 Q8VBX6	Mus musculus	Metazoa	2055	False
 Q9ET80	Mus musculus	Metazoa	660	False
-Q9VN45	Drosophila melanogaster	Metazoa	553	False
 G5ECN5	Caenorhabditis elegans	Metazoa	388	False
 P34331	Caenorhabditis elegans	Metazoa	648	False
 Q683C9	Arabidopsis thaliana	Viridiplantae	282	False
-O70200	Mus musculus	Metazoa	147	False
 P16388	Mus musculus	Metazoa	495	False
+O70200	Mus musculus	Metazoa	147	False
 Q64727	Mus musculus	Metazoa	1066	False
 Q9JLB2	Mus musculus	Metazoa	675	False
 Q9XVI2	Caenorhabditis elegans	Metazoa	811	False
-O70161	Mus musculus	Metazoa	661	False
 P26043	Mus musculus	Metazoa	583	False
 Q62261	Mus musculus	Metazoa	2363	False
 Q9R1L5	Mus musculus	Metazoa	1570	False
+O70161	Mus musculus	Metazoa	661	False
 O70404	Mus musculus	Metazoa	101	True
 Q3TXX3	Mus musculus	Metazoa	415	True
 Q9Z309	Mus musculus	Metazoa	187	False
@@ -14828,6 +14828,7 @@ Q99LM3	Mus musculus	Metazoa	459	False
 O80796	Arabidopsis thaliana	Viridiplantae	330	False
 Q8H0U5	Arabidopsis thaliana	Viridiplantae	641	False
 Q8W4D6	Arabidopsis thaliana	Viridiplantae	598	False
+G5EGU9	Caenorhabditis elegans	Metazoa	558	False
 P0C6S7	Rattus norvegicus	Metazoa	1260	False
 P52593	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	1655	False
 Q02630	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	1113	False
@@ -14835,12 +14836,12 @@ Q03790	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	475	False
 Q12315	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	538	False
 Q69ZQ1	Mus musculus	Metazoa	716	True
 Q9W4X9	Drosophila melanogaster	Metazoa	721	False
-G5EGU9	Caenorhabditis elegans	Metazoa	558	False
 Q63959	Mus musculus	Metazoa	769	False
 O35433	Rattus norvegicus	Metazoa	838	False
 Q3TN34	Mus musculus	Metazoa	1009	False
 Q8VEK0	Mus musculus	Metazoa	364	True
 Q9WTW1	Rattus norvegicus	Metazoa	1043	False
+Q9WUL7	Mus musculus	Metazoa	182	False
 B3H5K9	Arabidopsis thaliana	Viridiplantae	782	False
 P14907	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	823	False
 P38181	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	1502	False
@@ -14851,33 +14852,32 @@ P49793	Rattus norvegicus	Metazoa	1816	False
 P70582	Rattus norvegicus	Metazoa	510	False
 Q02629	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	959	False
 Q23529	Caenorhabditis elegans	Metazoa	777	False
-Q9WUL7	Mus musculus	Metazoa	182	False
 P40457	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	1679	False
 P26041	Mus musculus	Metazoa	577	False
 P57680	Mus musculus	Metazoa	1005	True
 Q9TZC4	Caenorhabditis elegans	Metazoa	466	False
 Q9Z140	Mus musculus	Metazoa	557	False
-Q5D1E7	Mus musculus	Metazoa	596	False
 P40345	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	661	True
+Q5D1E7	Mus musculus	Metazoa	596	False
 Q9JJ28	Mus musculus	Metazoa	1271	False
 Q9LE82	Arabidopsis thaliana	Viridiplantae	535	False
 Q62768	Rattus norvegicus	Metazoa	1735	False
 Q6NVG5	Mus musculus	Metazoa	214	False
 Q9CZX7	Mus musculus	Metazoa	257	False
 O35245	Mus musculus	Metazoa	966	False
+P34080	Rattus norvegicus	Metazoa	271	True
 Q14B80	Mus musculus	Metazoa	642	False
 Q19253	Caenorhabditis elegans	Metazoa	592	False
 Q8BZ00	Mus musculus	Metazoa	644	True
-P34080	Rattus norvegicus	Metazoa	271	True
 Q9JI12	Rattus norvegicus	Metazoa	582	True
 G5EEH9	Caenorhabditis elegans	Metazoa	1678	False
 Q24246	Drosophila melanogaster	Metazoa	663	False
 Q9VXE6	Drosophila melanogaster	Metazoa	1883	False
 Q9VFF3	Drosophila melanogaster	Metazoa	900	False
-P22002	Rattus norvegicus	Metazoa	2169	False
-Q9BLG4	Dictyostelium discoideum	Other	463	True
 P08037	Bos taurus	Metazoa	402	True
+P22002	Rattus norvegicus	Metazoa	2169	False
 Q6P7B7	Rattus norvegicus	Metazoa	404	True
+Q9BLG4	Dictyostelium discoideum	Other	463	True
 Q9JL04	Mus musculus	Metazoa	1578	False
 Q9XIE2	Arabidopsis thaliana	Viridiplantae	1469	False
 Q9Z0P4	Mus musculus	Metazoa	383	False
@@ -14886,10 +14886,10 @@ P52591	Rattus norvegicus	Metazoa	1199	True
 Q80WE4	Mus musculus	Metazoa	1774	False
 Q9M591	Arabidopsis thaliana	Viridiplantae	409	False
 P10499	Rattus norvegicus	Metazoa	495	False
-Q9Z0V2	Mus musculus	Metazoa	630	False
 P39447	Mus musculus	Metazoa	1745	False
 Q80WL1	Rattus norvegicus	Metazoa	549	True
 Q812E9	Rattus norvegicus	Metazoa	278	True
+Q9Z0V2	Mus musculus	Metazoa	630	False
 Q9ZV02	Arabidopsis thaliana	Viridiplantae	258	True
 A0A075TRC0	Penicillium expansum	Fungi	1776	False
 D3KY99	Carapichea ipecacuanha	Viridiplantae	350	False
@@ -14900,8 +14900,8 @@ P20192	Sus scrofa	Metazoa	734	False
 P52842	Macaca fascicularis	Metazoa	285	False
 P78917	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	550	False
 Q865Y9	Sus scrofa	Metazoa	222	False
-Q7KRY6	Drosophila melanogaster	Metazoa	599	False
 P53159	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	387	False
+Q7KRY6	Drosophila melanogaster	Metazoa	599	False
 A1Z7A8	Drosophila melanogaster	Metazoa	634	False
 Q9ZNT0	Arabidopsis thaliana	Viridiplantae	435	False
 P35525	Rattus norvegicus	Metazoa	907	False
@@ -14923,10 +14923,10 @@ Q9NBD7	Drosophila melanogaster	Metazoa	1491	False
 O18757	Oryctolagus cuniculus	Metazoa	475	False
 Q9M077	Arabidopsis thaliana	Viridiplantae	294	False
 Q9M651	Arabidopsis thaliana	Viridiplantae	545	False
-O70511	Rattus norvegicus	Metazoa	2622	False
 P60766	Mus musculus	Metazoa	191	False
-P34152	Mus musculus	Metazoa	1052	False
+O70511	Rattus norvegicus	Metazoa	2622	False
 Q9QZM5	Rattus norvegicus	Metazoa	476	False
+P34152	Mus musculus	Metazoa	1052	False
 P35922	Mus musculus	Metazoa	614	False
 Q60953	Mus musculus	Metazoa	885	False
 Q9V466	Drosophila melanogaster	Metazoa	845	False
@@ -14935,20 +14935,20 @@ Q8VWF1	Arabidopsis thaliana	Viridiplantae	368	False
 Q4FZC9	Mus musculus	Metazoa	975	False
 Q05515	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	481	False
 Q9R061	Mus musculus	Metazoa	275	False
-Q3TWL2	Mus musculus	Metazoa	284	False
 O88951	Mus musculus	Metazoa	207	False
 O88952	Mus musculus	Metazoa	197	False
 P32660	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	1571	False
 P70460	Mus musculus	Metazoa	375	False
+Q3TWL2	Mus musculus	Metazoa	284	False
 Q6P8X9	Mus musculus	Metazoa	189	False
 Q8JZS0	Mus musculus	Metazoa	233	False
 Q8K3G9	Mus musculus	Metazoa	662	False
 Q9WUM4	Mus musculus	Metazoa	474	False
-Q9VT04	Drosophila melanogaster	Metazoa	471	True
 Q01956	Rattus norvegicus	Metazoa	889	False
+Q920Q0	Rattus norvegicus	Metazoa	383	False
+Q9VT04	Drosophila melanogaster	Metazoa	471	True
 Q3V0B4	Mus musculus	Metazoa	1847	False
 Q66HL2	Rattus norvegicus	Metazoa	509	False
-Q920Q0	Rattus norvegicus	Metazoa	383	False
 Q811A2	Rattus norvegicus	Metazoa	172	True
 P33755	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	580	False
 P53011	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	349	False
@@ -14979,11 +14979,11 @@ H2L006	Caenorhabditis elegans	Metazoa	451	True
 Q8R4F0	Mus musculus	Metazoa	553	True
 P08928	Drosophila melanogaster	Metazoa	622	False
 Q5PR68	Mus musculus	Metazoa	954	False
-Q91V24	Mus musculus	Metazoa	2159	True
 Q64430	Mus musculus	Metazoa	1491	False
-Q9BLG3	Dictyostelium discoideum	Other	431	True
+Q91V24	Mus musculus	Metazoa	2159	True
 P50617	Rattus norvegicus	Metazoa	707	False
 Q11179	Caenorhabditis elegans	Metazoa	470	False
+Q9BLG3	Dictyostelium discoideum	Other	431	True
 Q3V0Q6	Mus musculus	Metazoa	470	False
 Q7JRE4	Drosophila melanogaster	Metazoa	650	False
 G4NCT7	Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958)	Fungi	361	False
@@ -15005,8 +15005,8 @@ P63141	Mus musculus	Metazoa	499	False
 P40146	Rattus norvegicus	Metazoa	1248	False
 O02495	Caenorhabditis elegans	Metazoa	109	True
 X2JAU8	Drosophila melanogaster	Metazoa	1075	False
-Q08931	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	133	False
 P32500	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	655	True
+Q08931	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	133	False
 Q9R060	Mus musculus	Metazoa	320	False
 A1Z8P9	Drosophila melanogaster	Metazoa	2346	False
 Q8BMD2	Mus musculus	Metazoa	852	False
@@ -15249,13 +15249,20 @@ Q29VN2	Zea mays	Viridiplantae	581	False
 Q9FT37	Taxus chinensis	Viridiplantae	862	False
 U5PZT6	Hedychium coronarium	Viridiplantae	591	False
 P00004	Equus caballus	Metazoa	105	False
+Q38950	Arabidopsis thaliana	Viridiplantae	587	False
 Q383Q5	Trypanosoma brucei brucei (strain 927/4 GUTat10.1)	Other	209	False
+Q9BRP1	Homo sapiens	Metazoa	358	False
 P19787	Penicillium chrysogenum	Fungi	3746	False
 B6HLU1	Penicillium rubens (strain ATCC 28089 / DSM 1075 / NRRL 1951 / Wisconsin 54-1255)	Fungi	3746	False
 C0H4V6	Plasmodium falciparum (isolate 3D7)	Other	262	False
 P20398	Xenopus laevis	Metazoa	591	False
 P11155	Zea mays	Viridiplantae	947	False
 P22221	Flaveria trinervia	Viridiplantae	953	False
+Q5I0X4	Homo sapiens	Metazoa	101	False
+Q6P9H5	Homo sapiens	Metazoa	292	False
+Q8N7A1	Homo sapiens	Metazoa	406	False
+Q96G75	Homo sapiens	Metazoa	393	False
+Q9NUV9	Homo sapiens	Metazoa	329	False
 A0A2Z5GDY5	Lotus japonicus	Viridiplantae	658	False
 O15770	Plasmodium falciparum (isolate 3D7)	Other	546	False
 A0AAR7	Lotus japonicus	Viridiplantae	518	False
@@ -15400,6 +15407,7 @@ Q9DEN4	Xenopus laevis	Metazoa	371	False
 Q9I9A7	Xenopus laevis	Metazoa	617	False
 Q9UTT1	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	1129	False
 Q9UUB6	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	300	False
+Q8WUX2	Homo sapiens	Metazoa	184	False
 A0A1B1WAJ0	Lotus japonicus	Viridiplantae	509	False
 A0A1D8PRB7	Candida albicans (strain SC5314 / ATCC MYA-2876)	Fungi	1105	False
 A0A396IUP1	Medicago truncatula	Viridiplantae	594	False
@@ -15506,19 +15514,20 @@ Q9UTE3	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	620	False
 Q9UTN6	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	1199	False
 Q9UUM2	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	971	False
 Q9Y794	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	972	False
+A6NDU8	Homo sapiens	Metazoa	294	False
+P0CG29	Homo sapiens	Metazoa	244	False
+Q8ND71	Homo sapiens	Metazoa	665	False
 P07142	Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)	Fungi	332	False
 Q584D1	Trypanosoma brucei brucei (strain 927/4 GUTat10.1)	Other	639	False
 W5PSH7	Ovis aries	Metazoa	305	True
 Q33862	Ascaris suum	Metazoa	645	False
 Q8WSR3	Ascaris suum	Metazoa	645	False
-Q38950	Arabidopsis thaliana	Viridiplantae	587	False
 G3LSH3	Lotus japonicus	Viridiplantae	483	False
 O44074	Ascaris suum	Metazoa	282	False
 P07056	Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)	Fungi	231	True
 P22068	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	525	False
 P80269	Solanum tuberosum	Viridiplantae	229	False
 Q6IZB5	Cricetulus griseus	Metazoa	316	True
-Q9BRP1	Homo sapiens	Metazoa	358	False
 P17605	Ovis aries	Metazoa	136	True
 Q40406	Narcissus pseudonarcissus	Viridiplantae	570	False
 P80093	Capsicum annuum	Viridiplantae	582	False
@@ -15801,11 +15810,6 @@ Q9USJ7	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	393	False
 Q9UTI3	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	177	False
 Q9UTQ7	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	523	False
 Q9UUG9	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	1339	False
-Q5I0X4	Homo sapiens	Metazoa	101	False
-Q6P9H5	Homo sapiens	Metazoa	292	False
-Q8N7A1	Homo sapiens	Metazoa	406	False
-Q96G75	Homo sapiens	Metazoa	393	False
-Q9NUV9	Homo sapiens	Metazoa	329	False
 A0A2K3DZC4	Chlamydomonas reinhardtii	Viridiplantae	156	False
 D2CSU4	Petunia hybrida	Viridiplantae	324	False
 Q195N6	Zea mays	Viridiplantae	426	False
@@ -15832,12 +15836,21 @@ P92507	Ascaris suum	Metazoa	156	True
 A4UVI1	Papio anubis	Metazoa	444	False
 P03945	Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)	Fungi	557	True
 W2SDE2	Cyphellophora europaea (strain CBS 101466)	Fungi	346	False
-Q8WUX2	Homo sapiens	Metazoa	184	False
 A1CWT6	Aspergillus fischeri (strain ATCC 1020 / DSM 3700 / CBS 544.65 / FGSC A1164 / JCM 1740 / NRRL 181 / WB 181)	Fungi	488	False
 E9DVV4	Metarhizium acridum (strain CQMa 102)	Fungi	484	False
 P00411	Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)	Fungi	250	True
 Q5ZLR5	Gallus gallus	Metazoa	272	False
 Q7S4I4	Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)	Fungi	493	False
+P82933	Homo sapiens	Metazoa	396	False
+Q7Z7F7	Homo sapiens	Metazoa	128	False
+Q7Z7K0	Homo sapiens	Metazoa	106	False
+Q8IW03	Homo sapiens	Metazoa	269	False
+Q9BYD2	Homo sapiens	Metazoa	267	False
+Q9NVS2	Homo sapiens	Metazoa	196	False
+Q9NX20	Homo sapiens	Metazoa	251	False
+Q9P015	Homo sapiens	Metazoa	296	False
+Q9P0J6	Homo sapiens	Metazoa	103	False
+Q9Y2R5	Homo sapiens	Metazoa	130	False
 A0A078CGE6	Brassica napus	Viridiplantae	1299	False
 O60143	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	251	False
 Q9USR9	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	643	False
@@ -15846,6 +15859,16 @@ O94679	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	1158	False
 P06350	Oncorhynchus mykiss	Metazoa	207	False
 P41003	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	1172	False
 P41004	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	1324	False
+O75394	Homo sapiens	Metazoa	65	False
+P49406	Homo sapiens	Metazoa	292	False
+P82675	Homo sapiens	Metazoa	430	False
+Q5HYI7	Homo sapiens	Metazoa	312	False
+Q8WV60	Homo sapiens	Metazoa	388	False
+Q92665	Homo sapiens	Metazoa	395	False
+Q9BZE1	Homo sapiens	Metazoa	423	False
+Q9NP92	Homo sapiens	Metazoa	439	False
+Q9Y2R9	Homo sapiens	Metazoa	242	False
+Q9Y6G3	Homo sapiens	Metazoa	142	False
 A2XKG2	Oryza sativa subsp. indica	Viridiplantae	472	False
 O74791	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	470	False
 O94436	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	241	False
@@ -15853,6 +15876,15 @@ P35551	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	305	False
 P87115	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	1033	False
 Q9FYS5	Zea mays	Viridiplantae	193	False
 Q9P7M3	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	271	False
+O15235	Homo sapiens	Metazoa	138	False
+P82673	Homo sapiens	Metazoa	323	False
+Q4U2R6	Homo sapiens	Metazoa	128	False
+Q5T653	Homo sapiens	Metazoa	305	False
+Q6IPR1	Homo sapiens	Metazoa	90	False
+Q7Z2W9	Homo sapiens	Metazoa	205	False
+Q9NYJ1	Homo sapiens	Metazoa	87	False
+Q9P0M9	Homo sapiens	Metazoa	148	False
+Q9Y3D3	Homo sapiens	Metazoa	137	False
 D7PC76	Tursiops truncatus	Metazoa	741	True
 G3Y4N5	Aspergillus niger (strain ATCC 1015 / CBS 113.46 / FGSC A1144 / LSHB Ac4 / NCTC 3858a / NRRL 328 / USDA 3528.7)	Fungi	524	True
 P18434	Sus scrofa	Metazoa	290	True
@@ -15878,10 +15910,19 @@ Q5ANA3	Candida albicans (strain SC5314 / ATCC MYA-2876)	Fungi	1501	False
 Q6FK23	Candida glabrata (strain ATCC 2001 / BCRC 20586 / JCM 3761 / NBRC 0622 / NRRL Y-65 / CBS 138)	Fungi	1499	False
 Q6TA49	Sus scrofa	Metazoa	289	True
 Q9GTP4	Crithidia fasciculata	Other	502	True
+A1L188	Homo sapiens	Metazoa	74	False
+P09001	Homo sapiens	Metazoa	348	False
+P82663	Homo sapiens	Metazoa	173	False
+P82912	Homo sapiens	Metazoa	194	False
+Q6P1L8	Homo sapiens	Metazoa	145	False
+Q96A35	Homo sapiens	Metazoa	216	False
+Q9BYC2	Homo sapiens	Metazoa	517	False
+Q9BYC9	Homo sapiens	Metazoa	149	False
+Q9BYD1	Homo sapiens	Metazoa	178	False
+Q9BYD3	Homo sapiens	Metazoa	311	False
+Q9Y3D5	Homo sapiens	Metazoa	142	False
+Q9Y3D9	Homo sapiens	Metazoa	190	False
 Q0QF01	Sus scrofa	Metazoa	664	False
-A6NDU8	Homo sapiens	Metazoa	294	False
-P0CG29	Homo sapiens	Metazoa	244	False
-Q8ND71	Homo sapiens	Metazoa	665	False
 O74910	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	638	False
 Q10429	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	875	False
 Q75VN4	Zhangixalus schlegelii	Metazoa	126	False
@@ -15923,6 +15964,15 @@ Q7KWJ5	Plasmodium falciparum (isolate 3D7)	Other	504	True
 Q7XB51	Physcomitrium patens	Viridiplantae	967	True
 Q8IBS5	Plasmodium falciparum (isolate 3D7)	Other	528	False
 Q9XSZ4	Oryctolagus cuniculus	Metazoa	1079	False
+P56277	Homo sapiens	Metazoa	68	False
+P82921	Homo sapiens	Metazoa	87	False
+Q8TCC3	Homo sapiens	Metazoa	161	False
+Q96GC5	Homo sapiens	Metazoa	212	False
+Q96HJ9	Homo sapiens	Metazoa	113	False
+Q9BQC6	Homo sapiens	Metazoa	102	False
+Q9H2W6	Homo sapiens	Metazoa	279	False
+Q9HD33	Homo sapiens	Metazoa	250	False
+Q9Y2Q9	Homo sapiens	Metazoa	187	False
 Q9USR4	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	125	False
 Q76NL8	Plasmodium falciparum (isolate 3D7)	Other	1193	False
 P51142	Xenopus laevis	Metazoa	736	False
@@ -15933,7 +15983,9 @@ Q7KQJ9	Plasmodium falciparum (isolate 3D7)	Other	264	False
 Q9C115	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	150	False
 A0A509AQ68	Plasmodium berghei (strain Anka)	Other	446	False
 Q9P7V9	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	585	False
+Q2QL34	Homo sapiens	Metazoa	196	True
 Q9YHT1	Gallus gallus	Metazoa	665	False
+Q9NR77	Homo sapiens	Metazoa	195	True
 O73932	Xenopus laevis	Metazoa	594	False
 O13339	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	988	False
 O13816	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	962	False
@@ -16060,42 +16112,13 @@ Q9UTI4	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	172	False
 Q00944	Gallus gallus	Metazoa	1053	False
 O13683	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	1237	False
 Q9YGL6	Gallus gallus	Metazoa	386	False
-P82933	Homo sapiens	Metazoa	396	False
-Q7Z7F7	Homo sapiens	Metazoa	128	False
-Q7Z7K0	Homo sapiens	Metazoa	106	False
-Q8IW03	Homo sapiens	Metazoa	269	False
-Q9BYD2	Homo sapiens	Metazoa	267	False
-Q9NVS2	Homo sapiens	Metazoa	196	False
-Q9NX20	Homo sapiens	Metazoa	251	False
-Q9P015	Homo sapiens	Metazoa	296	False
-Q9P0J6	Homo sapiens	Metazoa	103	False
-Q9Y2R5	Homo sapiens	Metazoa	130	False
 O94640	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	475	False
 Q10432	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	735	False
 Q8I615	Plasmodium falciparum (isolate 3D7)	Other	1189	False
 Q9UTK4	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	1807	False
 Q9N0Z6	Oryctolagus cuniculus	Metazoa	1023	False
 Q9URZ4	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	587	False
-O75394	Homo sapiens	Metazoa	65	False
-P49406	Homo sapiens	Metazoa	292	False
-P82675	Homo sapiens	Metazoa	430	False
-Q5HYI7	Homo sapiens	Metazoa	312	False
-Q8WV60	Homo sapiens	Metazoa	388	False
-Q92665	Homo sapiens	Metazoa	395	False
-Q9BZE1	Homo sapiens	Metazoa	423	False
-Q9NP92	Homo sapiens	Metazoa	439	False
-Q9Y2R9	Homo sapiens	Metazoa	242	False
-Q9Y6G3	Homo sapiens	Metazoa	142	False
 P0DJH6	Gallus gallus	Metazoa	76	False
-O15235	Homo sapiens	Metazoa	138	False
-P82673	Homo sapiens	Metazoa	323	False
-Q4U2R6	Homo sapiens	Metazoa	128	False
-Q5T653	Homo sapiens	Metazoa	305	False
-Q6IPR1	Homo sapiens	Metazoa	90	False
-Q7Z2W9	Homo sapiens	Metazoa	205	False
-Q9NYJ1	Homo sapiens	Metazoa	87	False
-Q9P0M9	Homo sapiens	Metazoa	148	False
-Q9Y3D3	Homo sapiens	Metazoa	137	False
 P24345	Zea mays	Viridiplantae	359	False
 O13684	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	261	False
 O14310	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	933	False
@@ -16106,23 +16129,13 @@ Q09690	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	1087	False
 Q96WV2	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	339	False
 Q9BG98	Oryctolagus cuniculus	Metazoa	1179	True
 Q6J8I9	Ovis aries	Metazoa	263	True
+Q5TYM5	Homo sapiens	Metazoa	149	False
 P06003	Spinacia oleracea	Viridiplantae	473	True
 P06585	Pisum sativum	Viridiplantae	353	True
 P22666	Chlamydomonas reinhardtii	Viridiplantae	88	True
 P26526	Chlamydomonas reinhardtii	Viridiplantae	508	False
+Q94BY9	Arabidopsis thaliana	Viridiplantae	550	False
 O42860	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	320	False
-A1L188	Homo sapiens	Metazoa	74	False
-P09001	Homo sapiens	Metazoa	348	False
-P82663	Homo sapiens	Metazoa	173	False
-P82912	Homo sapiens	Metazoa	194	False
-Q6P1L8	Homo sapiens	Metazoa	145	False
-Q96A35	Homo sapiens	Metazoa	216	False
-Q9BYC2	Homo sapiens	Metazoa	517	False
-Q9BYC9	Homo sapiens	Metazoa	149	False
-Q9BYD1	Homo sapiens	Metazoa	178	False
-Q9BYD3	Homo sapiens	Metazoa	311	False
-Q9Y3D5	Homo sapiens	Metazoa	142	False
-Q9Y3D9	Homo sapiens	Metazoa	190	False
 O20250	Spinacia oleracea	Viridiplantae	741	False
 O42998	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	1919	False
 Q7SZL5	Xenopus laevis	Metazoa	1338	False
@@ -16133,17 +16146,10 @@ Q9JKQ2	Meriones unguiculatus	Metazoa	744	True
 Q9XSM3	Oryctolagus cuniculus	Metazoa	730	False
 Q4WIN1	Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)	Fungi	988	False
 P19518	Oryctolagus cuniculus	Metazoa	222	True
-P56277	Homo sapiens	Metazoa	68	False
-P82921	Homo sapiens	Metazoa	87	False
-Q8TCC3	Homo sapiens	Metazoa	161	False
-Q96GC5	Homo sapiens	Metazoa	212	False
-Q96HJ9	Homo sapiens	Metazoa	113	False
-Q9BQC6	Homo sapiens	Metazoa	102	False
-Q9H2W6	Homo sapiens	Metazoa	279	False
-Q9HD33	Homo sapiens	Metazoa	250	False
-Q9Y2Q9	Homo sapiens	Metazoa	187	False
+P82914	Homo sapiens	Metazoa	257	False
 Q10099	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	339	False
-Q2QL34	Homo sapiens	Metazoa	196	True
+P0DPI2	Homo sapiens	Metazoa	268	False
+Q96DU9	Homo sapiens	Metazoa	382	False
 B6RAL1	Penicillium expansum	Fungi	1394	False
 Q5ALV2	Candida albicans (strain SC5314 / ATCC MYA-2876)	Fungi	1257	False
 O14318	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	295	False
@@ -16152,8 +16158,8 @@ Q584I8	Trypanosoma brucei brucei (strain 927/4 GUTat10.1)	Other	647	False
 P48010	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	464	False
 O14079	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	624	False
 O94547	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	580	False
-P78953	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	920	False
 Q8ISM1	Giardia intestinalis	Other	755	False
+P78953	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	920	False
 P05146	Spinacia oleracea	Viridiplantae	73	True
 Q43157	Spinacia oleracea	Viridiplantae	285	False
 A0A1D8PJ01	Candida albicans (strain SC5314 / ATCC MYA-2876)	Fungi	895	False
@@ -16163,7 +16169,7 @@ O74957	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	834	False
 Q9P802	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	194	False
 P79171	Felis catus	Metazoa	967	True
 Q8IHY1	Plasmodium falciparum (isolate 3D7)	Other	4226	False
-Q9NR77	Homo sapiens	Metazoa	195	True
+Q8N2H3	Homo sapiens	Metazoa	581	False
 Q76NM7	Plasmodium falciparum (isolate 3D7)	Other	207	False
 O94653	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	1121	False
 P49728	Chlamydomonas reinhardtii	Viridiplantae	206	True
@@ -16178,8 +16184,8 @@ A0A2I0BVG8	Plasmodium falciparum (isolate NF54)	Other	524	False
 O60165	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	428	False
 P80470	Spinacia oleracea	Viridiplantae	199	False
 Q7RA60	Plasmodium yoelii yoelii	Other	444	False
-Q76NM6	Plasmodium falciparum (isolate 3D7)	Other	611	False
 P19517	Oryctolagus cuniculus	Metazoa	524	False
+Q76NM6	Plasmodium falciparum (isolate 3D7)	Other	611	False
 O14064	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	997	False
 P23913	Gallus gallus	Metazoa	637	False
 P53352	Gallus gallus	Metazoa	877	False
@@ -16238,9 +16244,9 @@ P36617	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	877	False
 Q10103	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	960	False
 Q10331	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	794	False
 Q586F4	Trypanosoma brucei brucei (strain 927/4 GUTat10.1)	Other	263	False
+P51154	Canis lupus familiaris	Metazoa	194	False
 A0A8I3PDQ1	Canis lupus familiaris	Metazoa	834	False
 A0A8I3S724	Canis lupus familiaris	Metazoa	405	False
-P51154	Canis lupus familiaris	Metazoa	194	False
 P87297	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	90	False
 Q384J7	Trypanosoma brucei brucei (strain 927/4 GUTat10.1)	Other	309	False
 Q57ZI5	Trypanosoma brucei brucei (strain 927/4 GUTat10.1)	Other	624	False
@@ -16265,30 +16271,25 @@ A5A6S6	Oryctolagus cuniculus	Metazoa	295	True
 O13712	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	844	False
 O14188	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	1489	False
 Q9US52	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	118	False
-Q5TYM5	Homo sapiens	Metazoa	149	False
 Q8IJK2	Plasmodium falciparum (isolate 3D7)	Other	124	False
-Q94BY9	Arabidopsis thaliana	Viridiplantae	550	False
-P78955	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	287	False
 Q7LL22	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	462	False
+P78955	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	287	False
 P53694	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	308	False
 Q9MZ03	Oryctolagus cuniculus	Metazoa	298	True
 Q9UU91	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	182	True
-P82914	Homo sapiens	Metazoa	257	False
 P54939	Gallus gallus	Metazoa	2541	False
 B9U3F2	Gallus gallus	Metazoa	1338	True
 Q9UST6	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	198	False
-P0DPI2	Homo sapiens	Metazoa	268	False
-Q96DU9	Homo sapiens	Metazoa	382	False
 Q8T8E5	Trypanosoma brucei brucei	Other	353	False
 D7UQM5	Patiria pectinifera	Metazoa	407	False
 O13838	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	371	False
+Q9P2G3	Homo sapiens	Metazoa	628	False
 Q59NH8	Candida albicans (strain SC5314 / ATCC MYA-2876)	Fungi	542	False
 E2RU97	Giardia intestinalis (strain ATCC 50803 / WB clone C6)	Other	248	False
 Q6WRU0	Cricetulus griseus	Metazoa	203	True
 P18066	Canis lupus familiaris	Metazoa	215	False
 P62344	Plasmodium falciparum (isolate 3D7)	Other	524	False
 O13710	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	1076	False
-Q8N2H3	Homo sapiens	Metazoa	581	False
 O74844	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	244	False
 P87169	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	676	False
 Q10173	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	441	False
@@ -16296,17 +16297,15 @@ Q9UUE5	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	675	False
 O42254	Gallus gallus	Metazoa	576	False
 Q9Y7Z5	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	279	True
 A0A5K1K8H0	Plasmodium falciparum (isolate 3D7)	Other	568	False
+Q9GZT6	Homo sapiens	Metazoa	254	False
 Q9P7N2	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	162	False
+Q9H2X8	Homo sapiens	Metazoa	130	True
 Q84K11	Solanum lycopersicum	Viridiplantae	556	False
 Q09825	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	514	False
 E2RU10	Giardia intestinalis (strain ATCC 50803 / WB clone C6)	Other	238	False
 Q7XA07	Chlamydomonas reinhardtii	Viridiplantae	427	False
 Q9USG8	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	1188	False
 E2RTQ7	Giardia intestinalis (strain ATCC 50803 / WB clone C6)	Other	311	False
-Q9I8D1	Gallus gallus	Metazoa	1276	False
-Q9P2G3	Homo sapiens	Metazoa	628	False
-Q9GZT6	Homo sapiens	Metazoa	254	False
-Q9H2X8	Homo sapiens	Metazoa	130	True
 P36168	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	1195	False
 A6NEQ0	Homo sapiens	Metazoa	496	False
 P09630	Homo sapiens	Metazoa	235	False
@@ -16365,6 +16364,7 @@ Q9GZZ0	Homo sapiens	Metazoa	328	False
 Q9NTI7	Homo sapiens	Metazoa	297	False
 Q9NXF7	Homo sapiens	Metazoa	216	False
 Q9Y3E1	Homo sapiens	Metazoa	203	False
+Q9I8D1	Gallus gallus	Metazoa	1276	False
 O15016	Homo sapiens	Metazoa	1351	False
 O15090	Homo sapiens	Metazoa	1300	False
 O43812	Homo sapiens	Metazoa	170	False
@@ -18233,8 +18233,8 @@ Q9CQT6	Mus musculus	Metazoa	229	False
 Q68FR2	Rattus norvegicus	Metazoa	507	False
 D3Z6Q9	Mus musculus	Metazoa	489	False
 P91853	Caenorhabditis elegans	Metazoa	356	False
-P69682	Rattus norvegicus	Metazoa	277	False
 Q7TSY2	Rattus norvegicus	Metazoa	247	True
+P69682	Rattus norvegicus	Metazoa	277	False
 P40532	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Fungi	138	True
 D4AEP3	Rattus norvegicus	Metazoa	194	True
 P91027	Caenorhabditis elegans	Metazoa	338	False
@@ -19109,8 +19109,8 @@ P18263	Chlamydomonas reinhardtii	Viridiplantae	46	True
 P48268	Chlamydomonas reinhardtii	Viridiplantae	82	True
 Q37304	Chlamydomonas reinhardtii	Viridiplantae	82	True
 G7IBJ4	Medicago truncatula	Viridiplantae	710	True
-O42958	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	754	False
 Q2PEG7	Lotus japonicus	Viridiplantae	499	False
+O42958	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi	754	False
 Q18PF6	Takifugu rubripes	Metazoa	458	True
 O13395	Mycosarcoma maydis	Fungi	1180	False
 P15720	Gallus gallus	Metazoa	174	False

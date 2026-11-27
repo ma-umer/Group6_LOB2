@@ -1,102 +1,59 @@
-# 02. Data Preparation
+# 02 – Data preparation
 
-In [`01. Data Collection`](../01.%20Data%20Collection) we downloaded our proteins from UniProt. Before we can use them to train and test a model, they need some cleaning and organising. This step does two things:
+This step removes redundancy from the two sets, then splits the remaining proteins into a **training set (80 %)**, divided into 5 cross-validation folds, and a held-out **benchmark set (20 %)**.
 
-1. **Remove redundancy:** throw out proteins that are too similar to each other.
-2. **Split the data:** divide the proteins into a **training set** (to build the models) and a **benchmark set** (to test them at the very end), and divide the training set into **5 folds** for cross-validation.
+## 1. Redundancy reduction (MMseqs2)
+Each set is clustered separately with MMseqs2 so that similar sequences cannot end up in both training and benchmark. One representative per cluster is kept.
 
-**Script:** [`prepare_datasets.py`](prepare_datasets.py) | **Clustering tool:** [MMseqs2](https://github.com/soedinglab/MMseqs2)
-
----
-
-## Step 1: Removing redundancy
-
-### Why?
-
-UniProt contains many proteins that are almost copies of each other, for example the same protein in human and mouse. If one copy ends up in the training set and its "twin" in the test set, the model sees an easy question it has basically already studied. The results then look better than they really are.
-
-To avoid this, we group similar proteins together (**clustering**) and keep only **one protein per group** (the **representative**).
-
-### How?
-
-We used **MMseqs2** with the settings from the course:
-
-| Setting | Value | Meaning |
-|---|---|---|
-| `--min-seq-id` | 0.3 | Two proteins count as "similar" if they share at least **30% identity** |
-| `-c` | 0.4 | ...over at least **40% of their length** |
-| `--cov-mode` | 0 | The 40% must hold for **both** proteins |
-| `--cluster-mode` | 1 | **Connected-component** clustering (if A is similar to B and B to C, all three end up in one cluster) |
-
-Positives and negatives were clustered **separately**:
-
-```bash
-mmseqs easy-cluster positive.fasta cluster-results tmp \
-    --min-seq-id 0.3 -c 0.4 --cov-mode 0 --cluster-mode 1
 ```
+mmseqs easy-cluster ../01_data_collection/positives/positive.fasta \
+    positive_cluster/cluster-results tmp \
+    --min-seq-id 0.3 -c 0.4 --cov-mode 0 --cluster-mode 1
+grep ">" positive_cluster/cluster-results_rep_seq.fasta | tr -d ">" > positive_cluster/rep_positive.ids
+```
+(the same for the negatives, into `negative_cluster/`). These are the settings of the course slides: ≥ 30 % identity, ≥ 40 % coverage of both sequences (`--cov-mode 0`), connected-component clustering (`--cluster-mode 1`).
 
-(and the same command for `negative.fasta`).
+| Set | Proteins | Clusters (representatives kept) |
+|---|---|---|
+| Positives | 2,956 | 1,101 |
+| Negatives | 20,974 | 9,082 |
 
-### Result
+## 2. Train/benchmark split (`prepare_datasets.py`)
+```
+python 02_data_preparation/prepare_datasets.py
+```
+For each set the script:
+1. writes the rows of the MMseqs2 cluster table whose representative is in `rep_*.ids` (exact accession match) to `pos_cluster_results.tsv` / `neg_cluster_results.tsv`;
+2. joins the representative IDs with their metadata from `01_data_collection` (organism, kingdom, length, cleavage site or N-terminal TM flag);
+3. splits them randomly 80 / 20 into training and benchmark (`train_test_split`, `random_state = 42`);
+4. assigns the (already shuffled) training proteins to folds 1–5 in rotation, so the folds are equal in size and every fold keeps the positive/negative ratio. The slides number the subsets 0–4; here they are 1–5.
 
-| | Before clustering | After clustering (representatives) | Removed |
-|---|---|---|---|
-| Positives (with SP) | 2,946 | **1,095** | about 63% |
-| Negatives (without SP) | 20,974 | **9,082** | about 57% |
+## Output (`cross_validation/`)
+| File | Proteins | Notes |
+|---|---|---|
+| `pos_train.tsv` | 880 | 176 per fold |
+| `neg_train.tsv` | 7,265 | 1,453 per fold; 742 with an N-terminal TM helix |
+| `pos_bench.tsv` | 221 | |
+| `neg_bench.tsv` | 1,817 | 188 with an N-terminal TM helix |
 
-More than half of the proteins were redundant. What's left is a smaller but much more **diverse** and **honest** dataset.
+Columns: `seq_id`, `class`, `Organism`, `Kingdom`, `Length`, then `SP cleavage` (positives) or `N-term TM` (negatives), and `fold` (training files only).
 
----
+Positives make up about 11 % of each set (1 positive per 8 negatives), close to the ratio in the full data. The kingdom mix is the same in training and benchmark (see `03_data_analysis`).
 
-## Step 2: Splitting the data
+## How the data are used
 
-### Training vs benchmark
+![Data split diagram](data_split_diagram.png)
 
-The representatives were shuffled and split **80% / 20%**:
+*From the collected proteins to the hold-out benchmark, and how each final model uses the training folds. Green = training data, orange = benchmark (used once, for the final test). Drawn by `06_comparison/extra_figures.py`.*
 
-- **Training set (80%):** used to build the models and tune their settings.
-- **Benchmark set (20%):** kept aside and used **only once, at the very end**, as a final exam on proteins the models have never seen.
-
-Positives and negatives were split **separately**, so both sets keep the same ratio of positives to negatives (about 1 to 8).
-
-### 5 folds for cross-validation
-
-The training set was further divided into **5 equal folds** (numbered 1–5). During cross-validation, each fold takes a turn as the test set while the others are used for training. This gives 5 results instead of 1, so we can see how **stable** a model's performance is.
-
-### Result
-
-| Set | Positives | Negatives | Total |
-|---|---|---|---|
-| **Training** | 876 | 7,265 | 8,141 |
-| ↳ each fold (1–5) | about 175 | 1,453 | about 1,628 |
-| **Benchmark** | 219 | 1,817 | 2,036 |
-
-All splits use a fixed random seed (42), so running the script again gives exactly the same sets.
-
----
-
-## Files in this folder
-
-| File / folder | What it contains |
+## Other files
+| Folder | Content |
 |---|---|
-| [`prepare_datasets.py`](prepare_datasets.py) | Script that reads the representatives and creates the training/benchmark split and the 5 folds |
-| [`positive_cluster/`](positive_cluster) | MMseqs2 output for the positives |
-| [`negative_cluster/`](negative_cluster) | MMseqs2 output for the negatives |
-| `*_cluster/cluster-results_cluster.tsv` | Which protein belongs to which cluster |
-| `*_cluster/cluster-results_rep_seq.fasta` | Sequences of the representatives (one per cluster) |
-| `*_cluster/rep_*.ids` | List of representative IDs |
-| [`cross_validation/`](cross_validation) | **The final datasets used in the rest of the project** |
-| `pos_train.tsv`, `neg_train.tsv` | Training proteins, with a `fold` column (1–5) |
-| `pos_bench.tsv`, `neg_bench.tsv` | Benchmark proteins |
+| `data_split_diagram.png` | how the training folds, validation fold and benchmark are used (drawn by `06_comparison/extra_figures.py`) |
+| `positive_cluster/`, `negative_cluster/` | MMseqs2 output (`cluster-results_cluster.tsv`, `_rep_seq.fasta`, `_all_seqs.fasta`), the representative IDs (`rep_*.ids`) and the filtered cluster tables |
 
-Each TSV row contains the protein ID, class, organism, kingdom, length, and either the **SP cleavage position** (positives) or whether it has a **transmembrane helix** near the start (negatives).
+MMseqs2 writes temporary files to the `tmp` folder named in the command; they are not needed after clustering and are not kept in the repository. Re-running the clustering with another MMseqs2 version can give a slightly different number of clusters (version 15 gives 1,103 positive clusters, 1,101 of them with the same representatives), which is why the representative lists are stored here.
 
----
+> **Revision note.** The data were downloaded again on 20 October 2026 (see `01_data_collection`), which gave 2,956 positives and 1,101 positive clusters instead of 2,953 and 1,100. With one more representative, the random split is completely different from the earlier one, so every model and figure in `03`–`06` was rerun on these files. The cluster filter now matches accessions exactly instead of by substring; its output is unchanged.
 
-## Summary
-
-- Similar proteins were removed with MMseqs2 (30% identity, 40% coverage), leaving **1,095 positives** and **9,082 negatives**.
-- The data were split into **training (80%)** and **benchmark (20%)**, keeping the positive/negative ratio.
-- The training set was divided into **5 folds** for cross-validation.
-
-**Next step:** [`03. Data Analysis`](../03.%20Data%20Analysis) — exploring what these datasets look like.
+**Next:** [`03_data_analysis`](../03_data_analysis) describes the datasets.

@@ -10,6 +10,7 @@ The script uses the data loader and feature extraction of the two model scripts 
 ```
 python 06_comparison/compare_models.py      # about 30 s; the logos need weblogo + Ghostscript (see 03)
 python 06_comparison/extra_figures.py       # about 30 s; supplementary figures, see the end of this README
+python 06_comparison/benchmark_curves.py    # a few seconds; ROC and precision-recall curves of both models
 ```
 
 **Colours are the same in every figure:** von Heijne = blue, SVM = orange. Outcomes: TP = blue, FN = orange, FP = red, TN = grey; in the false-negative figures, training positives = grey, benchmark TP = blue, benchmark FN = orange.
@@ -33,6 +34,19 @@ The SVM is clearly better than von Heijne:
 Cross-validation tells the same story (mean ± SE over the 5 test folds; dots = individual folds):
 
 ![CV metrics](comparison_results/cv_metrics_comparison.png)
+
+Without any threshold, the SVM also ranks the proteins better (`benchmark_curves.py`, from the scores in `benchmark_predictions.tsv`):
+
+| Model | AUROC [95% CI] | Average precision [95% CI] |
+|---|---|---|
+| von Heijne | 0.963 [0.952–0.972] | 0.819 [0.780–0.859] |
+| **SVM** | **0.991** [0.983–0.996] | **0.949** [0.926–0.968] |
+
+The SVM − von Heijne difference is 0.028 [0.017–0.039] in AUROC and 0.130 [0.088–0.169] in average precision (paired stratified bootstrap, 2,000 resamples). The high AUROC of von Heijne hides its weak point: with 1 positive per 8 negatives, it keeps a precision of at least 0.8 only up to a recall of 0.62, against 0.95 for the SVM. At a false-positive rate of 1 %, von Heijne finds 56 % of the signal peptides and the SVM 82 %.
+
+![ROC and PR](comparison_results/benchmark_roc_pr.png)
+
+*ROC (left, with a zoom on FPR 0–10 %) and precision–recall curves (right) of the two final models on the benchmark. Dots = the operating point of each model (von Heijne θ = 8.63; SVM decision value 0). Dashed grey = random classifier.*
 
 ## 2. The two models make different errors
 
@@ -173,6 +187,7 @@ python 06_comparison/extra_figures.py      # after compare_models.py
 | `svm_fn_features.tsv` | every SVM feature: medians, standardised differences and Mann–Whitney tests, training positives vs TP vs FN |
 | `sp_length_by_outcome.tsv` | SP length of training positives, TP and FN for each model |
 | `rates_by_kingdom.tsv`, `rates_by_species.tsv` | FP / FN counts and rates per taxon |
+| `benchmark_roc_pr.png`, `benchmark_roc_pr.tsv` | ROC and precision–recall curves of both models on the benchmark; AUROC and average precision with bootstrap 95% CI, operating points, and the SVM − von Heijne differences (`benchmark_curves.py`) |
 | `cv_metrics_comparison.tsv` | cross-validation mean ± SE of each metric for both models (behind `cv_metrics_comparison.png`) |
 | `fp_hydrophobicity_examples.tsv` | the six example false positives: scores, best PSWM window, maximum hydrophobicity and its position, first 40 residues |
 | `*.png` | the figures shown above |

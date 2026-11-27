@@ -1,0 +1,374 @@
+\documentclass{bioinfo}
+\copyrightyear{2026} \pubyear{2026}
+
+\access{Laboratory of Bioinformatics 2 -- Group 6}
+\appnotes{Project report}
+
+\let\href\undefined
+\usepackage[hidelinks]{hyperref}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage[caption=false]{subfig}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{decorations.pathreplacing,arrows.meta,positioning}
+\newcommand{\vh}{von Heijne}
+
+\begin{document}
+\firstpage{1}
+
+\subtitle{Sequence analysis}
+
+\title[Von Heijne and SVM prediction of signal peptides]{Von Heijne and SVM models for the prediction of secretory signal peptides in eukaryotic proteins}
+\author[Abdelhafize \textit{et~al}.]{Ahmed Abdelhafize\,$^{\text{\sfb 1}}$, Berkay Oktay Demir\,$^{\text{\sfb 1}}$, Rida Niaz\,$^{\text{\sfb 1}}$, Mohammadamin Roshan\,$^{\text{\sfb 1}}$ and Mohibuddin Ahmed Umer\,$^{\text{\sfb 1}}$}
+\address{$^{\text{\sf 1}}$Department of Pharmacy and Biotechnology (FaBiT), University of Bologna, Bologna, Italy.}
+
+\corresp{}
+
+\history{}
+
+\editor{}
+
+\abstract{\textbf{Motivation:} Signal peptides (SPs) are short N-terminal sequences that send proteins into the secretory pathway, so their prediction is an important step in protein annotation. We compared two classical approaches for the detection of secretory SPs in eukaryotic proteins: the \textbf{von Heijne method}, a position-specific weight matrix (PSWM) that scores the cleavage-site region, and a support vector machine (SVM) trained on 39 physicochemical features of the N-terminal region.\\
+\textbf{Results:} Proteins with and without an experimentally confirmed SP were collected from UniProtKB/Swiss-Prot and made non-redundant with MMseqs2 (1,101 positives and 9,082 negatives); 20\% of the data was kept as a benchmark set. Both models were selected with cross-validation on the training data only. On the benchmark, the SVM reached an MCC of 0.866, while the \vh\ model reached 0.672; the SVM made about four times fewer false positives (22 vs 95) and also fewer false negatives (30 vs 48). For both methods, most false positives were proteins with a transmembrane helix near the N-terminus. The \vh\ model missed SPs with an unusual cleavage site, while the SVM missed long SPs with a weak hydrophobic core.\\
+\textbf{Availability:} Code, data and figures are available at \href{https://github.com/ma-umer/Group6_LOB2}{https://github.com/ma-umer/Group6\_LOB2}.\\
+\textbf{Supplementary information:} Supplementary Figures S1--S6 are available in the Supplementary Material.}
+
+\maketitle
+
+\section{Introduction}
+Most proteins work in a specific compartment of the cell, so their subcellular location is closely linked to their function. Secretory proteins carry a \textbf{signal peptide (SP)} at the N-terminus. The SP sends the new protein to the endoplasmic reticulum and from there into the secretory pathway; after translocation it is cut off by signal peptidase. Experimental localisation methods are slow and expensive, so computational SP prediction is a standard step in genome annotation and in the study of protein function.
+
+Eukaryotic SPs are usually 20--30 residues long and have three regions (Fig.~\ref{fig:sp}): a positively charged \textbf{n-region}, a hydrophobic \textbf{h-region} that forms an $\alpha$-helix in the membrane, and a polar \textbf{c-region} that ends at the \textbf{cleavage site}. Small, uncharged residues are found at positions $-3$ and $-1$ before the cleavage site (the A-x-A rule) \citep{vonheijne1983}. Apart from this, SPs do not share a strong common motif, and their sequence changes between taxa. Other types of SPs exist, mainly in bacteria, such as twin-arginine (Tat) SPs and lipoprotein SPs. In this work we only study the classical secretory SPs of eukaryotes.
+
+\begin{figure}[!t]
+\centering
+\begin{tikzpicture}[font=\footnotesize, box/.style={draw, minimum height=0.55cm, inner sep=2pt, anchor=west}]
+  \node[anchor=east] at (0,0) {N-};
+  \node[box, fill=blue!18, minimum width=1.05cm] (n) at (0,0) {n-region};
+  \node[box, fill=orange!35, minimum width=1.75cm] (h) at (n.east) {h-region};
+  \node[box, fill=green!25, minimum width=1.05cm] (c) at (h.east) {c-region};
+  \node[box, fill=gray!15, minimum width=2.3cm] (m) at (c.east) {mature protein};
+  \node[anchor=west] at (m.east) {-C};
+  \draw[decorate, decoration={brace, amplitude=4pt}] ([yshift=2pt]n.north west) -- node[above=4pt]{signal peptide (20--30 residues)} ([yshift=2pt]c.north east);
+  \draw[-{Latex[length=2mm]}, thick, red!70!black] ([yshift=-0.75cm]c.south east) -- (c.south east) node[pos=0, below]{cleavage site (A-x-A)};
+  \node[below=1pt of n, font=\scriptsize]{K, R (+)};
+  \node[below=1pt of h, font=\scriptsize]{L, A, V, F};
+\end{tikzpicture}
+\caption{General structure of a eukaryotic secretory signal peptide.}
+\label{fig:sp}
+\end{figure}
+
+Many prediction methods have been developed. The first one was the weight matrix of \vh, which scores the region around the cleavage site \citep{vonheijne1983,vonheijne1986}. Later methods used machine learning, such as neural networks, hidden Markov models and support vector machines (SVMs). Today, deep learning methods give the best results, for example DeepSig \citep{deepsig2018} and SignalP~6.0, which uses protein language models \citep{signalp6}. A common problem for all methods is that the h-region looks like a transmembrane (TM) helix, so proteins with an N-terminal TM helix are often predicted as secreted \citep{signalp4}.
+
+In this project we implemented two classical approaches and compared them on the same data: (i) the \textbf{\vh\ method}, a position-specific weight matrix (PSWM) that scores the cleavage-site region, and (ii) an \textbf{SVM with an RBF kernel}, which uses 39 features of the N-terminal region together with a Random Forest feature ranking and nested cross-validation. Both models were selected on the training data only and tested once on a separate benchmark set. Finally, we analysed the false positives and false negatives to understand where and why each method makes mistakes.
+
+\section{Methods}
+All steps were implemented in Python~3.13 with NumPy, pandas, SciPy, scikit-learn~1.9 \citep{sklearn}, matplotlib and seaborn. Every step that learns from the data (\vh\ matrix, threshold, feature ranking, scaling and SVM) was fitted only on training data.
+
+\subsection{Data collection}
+We downloaded the data from UniProtKB \citep{uniprot2025} with its REST API on 20~October~2026. For both sets we used the same basic filters: reviewed entries (Swiss-Prot), no fragments, eukaryotes (taxonomy 2759), length of at least 40 residues and evidence at protein level.
+\begin{itemize}
+  \item \textbf{Positive set:} proteins with an experimentally confirmed signal peptide. We removed entries whose SP was marked as \emph{Not cleaved}, whose cleavage site was unknown, or whose SP was shorter than 14 residues. The final set contains \textbf{2,956 proteins}, with SPs of 14--83 residues (median 22).
+  \item \textbf{Negative set:} proteins without an SP annotation and with an experimentally confirmed location in the cytosol, nucleus, mitochondrion, plastid, peroxisome or cell membrane (\textbf{20,974 proteins}). For each of them we recorded whether a helical TM segment starts in the first 90 residues (2,531 proteins), for the later analysis of the false positives.
+\end{itemize}
+
+\subsection{Data preparation}
+Each set was clustered separately with MMseqs2 \citep{mmseqs2} (\texttt{easy-cluster}, at least 30\% identity, at least 40\% coverage, connected-component mode), and one representative sequence was kept for each cluster: \textbf{1,101 positives and 9,082 negatives}. Each class was then split randomly into a \textbf{training set (80\%)} and a \textbf{benchmark set (20\%)}. The training proteins were divided into five folds in turn, so that all folds have the same size and the same class ratio (176 positives and 1,453 negatives each). The benchmark set was never used for training or for any choice, only for the final test (Table~\ref{tab:data}, Fig.~\ref{fig:split}).
+
+\begin{table}[!t]
+\processtable{Non-redundant datasets. TM = negatives with a TM helix starting in the first 90 residues.\label{tab:data}}
+{\begin{tabular}{lrrrr}
+\toprule
+Set & Positives & Negatives & of which TM & Total \\
+\midrule
+Training (5 folds) & 880 & 7,265 & 742 & 8,145 \\
+Benchmark & 221 & 1,817 & 188 & 2,038 \\
+\midrule
+Total & 1,101 & 9,082 & 930 & 10,183 \\
+\bottomrule
+\end{tabular}}{}
+\end{table}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/data_split_diagram.png}
+\caption{Data workflow. From the collected proteins to the hold-out benchmark set, and how the five training folds are used for the cross-validation estimates and for the two final models. Green = training data, orange = benchmark set (used only once, for the final test).}
+\label{fig:split}
+\end{figure*}
+
+\subsection{Data analysis}
+Before training the models, we compared the training and benchmark sets. We looked at the SP length, the protein length, the amino acid composition of the SPs compared with Swiss-Prot, the distribution of kingdoms and species and the sequence logo of the cleavage site from position $-13$ to $+2$ (WebLogo~3 \citep{weblogo}).
+
+\subsection{Von Heijne method}
+For each training positive, we took the window of 15 residues from position $-13$ to $+2$ around the cleavage site. For each residue type $k$ and position $j$ we computed the frequency with a pseudocount of 1:
+\begin{equation}
+M_{k,j} = \frac{1 + \sum_{i=1}^{N} I(s_{i,j} = k)}{N + 20}
+\end{equation}
+where $N$ is the number of SPs and $I(s_{i,j}=k)$ is 1 when residue $k$ is found at position $j$ of sequence $i$. The frequencies were turned into log-odds weights against the Swiss-Prot frequency $b_k$ of each residue \citep{vonheijne1986}:
+\begin{equation}
+W_{k,j} = \log_2 \frac{M_{k,j}}{b_k}
+\end{equation}
+To score a protein $X$, a window of $L = 15$ residues moves along its first 90 residues, and the score of the protein is the highest window score:
+\begin{equation}
+S(X) = \max_{p} \sum_{j=1}^{L} W_{x_{p+j},\, j}
+\end{equation}
+A protein is predicted to have an SP when $S(X) \geq \theta$. The threshold $\theta$ is chosen on a validation fold, at the point of the precision--recall curve with the best F1 score. In cross-validation, run $i$ builds the \vh\ matrix on three folds, chooses $\theta$ on fold $i+1$ and is tested on fold $i$.
+
+\subsection{SVM method}
+\textbf{Features.} Each protein was described by 39 features of its N-terminal region (Table~\ref{tab:features}), using scales from ProtScale \citep{protscale}. The composition length $n$ is the median SP length of the current training set (22 in every run); the other regions are long enough to contain the whole SP, since 98\% of the training SPs are at most 40 residues long.
+
+\begin{table}[!t]
+\processtable{The 39 SVM features. For each profile we used its mean, its maximum and the position of the maximum; for the net charge, the maximum, the minimum and their positions.\label{tab:features}}
+{\begin{tabular}{llccr}
+\toprule
+Group & Scale & Window & Region & $n$ \\
+\midrule
+AA composition & -- & -- & 1--22 & 20 \\
+Hydrophobicity & Kyte--Doolittle \citep{kyte1982} & 7 & 1--40 & 3 \\
+Aliphatic index & Ikai \citep{ikai1980} & 7 & 1--40 & 3 \\
+TM tendency & Zhao--London \citep{zhao2006} & 7 & 1--80 & 3 \\
+$\alpha$-helix propensity & Chou--Fasman \citep{choufasman1978} & 9 & 1--40 & 3 \\
+$\beta$-sheet propensity & Chou--Fasman \citep{choufasman1978} & 9 & 1--40 & 3 \\
+Net charge & K, R, H, D, E & 3 & 1--20 & 4 \\
+\bottomrule
+\end{tabular}}{}
+\end{table}
+
+\textbf{Classifier.} We used an SVM \citep{cortes1995} with the Radial Basis Function (RBF) kernel on standardised features:
+\begin{equation}
+K(\mathbf{x}_i,\mathbf{x}_j) = \exp\!\left(-\gamma\,\lVert \mathbf{x}_i-\mathbf{x}_j \rVert^2\right)
+\end{equation}
+The parameter $C$ controls the penalty for errors, and $\gamma$ controls how far the influence of each training point reaches.
+
+\textbf{Feature selection and nested cross-validation.} A Random Forest \citep{breiman2001} with 500 trees ranked the features by Gini importance, and the SVM was trained on the top $k$ features. Model selection used nested cross-validation. In each of the 5 outer runs, one fold was the test set; on the other four folds, a 4-fold inner cross-validation fitted $n$, the ranking and an SVM for every combination of $k \in \{5,10,15,20,25,30,35,39\}$, $C \in \{1,4,16\}$ and $\gamma \in \{0.5,1,2\}/k$. When the best $C$ or $\gamma$ was at the edge of the grid, the grid was extended (up to three times). The combination with the highest mean validation MCC was trained again on the four folds and tested once on the outer test fold.
+
+\subsection{Final models}
+Both final models followed the protocol of the course, and each was tested on the benchmark only once.
+\begin{itemize}
+  \item \textbf{\vh:} the matrix was built on folds 1--4, $\theta$ was fixed on validation fold 5 at the best F1 ($\theta = 8.63$), and the matrix was then rebuilt on all five folds (880 motifs).
+  \item \textbf{SVM:} the same search was run as a 5-fold cross-validation over all hyperparameters on the whole training set. The best combination ($k = 39$, $C = 1$, $\gamma = 1/k$; CV MCC 0.875) was retrained on all training data. This search is separate from the nested CV, so its $C$ can differ from the values chosen in the outer runs.
+\end{itemize}
+
+\subsection{Evaluation}
+The main metric was the Matthews correlation coefficient \citep{matthews1975}, because it gives reliable values with unbalanced classes (one positive for eight negatives):
+\begin{equation}
+\resizebox{0.9\columnwidth}{!}{$\displaystyle \mathrm{MCC} = \frac{TP\cdot TN - FP\cdot FN}{\sqrt{(TP+FP)(TP+FN)(TN+FP)(TN+FN)}}$}
+\end{equation}
+We also computed precision, recall, F1, accuracy and the false-positive rate (FPR). Cross-validation results are given as mean $\pm$ standard error over the five test folds.
+
+\subsection{Error analysis}
+Following the course slides, we analysed the benchmark errors in four ways: (i) the share of false positives (FPs) with an N-terminal TM helix; (ii) the logo of the \vh\ false negatives (FNs) compared with the expected logo; (iii) for the SVM, a comparison of training positives, benchmark true positives (TPs) and FNs for every feature and for SP length (Mann--Whitney tests); (iv) error rates per kingdom.
+
+\section{Results}
+\subsection{Training and benchmark sets are similar}
+The training and benchmark sets have the same SP length distribution (median 22 residues, Fig.~\ref{fig:data}a), the same SP composition and the same mix of kingdoms (Metazoa 55\%, Fungi 26\%, Viridiplantae 17\%; Fig.~\ref{fig:data}c). Their cleavage-site logos are also the same (Supplementary Fig.~S2). For this reason, benchmark results can be fairly compared with cross-validation results. Compared with Swiss-Prot, SPs contain more Leu (about 22\% vs 10\%) and Ala (14--15\% vs 8\%) and less Asp, Glu and Lys (Fig.~\ref{fig:data}b). The sequence logo shows a Leu-rich h-region from $-13$ to $-6$ and small residues at $-3$ and $-1$ (Fig.~\ref{fig:logos}, top). One bias should be noted: 77--80\% of the positives are Metazoa, but only 52--53\% of the negatives.
+
+\begin{figure*}[!t]
+\centering
+\subfloat[]{\includegraphics[width=0.49\textwidth]{figures/signal_peptide_graph.png}}\hfill
+\subfloat[]{\includegraphics[width=0.49\textwidth]{figures/comparative_aa_for_sp.png}}\\[2pt]
+\subfloat[]{\includegraphics[width=0.80\textwidth]{figures/taxonomic_classification_training.png}}
+\caption{Data analysis. (a) SP length in the training and benchmark positives (dashed line = median). (b) Amino acid composition of the SPs (training and benchmark) compared with Swiss-Prot. (c) Kingdoms and most frequent species of the training positives and negatives (benchmark set in Supplementary Fig.~S1).}
+\label{fig:data}
+\end{figure*}
+
+\subsection{Cross-validation}
+In cross-validation the SVM was better than the \vh\ model for every metric (Table~\ref{tab:cv}).
+
+\begin{table}[!t]
+\processtable{Cross-validation performance (mean $\pm$ SE over the 5 test folds). The SVM values come from nested cross-validation.\label{tab:cv}}
+{\begin{tabular}{lccc}
+\toprule
+Model & MCC & Precision & Recall \\
+\midrule
+\vh & 0.664 $\pm$ 0.016 & 0.695 $\pm$ 0.016 & 0.708 $\pm$ 0.028 \\
+SVM & \textbf{0.866 $\pm$ 0.015} & \textbf{0.886 $\pm$ 0.007} & \textbf{0.875 $\pm$ 0.021} \\
+\bottomrule
+\end{tabular}}{}
+\end{table}
+
+\textbf{Von Heijne.} The thresholds chosen on the validation folds were between 8.73 and 9.84 (Supplementary Fig.~S3), and the test MCC was between 0.613 and 0.697. For the final model, the best F1 on validation fold 5 gave $\theta = 8.63$ (Fig.~\ref{fig:pr}). The final \vh\ matrix (Fig.~\ref{fig:pswm}) shows the known structure of SPs. In the h-region, Leu has the highest scores ($+1.6$ to $+2.1$ at positions $-13$ to $-7$) and charged residues have negative scores. Ala at $-1$ has the highest weight of the whole matrix ($+2.59$); Ala, Val and Cys are preferred at $-3$, while large residues have very low scores at $-1$ and $-3$.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=0.72\columnwidth]{figures/pr_curve_final.png}
+\caption{Choice of the final \vh\ threshold: precision--recall curve on validation fold 5 (matrix built on folds 1--4). The dot marks the best F1, which gives $\theta = 8.63$.}
+\label{fig:pr}
+\end{figure}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=0.92\columnwidth]{figures/pswm_final.png}
+\caption{Final \vh\ matrix ($\log_2$ odds against Swiss-Prot), built on all five training folds. Red = more frequent in SPs, blue = less frequent; the vertical line marks the cleavage site.}
+\label{fig:pswm}
+\end{figure}
+
+\textbf{SVM.} The inner cross-validation kept 35 or all 39 features ($k$ = 39, 39, 35, 35, 35 in the five runs; Supplementary Fig.~S4), always with $C = 4$, and with $\gamma$ between $0.25/k$ and $1/k$. Feature selection gave \textbf{no measurable difference}: with all 39 features the MCC was 0.867 $\pm$ 0.015, the same as with the selected features. The Random Forest ranking was very stable in the five runs (Fig.~\ref{fig:features}). The most important features describe the hydrophobic core of the SP: maximum hydrophobicity, maximum aliphatic index, mean hydrophobicity, position of the maximum TM tendency, Leu content and maximum TM tendency together account for almost 60\% of the total importance.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=0.78\columnwidth]{figures/feature_selection_frequency.png}
+\caption{Random Forest Gini importance (mean $\pm$ SD over the 5 outer runs) of the top 25 features. The label gives the number of outer runs in which the feature was selected.}
+\label{fig:features}
+\end{figure}
+
+\subsection{Benchmark}
+On the benchmark, both final models gave results similar to cross-validation, so neither model shows signs of overfitting, and the SVM was clearly better (Table~\ref{tab:bench}, Fig.~\ref{fig:cm}). The SVM made about four times fewer FPs (22 vs 95) and also fewer FNs (30 vs 48), and its precision was much higher (0.897 vs 0.646).
+
+\begin{table*}[!t]
+\processtable{Benchmark performance of the two final models (221 positives, 1,817 negatives).\label{tab:bench}}
+{\begin{tabular}{lrrrrcccccc}
+\toprule
+Model & TP & FP & FN & TN & MCC & Precision & Recall & F1 & Accuracy & FPR \\
+\midrule
+\vh\ ($\theta = 8.63$) & 173 & 95 & 48 & 1,722 & 0.672 & 0.646 & 0.783 & 0.708 & 0.930 & 5.2\% \\
+SVM ($k = 39$, $C = 1$, $\gamma = 1/k$) & 191 & 22 & 30 & 1,795 & \textbf{0.866} & \textbf{0.897} & \textbf{0.864} & \textbf{0.880} & \textbf{0.974} & \textbf{1.2\%} \\
+\bottomrule
+\end{tabular}}{}
+\end{table*}
+
+\begin{figure}[!t]
+\centering
+\subfloat[\vh]{\includegraphics[width=0.49\columnwidth]{figures/cm_vh.png}}\hfill
+\subfloat[SVM]{\includegraphics[width=0.49\columnwidth]{figures/cm_svm.png}}
+\caption{Benchmark confusion matrices of the two final models.}
+\label{fig:cm}
+\end{figure}
+
+\subsection{False positives: N-terminal TM helices}
+Negatives with an N-terminal TM helix are only 10\% of the benchmark negatives (188 of 1,817), but they are \textbf{41\% of the \vh\ FPs} (39/95) and \textbf{64\% of the SVM FPs} (14/22). For both models, their FPR is several times higher than that of the other negatives (Fig.~\ref{fig:tm}). The SVM reduces the FPR in both groups, but it removes the FPs without a TM helix more effectively (from 56 to 8).
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=0.82\columnwidth]{figures/fpr_transmembrane.png}
+\caption{False-positive rate on the benchmark negatives with an N-terminal TM helix ($n = 188$) and without one ($n = 1{,}629$).}
+\label{fig:tm}
+\end{figure}
+
+The FPs of the two models are of different types. The \vh\ FPs are mostly not similar to SPs: their most hydrophobic segment is weaker than in the TPs and lies far from the N-terminus (median residue 41), as in the true negatives. The \vh\ model simply finds a motif-like 15-residue window somewhere in the first 90 residues, because it does not require a hydrophobic core near the N-terminus. The SVM FPs, instead, look like real SPs: their maximum hydrophobicity and TM tendency are as high as in the TPs, and their most TM-like segment is close to the N-terminus (median residue 14 vs 11). They are probably signal anchors or TM helices, which our features cannot separate from an h-region.
+
+\subsection{False negatives}
+\textbf{Von Heijne: an unusual cleavage-site region.} We compared the $[-13,+2]$ window of the 48 FNs with the expected logo of the 880 training positives (Table~\ref{tab:fn}, Fig.~\ref{fig:logos}). The FNs are different from the expected pattern exactly at the positions with the highest weights in the \vh\ matrix. Ala at $-1$ is less frequent, the A-x-A pair is three times less frequent, and Leu is much less frequent in the h-region; instead, the logo shows Ile, Val and Phe in the h-region and Val, Ser and Cys at $-3$. These are real but non-canonical cleavage sites: 83\% still have a small residue at $-1$. For this reason, the true cleavage window of an FN has a median score of 6.3, well below $\theta$.
+
+\begin{table}[!t]
+\processtable{Cleavage-site region of the \vh\ TPs and FNs on the benchmark, compared with the training positives.\label{tab:fn}}
+{\begin{tabular}{lccc}
+\toprule
+$[-13,+2]$ window & Training & vH TP & vH FN \\
+\midrule
+$n$ & 880 & 173 & 48 \\
+Ala at $-1$ & 51\% & 57\% & \textbf{38\%} \\
+A-x-A (Ala at $-3$ and $-1$) & 17\% & 20\% & \textbf{6\%} \\
+Small residue at $-1$ & 88\% & 90\% & 83\% \\
+Leu in $-13$ to $-6$ & 35\% & 40\% & \textbf{21\%} \\
+Median score of true window & -- & 12.4 & \textbf{6.3} \\
+\bottomrule
+\end{tabular}}{}
+\end{table}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=0.9\columnwidth]{figures/logos_vh_fn.png}
+\caption{Sequence logos of the $[-13,+2]$ window: expected logo of the 880 training positives (top) and of the 48 \vh\ FNs on the benchmark (bottom).}
+\label{fig:logos}
+\end{figure}
+
+\textbf{SVM: long SPs with a weak hydrophobic core.} The 191 TPs are very close to the training positives for every feature, while the 30 FNs differ in the same direction for many features, partly towards the negatives (Fig.~\ref{fig:svmfn}). Their hydrophobic core is weaker (median maximum hydrophobicity 2.6 vs 3.2 in the TPs) and further from the N-terminus (most hydrophobic window at residue 15 vs 11). In the first 22 residues they contain less Leu (14\% vs 22\% in the training positives) and Ala (10\% vs 13\%), and more Arg, Ser and Gly. Finally, their SPs are longer (median 25 vs 22 residues; Mann--Whitney $p = 0.007$; Supplementary Fig.~S5). When an SP is longer, the h-region moves beyond the first $\sim$20 residues where the composition and charge features are computed. In contrast, the \vh\ FNs have normal SP lengths (median 22).
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=0.8\columnwidth]{figures/svm_fn_features.png}
+\caption{Mean of each SVM feature in the benchmark TPs (blue) and FNs (orange), and in the training negatives (grey circles), as a difference from the training positives in units of their standard deviation.}
+\label{fig:svmfn}
+\end{figure}
+
+\subsection{Errors by kingdom}
+The SVM lowers the FPR in every kingdom (Table~\ref{tab:kingdom}, Supplementary Fig.~S6). For \vh, the FPR is lower in Fungi, mostly yeast proteins, than in the other kingdoms. Since there are only 7--25 positives outside Metazoa, the FNRs of these kingdoms are not reliable.
+
+\begin{table}[!t]
+\processtable{FPR and FNR per kingdom on the benchmark (\vh\ $\rightarrow$ SVM).\label{tab:kingdom}}
+{\begin{tabular}{lrrcc}
+\toprule
+Kingdom & Pos. & Neg. & FPR (\%) & FNR (\%) \\
+\midrule
+Metazoa & 170 & 945 & 6.2 $\rightarrow$ 1.5 & 21.2 $\rightarrow$ 13.5 \\
+Fungi & 19 & 505 & 2.2 $\rightarrow$ 0.8 & 21.1 $\rightarrow$ 21.1 \\
+Viridiplantae & 25 & 322 & 6.2 $\rightarrow$ 0.6 & 20.0 $\rightarrow$ 8.0 \\
+Other & 7 & 45 & 11.1 $\rightarrow$ 4.4 & 42.9 $\rightarrow$ 14.3 \\
+\bottomrule
+\end{tabular}}{}
+\end{table}
+
+\section{Discussion}
+\textbf{Why the SVM is better.} The two models describe different parts of the signal peptide, and their errors show this. The \vh\ model scores only the cleavage-site motif. For this reason, it misses SPs whose cleavage region is different from the usual pattern (a Leu-rich h-region and the A-x-A motif), even when a hydrophobic core is present. In addition, it does not know where the h-region should be, so it can give a high score to windows far from the N-terminus. The SVM describes the strength and position of the hydrophobic core, its charge and its composition. In this way it removes most of the \vh\ false positives and finds most of the unusual SPs. The feature ranking confirms that the hydrophobic core carries most of the information.
+
+\textbf{A common weakness: N-terminal TM helices.} Both models confuse N-terminal TM helices with SPs, which is a well-known problem in SP prediction \citep{signalp4}. Our features describe the hydrophobic profile only with its mean, maximum and peak position. They do not describe the length of the hydrophobic segment, the charge on its two sides or the presence of a c-region, which are the properties that separate a TM helix from an h-region. Features of this kind could reduce these errors.
+
+\textbf{Feature selection.} Selecting features with the Random Forest ranking did not improve the results compared with using all 39 features. With 8,145 training proteins, even the weaker features carry some information and do not damage the RBF-SVM.
+
+\textbf{Limitations.} We used only one train/benchmark split. Most positives are Metazoa, and the benchmark has only 19 fungal and 25 plant positives. The SVM uses fixed N-terminal regions, which are not suitable for long SPs. Finally, we only studied SP detection, not the prediction of the cleavage site.
+
+\section{Conclusion}
+In this work we implemented and compared two methods for the detection of secretory signal peptides in eukaryotic proteins. On a non-redundant benchmark, the RBF-SVM with 39 N-terminal features was clearly better than the classical \vh\ method (MCC 0.866 vs 0.672), and the cross-validation estimates were very similar. The \vh\ method is still a simple and interpretable baseline that captures the cleavage-site motif, while the SVM captures the hydrophobic core. The remaining errors of both models concern biologically difficult cases: N-terminal TM helices and signal anchors, unusual cleavage sites, and long SPs with a weak hydrophobic core. Deep learning methods based on protein language models, such as SignalP~6.0 \citep{signalp6}, would be the next comparison.
+
+
+\section*{Data availability}
+All scripts, datasets, trained models and figures are available at \href{https://github.com/ma-umer/Group6_LOB2}{https://github.com/ma-umer/Group6\_LOB2}, with one folder and one README for each step of the pipeline. Supplementary Figures S1--S6 are in the Supplementary Material.
+
+\begin{thebibliography}{}
+
+\bibitem[Breiman(2001)]{breiman2001}
+Breiman,L. (2001) Random forests. \textit{Mach. Learn.}, \textbf{45}, 5--32.
+
+\bibitem[Chou and Fasman(1978)]{choufasman1978}
+Chou,P.Y. and Fasman,G.D. (1978) Prediction of the secondary structure of proteins from their amino acid sequence. \textit{Adv. Enzymol. Relat. Areas Mol. Biol.}, \textbf{47}, 45--148.
+
+\bibitem[Cortes and Vapnik(1995)]{cortes1995}
+Cortes,C. and Vapnik,V. (1995) Support-vector networks. \textit{Mach. Learn.}, \textbf{20}, 273--297.
+
+\bibitem[Crooks {\it et~al.}(2004)]{weblogo}
+Crooks,G.E., Hon,G., Chandonia,J.-M. and Brenner,S.E. (2004) WebLogo: a sequence logo generator. \textit{Genome Res.}, \textbf{14}, 1188--1190. \href{https://doi.org/10.1101/gr.849004}{doi:10.1101/gr.849004}.
+
+\bibitem[Gasteiger {\it et~al.}(2005)]{protscale}
+Gasteiger,E. \textit{et~al.} (2005) Protein identification and analysis tools on the ExPASy server. In: J.~M. Walker (ed.), \emph{The Proteomics Protocols Handbook}. Humana Press, 571--607.
+
+\bibitem[von Heijne(1983)]{vonheijne1983}
+von Heijne,G. (1983) Patterns of amino acids near signal-sequence cleavage sites. \textit{Eur. J. Biochem.}, \textbf{133}, 17--21. \href{https://doi.org/10.1111/j.1432-1033.1983.tb07424.x}{doi:10.1111/j.1432-1033.1983.tb07424.x}.
+
+\bibitem[von Heijne(1986)]{vonheijne1986}
+von Heijne,G. (1986) A new method for predicting signal sequence cleavage sites. \textit{Nucleic Acids Res.}, \textbf{14}, 4683--4690. \href{https://doi.org/10.1093/nar/14.11.4683}{doi:10.1093/nar/14.11.4683}.
+
+\bibitem[Ikai(1980)]{ikai1980}
+Ikai,A. (1980) Thermostability and aliphatic index of globular proteins. \textit{J. Biochem.}, \textbf{88}, 1895--1898.
+
+\bibitem[Kyte and Doolittle(1982)]{kyte1982}
+Kyte,J. and Doolittle,R.F. (1982) A simple method for displaying the hydropathic character of a protein. \textit{J. Mol. Biol.}, \textbf{157}, 105--132. \href{https://doi.org/10.1016/0022-2836(82)90515-0}{doi:10.1016/0022-2836(82)90515-0}.
+
+\bibitem[Matthews(1975)]{matthews1975}
+Matthews,B.W. (1975) Comparison of the predicted and observed secondary structure of T4 phage lysozyme. \textit{Biochim. Biophys. Acta}, \textbf{405}, 442--451.
+
+\bibitem[Pedregosa {\it et~al.}(2011)]{sklearn}
+Pedregosa,F. \textit{et~al.} (2011) Scikit-learn: machine learning in Python. \textit{J. Mach. Learn. Res.}, \textbf{12}, 2825--2830.
+
+\bibitem[Petersen {\it et~al.}(2011)]{signalp4}
+Petersen,T.N., Brunak,S., von Heijne,G. and Nielsen,H. (2011) SignalP 4.0: discriminating signal peptides from transmembrane regions. \textit{Nat. Methods}, \textbf{8}, 785--786. \href{https://doi.org/10.1038/nmeth.1701}{doi:10.1038/nmeth.1701}.
+
+\bibitem[Savojardo {\it et~al.}(2018)]{deepsig2018}
+Savojardo,C., Martelli,P.L., Fariselli,P. and Casadio,R. (2018) DeepSig: deep learning improves signal peptide detection in proteins. \textit{Bioinformatics}, \textbf{34}, 1690--1696. \href{https://doi.org/10.1093/bioinformatics/btx818}{doi:10.1093/bioinformatics/btx818}.
+
+\bibitem[Steinegger and S\"oding(2017)]{mmseqs2}
+Steinegger,M. and S\"oding,J. (2017) MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets. \textit{Nat. Biotechnol.}, \textbf{35}, 1026--1028. \href{https://doi.org/10.1038/nbt.3988}{doi:10.1038/nbt.3988}.
+
+\bibitem[Teufel {\it et~al.}(2022)]{signalp6}
+Teufel,F. \textit{et~al.} (2022) SignalP 6.0 predicts all five types of signal peptides using protein language models. \textit{Nat. Biotechnol.}, \textbf{40}, 1023--1025. \href{https://doi.org/10.1038/s41587-021-01156-3}{doi:10.1038/s41587-021-01156-3}.
+
+\bibitem[The UniProt Consortium(2025)]{uniprot2025}
+The UniProt Consortium (2025) UniProt: the Universal Protein Knowledgebase in 2025. \textit{Nucleic Acids Res.}, \textbf{53}, D609--D617. \href{https://doi.org/10.1093/nar/gkae1010}{doi:10.1093/nar/gkae1010}.
+
+\bibitem[Zhao and London(2006)]{zhao2006}
+Zhao,G. and London,E. (2006) An amino acid `transmembrane tendency' scale that approaches the theoretical limit to accuracy for prediction of transmembrane helices. \textit{Protein Sci.}, \textbf{15}, 1987--2001.
+
+\end{thebibliography}
+
+\end{document}

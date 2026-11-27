@@ -1,54 +1,45 @@
-# LAB-2 PROJECT DATA COLLECTION
+# 01 – Data collection
 
-## Selection Criteria For The Positive Set of Proteins
-The URL for Positive dataset was generated from the UniProtKB Advanced search. It selects: reviewed, eukaryotic, non-fragment proteins, length ≥ 40, evidence at protein level, with a signal peptide supported by experimental evidence.
-
-The remaining criteria cannot be expressed in the query, so we check them with a filter function:
-1. the signal peptide has experimental evidence (ECO:0000269)
-2. the signal peptide is at least 14 residues long
-
-## Selection Criteria For the Negative Set of Proteins
-The URL for negative dataset selects the same common criteria as the positive, and in addition:
-* no signal peptide annotated at any evidence level (`NOT ft_signal:*`)
-* experimental subcellular location in cytosol (SL-0091), nucleus (SL-0191), mitochondrion (SL-0173), plastid (SL-0209), peroxisome (SL-0204) or cell membrane (SL-0039)
-
-## Positive Query 
-
-### UniProt Query For Positive Proteins
-```text
- (fragment:false) AND (taxonomy_id:2759) AND (length:[40 TO *]) AND (reviewed:true) AND (ft_signal_exp:*)
-```
-***UniProtKB 2,972 results***
-
-### Positive query API URL:
-```
-https://rest.uniprot.org/uniprotkb/search?format=json&query=%28%28fragment%3Afalse%29+AND+%28taxonomy_id%3A2759%29+AND+%28length%3A%5B40+TO+*%5D%29+AND+%28reviewed%3Atrue%29+AND+%28ft_signal_exp%3A*%29%29&size=500 #
-```
-***Format:JSON, Compressed:No***
-
-
-
-## Negative Query 
-
-### UniProt Query For Negative Proteins
-```
-(reviewed:true) AND (fragment:false) AND (taxonomy_id:2759) AND (length:[40 TO *]) AND (existence:1) NOT (ft_signal:*) OR (cc_scl_term_exp:SL-0191) OR (cc_scl_term_exp:SL-0204) OR (cc_scl_term_exp:SL-0039) OR (cc_scl_term_exp:SL-0091) OR (cc_scl_term_exp:SL-0209) OR (cc_scl_term_exp:SL-0173)	
-```
-***UniProtKB 20,975 results***
-
-
-### Negative query API URL: 
-***Format:JSON, Compressed:No***
+`data_collection.py` downloads the positive (signal peptide) and negative (no signal peptide) sets of eukaryotic proteins from the UniProtKB REST API and writes one TSV of metadata and one FASTA of sequences for each.
 
 ```
-https://rest.uniprot.org/uniprotkb/search?format=json&query=%28%28fragment%3Afalse%29+AND+%28taxonomy_id%3A2759%29+AND%28reviewed%3Atrue%29+AND+%28fragment%3Afalse%29+AND+%28taxonomy_id%3A2759%29+AND+%28length%3A%5B40+TO+*%5D%29+AND+%28existence%3A1%29+NOT+%28ft_signal%3A*%29+OR+%28cc_scl_term_exp%3ASL-0191%29+OR+%28cc_scl_term_exp%3ASL-0204%29+OR+%28cc_scl_term_exp%3ASL-0039%29+OR+%28cc_scl_term_exp%3ASL-0091%29+OR+%28cc_scl_term_exp%3ASL-0209%29+OR+%28cc_scl_term_exp%3ASL-0173%29%29&size=500
+cd 01_data_collection
+python data_collection.py          # writes all four files to the current directory
+mv positive.* positives/ && mv negative.* negatives/
 ```
-### Data Collection:
-*** [data_collection.py](https://github.com/ma-umer/Group6_LOB2/blob/main/01.%20Data%20Collection/data_collection.py)
-## DATA SUMMARY
----
-|Data Set| Total Proteins|Filtered Proteins|Transmembrane Proteins|Files|
-|--------|---------------|-----------|--------|----------------|
-|Positive|  2972         |    2953   |    -   | [FASTA](https://github.com/ma-umer/Group6_LOB2/blob/main/01.%20Data%20Collection/positives/positive.fasta)  [TSV](https://github.com/ma-umer/Group6_LOB2/blob/main/01.%20Data%20Collection/positives/positive.tsv) |
-|Negative|  20975        |    20975  |   2531 | [FASTA](https://github.com/ma-umer/Group6_LOB2/blob/main/01.%20Data%20Collection/negatives/negative.fasta)  [TSV](https://github.com/ma-umer/Group6_LOB2/blob/main/01.%20Data%20Collection/negatives/negative.tsv) |
----
+Requires `requests`. The script follows UniProt's paginated `Link: rel="next"` headers (500 entries per page) and retries failed requests up to 5 times.
+
+## Queries
+Both sets are restricted to **reviewed (SwissProt), non-fragment, eukaryotic (taxonomy 2759) proteins of at least 40 residues**.
+
+| Set | Extra conditions |
+|---|---|
+| Positives | protein-level evidence (`existence:1`) and an experimentally supported signal peptide (`ft_signal_exp`) |
+| Negatives | protein-level evidence (`existence:1`), **no** signal peptide annotation, and an experimentally supported subcellular location in the cytosol, nucleus, mitochondrion, plastid, peroxisome or cell membrane (`SL-0091`, `SL-0191`, `SL-0173`, `SL-0204`, `SL-0209`, `SL-0039`) |
+
+## Filters applied in the script
+- **Positives:** the signal-peptide feature is looked up by its type, because UniProt does not always list it first. An entry is skipped when that signal sequence is described as "Not cleaved", when its cleavage site is unknown ("?"), or when the signal peptide is shorter than **14 residues**. Other descriptions only record an alternative cleavage site (e.g. "Or 23 in some molecules"); those entries are kept, since their cleavage site is known.
+- **Negatives:** all entries are kept. Each is flagged with `N-term TM = True` when it has a helical transmembrane segment starting within the first 90 residues, so that false positives caused by N-terminal TM helices can be analysed later (`04`–`06`).
+- **Kingdom:** taken from the organism lineage as Metazoa, Viridiplantae or Fungi; everything else is `Other`.
+
+## Output
+| File | Entries | Columns |
+|---|---|---|
+| `positives/positive.tsv`, `positives/positive.fasta` | 2,956 | `Accession`, `Organism`, `Kingdom`, `Length`, `SP cleavage` (last residue of the signal peptide = SP length) |
+| `negatives/negative.tsv`, `negatives/negative.fasta` | 20,974 | `Accession`, `Organism`, `Kingdom`, `Length`, `N-term TM` |
+
+| Kingdom | Positives | Negatives |
+|---|---|---|
+| Metazoa | 2,440 | 12,634 |
+| Viridiplantae | 312 | 4,132 |
+| Fungi | 167 | 3,814 |
+| Other | 37 | 394 |
+| **N-terminal TM helix** | – | 2,531 |
+
+The counts depend on the UniProt release on the day of download; re-running the script later may give slightly different numbers.
+
+> The files in `positives/` and `negatives/` were downloaded on 20 October 2026 with the script as it is now. Signal peptides are 14–83 residues long (median 22); 7 are exactly 14 residues long.
+>
+> **Revision note.** An earlier version required the signal peptide to be the first feature of the entry and its description to be empty. That also dropped entries whose description only gives an alternative cleavage site, although the slides only ask to remove unknown ("?") and "Not cleaved" sites. With the current filter the positive set has 2,956 entries instead of 2,953; the negatives are unchanged.
+
+**Next:** [`02_data_preparation`](../02_data_preparation) removes redundancy and splits the data.
